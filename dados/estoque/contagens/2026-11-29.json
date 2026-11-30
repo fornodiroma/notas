@@ -1,7 +1,7 @@
 {
  "versao": 4,
  "dia": "2026-11-29",
- "quando": "2026-11-30T16:14:17-03:00",
+ "quando": "2026-11-30T16:16:56-03:00",
  "quem": "Molho pizza",
  "obs": "",
  "tipo": "parcial",
@@ -10,7 +10,8 @@
  "itens": {
   "mussarela_kg": 75.772,
   "calabresa_kg": 45.8,
-  "blend_burger_kg": 14.6
+  "blend_burger_kg": 14.6,
+  "frango_kg": 15.235
  },
  "detalhe": {
   "mussarela_kg": {
@@ -45,17 +46,24 @@
      "qtd": 146
     }
    ]
+  },
+  "frango_kg": {
+   "local": "Câmara fria",
+   "total": 15.235,
+   "zero": false,
+   "solto": 15.235,
+   "linhas": []
   }
  },
  "contadores": [
   {
    "quem": "Molho pizza",
    "quando": "2026-11-30T16:09:20-03:00",
-   "n": 3,
+   "n": 4,
    "origem": "painel",
    "rodada": 1,
    "auto": true,
-   "ate": "2026-11-30T16:14:17-03:00"
+   "ate": "2026-11-30T16:16:56-03:00"
   }
  ],
  "rodadas": {
@@ -81,6 +89,14 @@
     "q": 14.6,
     "quem": "Molho pizza",
     "quando": "2026-11-30T16:14:17-03:00"
+   }
+  ],
+  "frango_kg": [
+   {
+    "r": 1,
+    "q": 15.235,
+    "quem": "Molho pizza",
+    "quando": "2026-11-30T16:16:56-03:00"
    }
   ]
  }
