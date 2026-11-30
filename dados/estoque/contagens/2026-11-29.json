@@ -1,7 +1,7 @@
 {
  "versao": 4,
  "dia": "2026-11-29",
- "quando": "2026-11-30T16:34:46-03:00",
+ "quando": "2026-11-30T16:36:15-03:00",
  "quem": "Molho pizza",
  "obs": "",
  "tipo": "parcial",
@@ -22,7 +22,9 @@
   "cheddar_kg": 15.004,
   "gorgonzola_kg": 1.123,
   "parmesao_kg": 6000,
-  "x_pepperoni": 0.923
+  "x_pepperoni": 0.923,
+  "farinha_kg": 5030,
+  "molho_kg": 45.9
  },
  "detalhe": {
   "mussarela_kg": {
@@ -177,17 +179,48 @@
    "zero": false,
    "solto": 0.923,
    "linhas": []
+  },
+  "farinha_kg": {
+   "local": "Estoque seco",
+   "total": 5030,
+   "zero": false,
+   "solto": 5000,
+   "linhas": [
+    {
+     "emb": "Caixa 10×1 kg",
+     "fator": 10,
+     "qtd": 3
+    }
+   ]
+  },
+  "molho_kg": {
+   "local": "Estoque seco",
+   "total": 45.9,
+   "zero": false,
+   "solto": 0,
+   "linhas": [
+    {
+     "emb": "Caixa 6×1,7 kg",
+     "fator": 10.2,
+     "qtd": 2
+    },
+    {
+     "emb": "Unidade de 1,7 kg",
+     "fator": 1.7,
+     "qtd": 15
+    }
+   ]
   }
  },
  "contadores": [
   {
    "quem": "Molho pizza",
    "quando": "2026-11-30T16:09:20-03:00",
-   "n": 15,
+   "n": 17,
    "origem": "painel",
    "rodada": 1,
    "auto": true,
-   "ate": "2026-11-30T16:34:46-03:00"
+   "ate": "2026-11-30T16:36:15-03:00"
   }
  ],
  "rodadas": {
@@ -309,6 +342,22 @@
     "q": 0.923,
     "quem": "Molho pizza",
     "quando": "2026-11-30T16:34:46-03:00"
+   }
+  ],
+  "farinha_kg": [
+   {
+    "r": 1,
+    "q": 5030,
+    "quem": "Molho pizza",
+    "quando": "2026-11-30T16:36:15-03:00"
+   }
+  ],
+  "molho_kg": [
+   {
+    "r": 1,
+    "q": 45.9,
+    "quem": "Molho pizza",
+    "quando": "2026-11-30T16:36:15-03:00"
    }
   ]
  }
