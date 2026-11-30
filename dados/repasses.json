@@ -2577,15 +2577,15 @@
   }
  ],
  "impacto_aberto": {
-  "ini": "2026-11-23",
-  "ate": "2026-11-29",
+  "ini": "2026-11-30",
+  "ate": "2026-11-30",
   "valores": {
-   "Forno Di Roma": 13689.37,
-   "Casa da Pizza": 1517.0,
-   "Forno & Sabor": 3037.2,
-   "Mestre Burguer / Fastburger": 1915.94,
-   "Speed Burguer": 443.18
+   "Forno Di Roma": 0.0,
+   "Casa da Pizza": 0.0,
+   "Forno & Sabor": 0.0,
+   "Mestre Burguer / Fastburger": 0.0,
+   "Speed Burguer": 0.0
   },
-  "atualizado": "2026-11-29T23:46:15-03:00"
+  "atualizado": "2026-11-30T00:02:33-03:00"
  }
 }
