@@ -1,7 +1,7 @@
 {
  "versao": 4,
  "dia": "2026-11-29",
- "quando": "2026-11-30T16:33:59-03:00",
+ "quando": "2026-11-30T16:34:46-03:00",
  "quem": "Molho pizza",
  "obs": "",
  "tipo": "parcial",
@@ -21,7 +21,8 @@
   "ovo_un": 73,
   "cheddar_kg": 15.004,
   "gorgonzola_kg": 1.123,
-  "parmesao_kg": 6000
+  "parmesao_kg": 6000,
+  "x_pepperoni": 0.923
  },
  "detalhe": {
   "mussarela_kg": {
@@ -169,17 +170,24 @@
    "zero": false,
    "solto": 6000,
    "linhas": []
+  },
+  "x_pepperoni": {
+   "local": "Câmara fria",
+   "total": 0.923,
+   "zero": false,
+   "solto": 0.923,
+   "linhas": []
   }
  },
  "contadores": [
   {
    "quem": "Molho pizza",
    "quando": "2026-11-30T16:09:20-03:00",
-   "n": 14,
+   "n": 15,
    "origem": "painel",
    "rodada": 1,
    "auto": true,
-   "ate": "2026-11-30T16:33:59-03:00"
+   "ate": "2026-11-30T16:34:46-03:00"
   }
  ],
  "rodadas": {
@@ -293,6 +301,14 @@
     "q": 6000,
     "quem": "Molho pizza",
     "quando": "2026-11-30T16:33:59-03:00"
+   }
+  ],
+  "x_pepperoni": [
+   {
+    "r": 1,
+    "q": 0.923,
+    "quem": "Molho pizza",
+    "quando": "2026-11-30T16:34:46-03:00"
    }
   ]
  }
