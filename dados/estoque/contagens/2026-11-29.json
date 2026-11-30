@@ -1,7 +1,7 @@
 {
  "versao": 4,
  "dia": "2026-11-29",
- "quando": "2026-11-30T16:57:27-03:00",
+ "quando": "2026-11-30T16:57:35-03:00",
  "quem": "Molho pizza",
  "obs": "",
  "tipo": "parcial",
@@ -587,6 +587,13 @@
    "rodada": 1,
    "auto": true,
    "ate": "2026-11-30T16:57:27-03:00"
+  },
+  {
+   "quem": "Molho pizza",
+   "quando": "2026-11-30T16:57:35-03:00",
+   "n": 50,
+   "origem": "painel",
+   "rodada": 1
   }
  ],
  "rodadas": {
