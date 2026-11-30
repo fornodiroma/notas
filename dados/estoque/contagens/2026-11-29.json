@@ -1,7 +1,7 @@
 {
  "versao": 4,
  "dia": "2026-11-29",
- "quando": "2026-11-30T16:55:17-03:00",
+ "quando": "2026-11-30T16:57:27-03:00",
  "quem": "Molho pizza",
  "obs": "",
  "tipo": "parcial",
@@ -51,7 +51,13 @@
   "x_papel_xadrez": 6,
   "x_sacola_g": 200,
   "x_sacola_p": 300,
-  "x_detergente": 2
+  "x_detergente": 2,
+  "x_esponja": 6,
+  "x_limpador": 2,
+  "x_papel_hig": 9,
+  "x_papel_toalha": 2,
+  "x_saco_lixo": 300,
+  "x_touca": 150
  },
  "detalhe": {
   "mussarela_kg": {
@@ -516,17 +522,71 @@
      "qtd": 4
     }
    ]
+  },
+  "x_esponja": {
+   "local": "Limpeza",
+   "total": 6,
+   "zero": false,
+   "solto": 6,
+   "linhas": []
+  },
+  "x_limpador": {
+   "local": "Limpeza",
+   "total": 2,
+   "zero": false,
+   "solto": 2,
+   "linhas": []
+  },
+  "x_papel_hig": {
+   "local": "Limpeza",
+   "total": 9,
+   "zero": false,
+   "solto": 9,
+   "linhas": []
+  },
+  "x_papel_toalha": {
+   "local": "Limpeza",
+   "total": 2,
+   "zero": false,
+   "solto": 2,
+   "linhas": []
+  },
+  "x_saco_lixo": {
+   "local": "Limpeza",
+   "total": 300,
+   "zero": false,
+   "solto": 0,
+   "linhas": [
+    {
+     "emb": "Pacote com 100",
+     "fator": 100,
+     "qtd": 3
+    }
+   ]
+  },
+  "x_touca": {
+   "local": "Limpeza",
+   "total": 150,
+   "zero": false,
+   "solto": 50,
+   "linhas": [
+    {
+     "emb": "Pacote com 100",
+     "fator": 100,
+     "qtd": 1
+    }
+   ]
   }
  },
  "contadores": [
   {
    "quem": "Molho pizza",
    "quando": "2026-11-30T16:09:20-03:00",
-   "n": 44,
+   "n": 50,
    "origem": "painel",
    "rodada": 1,
    "auto": true,
-   "ate": "2026-11-30T16:55:17-03:00"
+   "ate": "2026-11-30T16:57:27-03:00"
   }
  ],
  "rodadas": {
@@ -880,6 +940,54 @@
     "q": 2,
     "quem": "Molho pizza",
     "quando": "2026-11-30T16:55:17-03:00"
+   }
+  ],
+  "x_esponja": [
+   {
+    "r": 1,
+    "q": 6,
+    "quem": "Molho pizza",
+    "quando": "2026-11-30T16:57:27-03:00"
+   }
+  ],
+  "x_limpador": [
+   {
+    "r": 1,
+    "q": 2,
+    "quem": "Molho pizza",
+    "quando": "2026-11-30T16:57:27-03:00"
+   }
+  ],
+  "x_papel_hig": [
+   {
+    "r": 1,
+    "q": 9,
+    "quem": "Molho pizza",
+    "quando": "2026-11-30T16:57:27-03:00"
+   }
+  ],
+  "x_papel_toalha": [
+   {
+    "r": 1,
+    "q": 2,
+    "quem": "Molho pizza",
+    "quando": "2026-11-30T16:57:27-03:00"
+   }
+  ],
+  "x_saco_lixo": [
+   {
+    "r": 1,
+    "q": 300,
+    "quem": "Molho pizza",
+    "quando": "2026-11-30T16:57:27-03:00"
+   }
+  ],
+  "x_touca": [
+   {
+    "r": 1,
+    "q": 150,
+    "quem": "Molho pizza",
+    "quando": "2026-11-30T16:57:27-03:00"
    }
   ]
  }
