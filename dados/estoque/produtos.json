@@ -253,8 +253,25 @@
    "quando": "2026-11-24T21:08:34-03:00",
    "origem": "NF Atacadão 09/11/2026 (R$ 6,49 = pacote, não 1 copo)",
    "obs": "pacote de 100 pelo preço (R$ 0,065/copo, perto da NF 56824); conferir na prateleira se é 50 ou 100"
+  },
+  "FARINHA TRIGO B.PRO PIZZA|PCT8": {
+   "fator": 5,
+   "unidade": "kg",
+   "conferido": false,
+   "quem": "claude (360)",
+   "quando": "2026-11-30T13:38:36-03:00",
+   "origem": "NF Atacadão 26/11/2026 (20 PCT8 a R$ 15,99)",
+   "obs": "pacote de 5 kg: mesmo preço por pacote do fardo FDO2 (R$ 79,95 = 5 pacotes) e mesmo código de barras sem o dígito do fardo; sem a regra, 100 kg ficavam fora do estoque"
+  },
+  "REF.ANTARCTICA GUARANA ZERO PET|UND9": {
+   "slug": "",
+   "conferido": false,
+   "quem": "claude (360)",
+   "quando": "2026-11-30T13:38:36-03:00",
+   "origem": "NF Atacadão 05/11/2026 (24 un a R$ 2,09)",
+   "obs": "garrafinha de 200 ml pelo preço (igual à Coca 200 ml do mesmo dia), não é o Guaraná 1,5 L: sai do estoque do refri de 1,5 L"
   }
  },
- "atualizado": "2026-11-24T21:08:34-03:00",
+ "atualizado": "2026-11-30T13:38:36-03:00",
  "quem": "claude (360)"
 }
