@@ -1,14 +1,15 @@
 {
  "versao": 4,
  "dia": "2026-11-29",
- "quando": "2026-11-30T16:09:20-03:00",
+ "quando": "2026-11-30T16:12:13-03:00",
  "quem": "Molho pizza",
  "obs": "",
  "tipo": "parcial",
  "parcial": true,
  "origem": "painel",
  "itens": {
-  "mussarela_kg": 75.772
+  "mussarela_kg": 75.772,
+  "calabresa_kg": 45.8
  },
  "detalhe": {
   "mussarela_kg": {
@@ -17,16 +18,30 @@
    "zero": false,
    "solto": 75.772,
    "linhas": []
+  },
+  "calabresa_kg": {
+   "local": "Câmara fria",
+   "total": 45.8,
+   "zero": false,
+   "solto": 0.8,
+   "linhas": [
+    {
+     "emb": "Embalagem de 3 kg",
+     "fator": 3,
+     "qtd": 15
+    }
+   ]
   }
  },
  "contadores": [
   {
    "quem": "Molho pizza",
    "quando": "2026-11-30T16:09:20-03:00",
-   "n": 1,
+   "n": 2,
    "origem": "painel",
    "rodada": 1,
-   "auto": true
+   "auto": true,
+   "ate": "2026-11-30T16:12:13-03:00"
   }
  ],
  "rodadas": {
@@ -36,6 +51,14 @@
     "q": 75.772,
     "quem": "Molho pizza",
     "quando": "2026-11-30T16:09:20-03:00"
+   }
+  ],
+  "calabresa_kg": [
+   {
+    "r": 1,
+    "q": 45.8,
+    "quem": "Molho pizza",
+    "quando": "2026-11-30T16:12:13-03:00"
    }
   ]
  }
