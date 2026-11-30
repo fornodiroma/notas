@@ -1382,7 +1382,7 @@
    "lanc": "sn-1796065893499",
    "lanc_forn": "Qualicarnes — Mesquita Indústria de Alimentos (blend)",
    "pago_em": "2026-11-27",
-   "obs_baixa": "30/11: paga adiantada pelo Pix de R$ 16.009,00 à Mesquita em 27/11 11:38 (700 kg × R$ 22,87)"
+   "obs_baixa": "30/11: paga adiantada pelo Pix de R$ 16.009,00 à Mesquita em 27/11 11:38 (700 kg × R$ 22,87) · 30/11: no DRE, R$ 1.829,60 em nov (sn-1796065893499) e R$ 14.179,40 em dez (sn-1796068636365)"
   }
  ],
  "notas": {
@@ -5675,6 +5675,7 @@
   "sn-1795486120041",
   "sn-1795542676799",
   "sn-1796058139479",
-  "sn-1796065893499"
+  "sn-1796065893499",
+  "sn-1796068636365"
  ]
 }

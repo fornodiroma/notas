@@ -349,7 +349,7 @@
   "id": "sn-1796065893499",
   "data": "2026-11-27",
   "tipo": "saida",
-  "valor": 16009.0,
+  "valor": 1829.6,
   "categoria": "MERCADORIA (mercado/hortifruti sem nota)",
   "descricao": "Sem nota — Qualicarnes — Mesquita Indústria de Alimentos (blend)",
   "local": "Qualicarnes — Mesquita Indústria de Alimentos (blend)",
@@ -371,6 +371,25 @@
   ],
   "fornecedor": "Qualicarnes — Mesquita Indústria de Alimentos (blend)",
   "vencimento": "2026-11-27",
-  "obs": "Compra de 700 kg a R$ 22,87/kg, paga adiantada por Pix de R$ 16.009,00 em 27/11. Entregues em 27/11 só 8 caixas (800 blends de 100 g = 80 kg): é o que está nos itens. Faltam 620 kg (62 caixas), já pagos: quando chegarem, lançar como ENTRADA SEM CUSTO no estoque (não lançar compra de novo)."
+  "obs": "8 caixas (800 blends de 100 g = 80 kg) entregues em 27/11, de uma compra de 700 kg a R$ 22,87/kg paga adiantada por Pix de R$ 16.009,00 em 27/11. Os R$ 14.179,40 dos 620 kg que faltam estão no lançamento sn-1796068636365, com competência de dezembro (dono, 30/11).",
+  "editado": "2026-11-30: valor 16.009,00 -> 1.829,60; o resto foi para a competência de dezembro (dono no chat)"
+ },
+ {
+  "id": "sn-1796068636365",
+  "data": "2026-11-27",
+  "competencia": "2026-12",
+  "tipo": "saida",
+  "valor": 14179.4,
+  "categoria": "MERCADORIA (mercado/hortifruti sem nota)",
+  "descricao": "Sem nota — Qualicarnes — Mesquita Indústria de Alimentos (blend): 620 kg pagos em 27/11, ainda não entregues (não detalhar itens)",
+  "local": "Qualicarnes — Mesquita Indústria de Alimentos (blend)",
+  "pagamento": "a-prazo",
+  "origem": "chat",
+  "quando": "2026-11-30T16:57:16-03:00",
+  "quem": "Claude (a pedido do Daniel)",
+  "itens": [],
+  "fornecedor": "Qualicarnes — Mesquita Indústria de Alimentos (blend)",
+  "vencimento": "2026-11-27",
+  "obs": "Parte ainda NÃO entregue da compra de 700 kg de blend (620 kg × R$ 22,87), paga adiantada no Pix de R$ 16.009,00 de 27/11. Custo na competência de dezembro, quando a carne chega (dono, 30/11: 'pode passar'). Sem itens de propósito: cada entrega entra no estoque como ENTRADA SEM CUSTO. A conta da agenda é a sn-1796065893499 (R$ 16.009,00, paga em 27/11)."
  }
 ]
