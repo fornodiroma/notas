@@ -1366,6 +1366,23 @@
    "sem_nota": true,
    "lanc": "sn-1796058139479",
    "lanc_forn": "Distribuidora Varejista Melo (pão)"
+  },
+  {
+   "id": "sn-1796065893499",
+   "desc": "Sem nota — Blend bovino (burger) 700 kg (80 kg entregues, 620 kg a receber)",
+   "forn": "Qualicarnes — Mesquita Indústria de Alimentos (blend)",
+   "valor": 16009.0,
+   "venc": "2026-11-27",
+   "comp": "2026-11-27",
+   "cat": "FORNECEDOR",
+   "pago": true,
+   "conf": true,
+   "emp": "FDR",
+   "sem_nota": true,
+   "lanc": "sn-1796065893499",
+   "lanc_forn": "Qualicarnes — Mesquita Indústria de Alimentos (blend)",
+   "pago_em": "2026-11-27",
+   "obs_baixa": "30/11: paga adiantada pelo Pix de R$ 16.009,00 à Mesquita em 27/11 11:38 (700 kg × R$ 22,87)"
   }
  ],
  "notas": {
@@ -5657,6 +5674,7 @@
   "sn-1795448658875",
   "sn-1795486120041",
   "sn-1795542676799",
-  "sn-1796058139479"
+  "sn-1796058139479",
+  "sn-1796065893499"
  ]
 }
