@@ -2250,12 +2250,12 @@
   "ini": "2026-11-30",
   "ate": "2026-11-30",
   "valores": {
-   "Forno Di Roma": -1.25,
-   "Casa da Pizza": 0.0,
+   "Forno Di Roma": -1.21,
+   "Casa da Pizza": -5.99,
    "Forno & Sabor": 0.0,
    "Mestre Burguer / Fastburger": 0.0,
    "Speed Burguer": 0.0
   },
-  "atualizado": "2026-11-30T07:21:59-03:00"
+  "atualizado": "2026-11-30T07:27:10-03:00"
  }
 }
