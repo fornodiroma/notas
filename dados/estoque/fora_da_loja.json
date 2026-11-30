@@ -1,0 +1,60 @@
+{
+ "versao": 1,
+ "lugares": {
+  "casa-isaque": {
+   "nome": "Casa do Isaque",
+   "quem": "Isaque",
+   "desde": "2026-11-23",
+   "obs": "Caixas de pizza da nota Rodrigues 113638 (23/11, 300 fardos de caixa N35). Em 30/11 o dono disse que 250 fardos estão lá; os outros 50 foram para a loja."
+  }
+ },
+ "a_receber": [
+  {
+   "id": "ar-2026-11-27-blend-qualicarnes",
+   "slug": "blend_burger_kg",
+   "fornecedor": "Qualicarnes (Mesquita)",
+   "pago_em": "2026-11-27",
+   "qtd": 700,
+   "emb": {
+    "nome": "caixa",
+    "fator": 10
+   },
+   "entregas_antes": [
+    {
+     "dia": "2026-11-27",
+     "qtd": 80,
+     "obs": "8 caixas (800 blends de 100 g), lançadas junto com a compra sn-1796065893499"
+    }
+   ],
+   "lancamentos": [
+    "sn-1796065893499",
+    "sn-1796068636365"
+   ],
+   "obs": "700 kg pagos por Pix em 27/11. O custo do que falta já está no DRE (dezembro): cada entrega entra no estoque ao preço pago (não vai ao DRE de novo) e desconta daqui.",
+   "quem": "Claude (a pedido do Daniel)",
+   "quando": "2026-11-30T18:07:56-03:00"
+  }
+ ],
+ "eventos": [
+  {
+   "id": "fl-1796072876167",
+   "tipo": "declarado",
+   "lugar": "casa-isaque",
+   "dia": "2026-11-23",
+   "itens": {
+    "x_caixa_pizza": 6250
+   },
+   "emb": {
+    "x_caixa_pizza": {
+     "nome": "Fardo com 25",
+     "fator": 25,
+     "n": 250,
+     "solto": 0
+    }
+   },
+   "quem": "Daniel (dito no chat)",
+   "quando": "2026-11-30T18:07:56-03:00",
+   "obs": "250 fardos de caixa grande N35 (dono, 30/11). Falta o Isaque contar e fazer a relação completa."
+  }
+ ]
+}
