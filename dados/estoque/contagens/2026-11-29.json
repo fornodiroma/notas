@@ -1,7 +1,7 @@
 {
  "versao": 4,
  "dia": "2026-11-29",
- "quando": "2026-11-30T16:12:13-03:00",
+ "quando": "2026-11-30T16:14:17-03:00",
  "quem": "Molho pizza",
  "obs": "",
  "tipo": "parcial",
@@ -9,7 +9,8 @@
  "origem": "painel",
  "itens": {
   "mussarela_kg": 75.772,
-  "calabresa_kg": 45.8
+  "calabresa_kg": 45.8,
+  "blend_burger_kg": 14.6
  },
  "detalhe": {
   "mussarela_kg": {
@@ -31,17 +32,30 @@
      "qtd": 15
     }
    ]
+  },
+  "blend_burger_kg": {
+   "local": "Câmara fria",
+   "total": 14.6,
+   "zero": false,
+   "solto": 0,
+   "linhas": [
+    {
+     "emb": "Blend (100 g cada)",
+     "fator": 0.1,
+     "qtd": 146
+    }
+   ]
   }
  },
  "contadores": [
   {
    "quem": "Molho pizza",
    "quando": "2026-11-30T16:09:20-03:00",
-   "n": 2,
+   "n": 3,
    "origem": "painel",
    "rodada": 1,
    "auto": true,
-   "ate": "2026-11-30T16:12:13-03:00"
+   "ate": "2026-11-30T16:14:17-03:00"
   }
  ],
  "rodadas": {
@@ -59,6 +73,14 @@
     "q": 45.8,
     "quem": "Molho pizza",
     "quando": "2026-11-30T16:12:13-03:00"
+   }
+  ],
+  "blend_burger_kg": [
+   {
+    "r": 1,
+    "q": 14.6,
+    "quem": "Molho pizza",
+    "quando": "2026-11-30T16:14:17-03:00"
    }
   ]
  }
