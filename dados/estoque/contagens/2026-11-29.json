@@ -1,7 +1,7 @@
 {
  "versao": 4,
  "dia": "2026-11-29",
- "quando": "2026-11-30T16:39:11-03:00",
+ "quando": "2026-11-30T16:39:54-03:00",
  "quem": "Molho pizza",
  "obs": "",
  "tipo": "parcial",
@@ -27,7 +27,8 @@
   "molho_kg": 45.9,
   "pao_brioche_un": 732,
   "oleo_l": 18,
-  "fermento_un": 3
+  "fermento_un": 3,
+  "acucar_kg": 4.8
  },
  "detalhe": {
   "mussarela_kg": {
@@ -240,17 +241,24 @@
    "zero": false,
    "solto": 3,
    "linhas": []
+  },
+  "acucar_kg": {
+   "local": "Estoque seco",
+   "total": 4.8,
+   "zero": false,
+   "solto": 4.8,
+   "linhas": []
   }
  },
  "contadores": [
   {
    "quem": "Molho pizza",
    "quando": "2026-11-30T16:09:20-03:00",
-   "n": 20,
+   "n": 21,
    "origem": "painel",
    "rodada": 1,
    "auto": true,
-   "ate": "2026-11-30T16:39:11-03:00"
+   "ate": "2026-11-30T16:39:54-03:00"
   }
  ],
  "rodadas": {
@@ -412,6 +420,14 @@
     "q": 3,
     "quem": "Molho pizza",
     "quando": "2026-11-30T16:39:11-03:00"
+   }
+  ],
+  "acucar_kg": [
+   {
+    "r": 1,
+    "q": 4.8,
+    "quem": "Molho pizza",
+    "quando": "2026-11-30T16:39:54-03:00"
    }
   ]
  }
