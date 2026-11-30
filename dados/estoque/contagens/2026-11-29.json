@@ -1,7 +1,7 @@
 {
  "versao": 4,
  "dia": "2026-11-29",
- "quando": "2026-11-30T16:24:09-03:00",
+ "quando": "2026-11-30T16:25:08-03:00",
  "quem": "Molho pizza",
  "obs": "",
  "tipo": "parcial",
@@ -14,7 +14,8 @@
   "frango_kg": 15.235,
   "bacon_fatiado_kg": 10.034,
   "presunto_kg": 9.677,
-  "bacon_kg": 1.1
+  "bacon_kg": 1.1,
+  "catupiry_kg": 23.859
  },
  "detalhe": {
   "mussarela_kg": {
@@ -83,17 +84,30 @@
    "zero": false,
    "solto": 1.1,
    "linhas": []
+  },
+  "catupiry_kg": {
+   "local": "Câmara fria",
+   "total": 23.859,
+   "zero": false,
+   "solto": 9.459,
+   "linhas": [
+    {
+     "emb": "Caixa 8×1,8 kg",
+     "fator": 14.4,
+     "qtd": 1
+    }
+   ]
   }
  },
  "contadores": [
   {
    "quem": "Molho pizza",
    "quando": "2026-11-30T16:09:20-03:00",
-   "n": 7,
+   "n": 8,
    "origem": "painel",
    "rodada": 1,
    "auto": true,
-   "ate": "2026-11-30T16:24:09-03:00"
+   "ate": "2026-11-30T16:25:08-03:00"
   }
  ],
  "rodadas": {
@@ -151,6 +165,14 @@
     "q": 1.1,
     "quem": "Molho pizza",
     "quando": "2026-11-30T16:24:09-03:00"
+   }
+  ],
+  "catupiry_kg": [
+   {
+    "r": 1,
+    "q": 23.859,
+    "quem": "Molho pizza",
+    "quando": "2026-11-30T16:25:08-03:00"
    }
   ]
  }
