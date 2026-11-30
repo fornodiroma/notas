@@ -1,7 +1,7 @@
 {
  "versao": 4,
  "dia": "2026-11-29",
- "quando": "2026-11-30T16:54:42-03:00",
+ "quando": "2026-11-30T16:55:17-03:00",
  "quem": "Molho pizza",
  "obs": "",
  "tipo": "parcial",
@@ -50,7 +50,8 @@
   "x_etiqueta": 5000,
   "x_papel_xadrez": 6,
   "x_sacola_g": 200,
-  "x_sacola_p": 300
+  "x_sacola_p": 300,
+  "x_detergente": 2
  },
  "detalhe": {
   "mussarela_kg": {
@@ -502,17 +503,30 @@
      "qtd": 3
     }
    ]
+  },
+  "x_detergente": {
+   "local": "Limpeza",
+   "total": 2,
+   "zero": false,
+   "solto": 0,
+   "linhas": [
+    {
+     "emb": "Frasco de 500 ml",
+     "fator": 0.5,
+     "qtd": 4
+    }
+   ]
   }
  },
  "contadores": [
   {
    "quem": "Molho pizza",
    "quando": "2026-11-30T16:09:20-03:00",
-   "n": 43,
+   "n": 44,
    "origem": "painel",
    "rodada": 1,
    "auto": true,
-   "ate": "2026-11-30T16:54:42-03:00"
+   "ate": "2026-11-30T16:55:17-03:00"
   }
  ],
  "rodadas": {
@@ -858,6 +872,14 @@
     "q": 300,
     "quem": "Molho pizza",
     "quando": "2026-11-30T16:54:42-03:00"
+   }
+  ],
+  "x_detergente": [
+   {
+    "r": 1,
+    "q": 2,
+    "quem": "Molho pizza",
+    "quando": "2026-11-30T16:55:17-03:00"
    }
   ]
  }
