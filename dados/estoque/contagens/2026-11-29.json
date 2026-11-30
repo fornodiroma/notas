@@ -1,7 +1,7 @@
 {
  "versao": 4,
  "dia": "2026-11-29",
- "quando": "2026-11-30T16:22:03-03:00",
+ "quando": "2026-11-30T16:24:09-03:00",
  "quem": "Molho pizza",
  "obs": "",
  "tipo": "parcial",
@@ -13,7 +13,8 @@
   "blend_burger_kg": 14.6,
   "frango_kg": 15.235,
   "bacon_fatiado_kg": 10.034,
-  "presunto_kg": 9.677
+  "presunto_kg": 9.677,
+  "bacon_kg": 1.1
  },
  "detalhe": {
   "mussarela_kg": {
@@ -75,17 +76,24 @@
    "zero": false,
    "solto": 9.677,
    "linhas": []
+  },
+  "bacon_kg": {
+   "local": "Câmara fria",
+   "total": 1.1,
+   "zero": false,
+   "solto": 1.1,
+   "linhas": []
   }
  },
  "contadores": [
   {
    "quem": "Molho pizza",
    "quando": "2026-11-30T16:09:20-03:00",
-   "n": 6,
+   "n": 7,
    "origem": "painel",
    "rodada": 1,
    "auto": true,
-   "ate": "2026-11-30T16:22:03-03:00"
+   "ate": "2026-11-30T16:24:09-03:00"
   }
  ],
  "rodadas": {
@@ -135,6 +143,14 @@
     "q": 9.677,
     "quem": "Molho pizza",
     "quando": "2026-11-30T16:22:03-03:00"
+   }
+  ],
+  "bacon_kg": [
+   {
+    "r": 1,
+    "q": 1.1,
+    "quem": "Molho pizza",
+    "quando": "2026-11-30T16:24:09-03:00"
    }
   ]
  }
