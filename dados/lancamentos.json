@@ -317,5 +317,32 @@
   ],
   "fornecedor": "Laralac",
   "vencimento": "2026-12-02"
+ },
+ {
+  "id": "sn-1796058139479",
+  "data": "2026-11-26",
+  "tipo": "saida",
+  "valor": 1017,
+  "categoria": "MERCADORIA (mercado/hortifruti sem nota)",
+  "descricao": "Sem nota — Distribuidora Varejista Melo (pão)",
+  "local": "Distribuidora Varejista Melo (pão)",
+  "pagamento": "a-prazo",
+  "origem": "chat",
+  "quando": "2026-11-30T14:02:19-03:00",
+  "quem": "Claude (a pedido do Daniel)",
+  "itens": [
+   {
+    "slug": "pao_brioche_un",
+    "nome": "Pão brioche (burger)",
+    "emb": "",
+    "fator": 1,
+    "n": 900,
+    "qtd": 900,
+    "unidade": "un",
+    "brl": 1017
+   }
+  ],
+  "fornecedor": "Distribuidora Varejista Melo (pão)",
+  "vencimento": "2026-12-02"
  }
 ]
