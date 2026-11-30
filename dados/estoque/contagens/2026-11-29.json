@@ -1,7 +1,7 @@
 {
  "versao": 4,
  "dia": "2026-11-29",
- "quando": "2026-11-30T16:49:30-03:00",
+ "quando": "2026-11-30T16:52:02-03:00",
  "quem": "Molho pizza",
  "obs": "",
  "tipo": "parcial",
@@ -34,7 +34,15 @@
   "oleo_fritura_l": 15.8,
   "sal_kg": 13,
   "x_fuba": 20,
-  "oregano_kg": 1.5
+  "oregano_kg": 1.5,
+  "refri_kuat_guarana_15l_un": 0,
+  "refri_coca_original_2l_un": 13,
+  "refri_coca_zero_2l_un": 27,
+  "refri_guarana_antarctica_15l_un": 0,
+  "lata_coca_un": 91,
+  "lata_coca_zero_un": 28,
+  "lata_guarana_zero_un": 26,
+  "lata_guarana_un": 71
  },
  "detalhe": {
   "mussarela_kg": {
@@ -320,17 +328,85 @@
      "qtd": 3
     }
    ]
+  },
+  "refri_kuat_guarana_15l_un": {
+   "local": "Bebidas",
+   "total": 0,
+   "zero": true,
+   "solto": 0,
+   "linhas": []
+  },
+  "refri_coca_original_2l_un": {
+   "local": "Bebidas",
+   "total": 13,
+   "zero": false,
+   "solto": 4,
+   "linhas": [
+    {
+     "emb": "Fardo com 9",
+     "fator": 9,
+     "qtd": 1
+    }
+   ]
+  },
+  "refri_coca_zero_2l_un": {
+   "local": "Bebidas",
+   "total": 27,
+   "zero": false,
+   "solto": 0,
+   "linhas": [
+    {
+     "emb": "Fardo com 9",
+     "fator": 9,
+     "qtd": 3
+    }
+   ]
+  },
+  "refri_guarana_antarctica_15l_un": {
+   "local": "Bebidas",
+   "total": 0,
+   "zero": true,
+   "solto": 0,
+   "linhas": []
+  },
+  "lata_coca_un": {
+   "local": "Bebidas",
+   "total": 91,
+   "zero": false,
+   "solto": 91,
+   "linhas": []
+  },
+  "lata_coca_zero_un": {
+   "local": "Bebidas",
+   "total": 28,
+   "zero": false,
+   "solto": 28,
+   "linhas": []
+  },
+  "lata_guarana_zero_un": {
+   "local": "Bebidas",
+   "total": 26,
+   "zero": false,
+   "solto": 26,
+   "linhas": []
+  },
+  "lata_guarana_un": {
+   "local": "Bebidas",
+   "total": 71,
+   "zero": false,
+   "solto": 71,
+   "linhas": []
   }
  },
  "contadores": [
   {
    "quem": "Molho pizza",
    "quando": "2026-11-30T16:09:20-03:00",
-   "n": 27,
+   "n": 35,
    "origem": "painel",
    "rodada": 1,
    "auto": true,
-   "ate": "2026-11-30T16:49:30-03:00"
+   "ate": "2026-11-30T16:52:02-03:00"
   }
  ],
  "rodadas": {
@@ -548,6 +624,70 @@
     "q": 1.5,
     "quem": "Molho pizza",
     "quando": "2026-11-30T16:49:30-03:00"
+   }
+  ],
+  "refri_kuat_guarana_15l_un": [
+   {
+    "r": 1,
+    "q": 0,
+    "quem": "Molho pizza",
+    "quando": "2026-11-30T16:52:02-03:00"
+   }
+  ],
+  "refri_coca_original_2l_un": [
+   {
+    "r": 1,
+    "q": 13,
+    "quem": "Molho pizza",
+    "quando": "2026-11-30T16:52:02-03:00"
+   }
+  ],
+  "refri_coca_zero_2l_un": [
+   {
+    "r": 1,
+    "q": 27,
+    "quem": "Molho pizza",
+    "quando": "2026-11-30T16:52:02-03:00"
+   }
+  ],
+  "refri_guarana_antarctica_15l_un": [
+   {
+    "r": 1,
+    "q": 0,
+    "quem": "Molho pizza",
+    "quando": "2026-11-30T16:52:02-03:00"
+   }
+  ],
+  "lata_coca_un": [
+   {
+    "r": 1,
+    "q": 91,
+    "quem": "Molho pizza",
+    "quando": "2026-11-30T16:52:02-03:00"
+   }
+  ],
+  "lata_coca_zero_un": [
+   {
+    "r": 1,
+    "q": 28,
+    "quem": "Molho pizza",
+    "quando": "2026-11-30T16:52:02-03:00"
+   }
+  ],
+  "lata_guarana_zero_un": [
+   {
+    "r": 1,
+    "q": 26,
+    "quem": "Molho pizza",
+    "quando": "2026-11-30T16:52:02-03:00"
+   }
+  ],
+  "lata_guarana_un": [
+   {
+    "r": 1,
+    "q": 71,
+    "quem": "Molho pizza",
+    "quando": "2026-11-30T16:52:02-03:00"
    }
   ]
  }
