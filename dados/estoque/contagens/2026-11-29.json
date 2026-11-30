@@ -1,7 +1,7 @@
 {
  "versao": 4,
  "dia": "2026-11-29",
- "quando": "2026-11-30T16:28:04-03:00",
+ "quando": "2026-11-30T16:29:39-03:00",
  "quem": "Molho pizza",
  "obs": "",
  "tipo": "parcial",
@@ -17,7 +17,8 @@
   "bacon_kg": 1.1,
   "catupiry_kg": 23.859,
   "cheddar_fatiado_kg": 9.571,
-  "batata_palito_kg": 20.1
+  "batata_palito_kg": 20.1,
+  "ovo_un": 73
  },
  "detalhe": {
   "mussarela_kg": {
@@ -125,17 +126,30 @@
      "qtd": 1
     }
    ]
+  },
+  "ovo_un": {
+   "local": "Câmara fria",
+   "total": 73,
+   "zero": false,
+   "solto": 13,
+   "linhas": [
+    {
+     "emb": "Bandeja de 30 un",
+     "fator": 30,
+     "qtd": 2
+    }
+   ]
   }
  },
  "contadores": [
   {
    "quem": "Molho pizza",
    "quando": "2026-11-30T16:09:20-03:00",
-   "n": 10,
+   "n": 11,
    "origem": "painel",
    "rodada": 1,
    "auto": true,
-   "ate": "2026-11-30T16:28:04-03:00"
+   "ate": "2026-11-30T16:29:39-03:00"
   }
  ],
  "rodadas": {
@@ -217,6 +231,14 @@
     "q": 20.1,
     "quem": "Molho pizza",
     "quando": "2026-11-30T16:28:04-03:00"
+   }
+  ],
+  "ovo_un": [
+   {
+    "r": 1,
+    "q": 73,
+    "quem": "Molho pizza",
+    "quando": "2026-11-30T16:29:39-03:00"
    }
   ]
  }
