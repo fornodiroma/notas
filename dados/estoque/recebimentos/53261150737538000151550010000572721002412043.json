@@ -1,0 +1,122 @@
+{
+ "versao": 1,
+ "chave": "53261150737538000151550010000572721002412043",
+ "num": "57272",
+ "forn": "Top Frios Food",
+ "emissao": "2026-11-27",
+ "dia": "2026-11-30",
+ "quando": "2026-11-30T16:11:29-03:00",
+ "quem": "Daniel",
+ "obs": "Entrada confirmada pelo Claude a pedido do Daniel (terminal, 30/11/2026: \"Confirma as 4\"; a mercadoria chegou antes do fechamento de domingo 29/11), sem conferência item a item.",
+ "origem": "lote",
+ "itens": {
+  "1": {
+   "st": "ok",
+   "qcom": 1.0,
+   "ucom": "UN",
+   "chegou": 1.0,
+   "slug": "cheddar_kg",
+   "fator": 1.2,
+   "un": "kg"
+  },
+  "2": {
+   "st": "ok",
+   "qcom": 1.0,
+   "ucom": "UN",
+   "chegou": 1.0,
+   "slug": "cheddar_kg",
+   "fator": 1.5,
+   "un": "kg"
+  },
+  "3": {
+   "st": "ok",
+   "qcom": 1.0,
+   "ucom": "UN",
+   "chegou": 1.0,
+   "slug": "cheddar_kg",
+   "fator": 1.2,
+   "un": "kg"
+  },
+  "4": {
+   "st": "ok",
+   "qcom": 1.0,
+   "ucom": "UN",
+   "chegou": 1.0,
+   "slug": "cheddar_kg",
+   "fator": 1.2,
+   "un": "kg"
+  },
+  "5": {
+   "st": "ok",
+   "qcom": 8.1,
+   "ucom": "KG",
+   "chegou": 8.1,
+   "slug": "bacon_fatiado_kg",
+   "fator": 1.0,
+   "un": "kg"
+  },
+  "6": {
+   "st": "ok",
+   "qcom": 2.0,
+   "ucom": "CX",
+   "chegou": 2.0,
+   "slug": "oleo_l",
+   "fator": 18.0,
+   "un": "L"
+  },
+  "7": {
+   "st": "ok",
+   "qcom": 12.0,
+   "ucom": "UN",
+   "chegou": 12.0,
+   "slug": "molho_kg",
+   "fator": 1.7,
+   "un": "kg"
+  },
+  "8": {
+   "st": "ok",
+   "qcom": 4.0,
+   "ucom": "UN",
+   "chegou": 4.0,
+   "slug": "cheddar_fatiado_kg",
+   "fator": 2.27,
+   "un": "kg"
+  },
+  "9": {
+   "st": "ok",
+   "qcom": 2.0,
+   "ucom": "CX",
+   "chegou": 2.0,
+   "slug": "batata_palito_kg",
+   "fator": 14.0,
+   "un": "kg"
+  },
+  "10": {
+   "st": "ok",
+   "qcom": 90.15,
+   "ucom": "KG",
+   "chegou": 90.15,
+   "slug": "calabresa_kg",
+   "fator": 1.0,
+   "un": "kg"
+  },
+  "11": {
+   "st": "ok",
+   "qcom": 2.0,
+   "ucom": "UN",
+   "chegou": 2.0,
+   "slug": "oregano_kg",
+   "fator": 0.5,
+   "un": "kg"
+  },
+  "12": {
+   "st": "ok",
+   "qcom": 32.0,
+   "ucom": "UN",
+   "chegou": 32.0,
+   "slug": "catupiry_kg",
+   "fator": 1.8,
+   "un": "kg"
+  }
+ }
+}

@@ -1,0 +1,302 @@
+{
+ "versao": 1,
+ "chave": "53261107738069001138550010000066971156192237",
+ "num": "6697",
+ "forn": "S.a. Atacadista De Alimentos Ltda-15",
+ "emissao": "2026-11-26",
+ "dia": "2026-11-30",
+ "quando": "2026-11-30T16:11:29-03:00",
+ "quem": "Daniel",
+ "obs": "Entrada confirmada pelo Claude a pedido do Daniel (terminal, 30/11/2026: \"Confirma as 4\"; a mercadoria chegou antes do fechamento de domingo 29/11), sem conferência item a item.",
+ "origem": "lote",
+ "itens": {
+  "1": {
+   "st": "ok",
+   "qcom": 4.23,
+   "ucom": "KG",
+   "chegou": 4.23,
+   "slug": "mussarela_kg",
+   "fator": 1.0,
+   "un": "kg"
+  },
+  "2": {
+   "st": "ok",
+   "qcom": 4.145,
+   "ucom": "KG",
+   "chegou": 4.145,
+   "slug": "mussarela_kg",
+   "fator": 1.0,
+   "un": "kg"
+  },
+  "3": {
+   "st": "ok",
+   "qcom": 4.18,
+   "ucom": "KG",
+   "chegou": 4.18,
+   "slug": "mussarela_kg",
+   "fator": 1.0,
+   "un": "kg"
+  },
+  "4": {
+   "st": "ok",
+   "qcom": 4.225,
+   "ucom": "KG",
+   "chegou": 4.225,
+   "slug": "mussarela_kg",
+   "fator": 1.0,
+   "un": "kg"
+  },
+  "5": {
+   "st": "ok",
+   "qcom": 4.175,
+   "ucom": "KG",
+   "chegou": 4.175,
+   "slug": "mussarela_kg",
+   "fator": 1.0,
+   "un": "kg"
+  },
+  "6": {
+   "st": "ok",
+   "qcom": 3.995,
+   "ucom": "KG",
+   "chegou": 3.995,
+   "slug": "mussarela_kg",
+   "fator": 1.0,
+   "un": "kg"
+  },
+  "7": {
+   "st": "ok",
+   "qcom": 4.225,
+   "ucom": "KG",
+   "chegou": 4.225,
+   "slug": "mussarela_kg",
+   "fator": 1.0,
+   "un": "kg"
+  },
+  "8": {
+   "st": "ok",
+   "qcom": 4.185,
+   "ucom": "KG",
+   "chegou": 4.185,
+   "slug": "mussarela_kg",
+   "fator": 1.0,
+   "un": "kg"
+  },
+  "9": {
+   "st": "ok",
+   "qcom": 4.2,
+   "ucom": "KG",
+   "chegou": 4.2,
+   "slug": "mussarela_kg",
+   "fator": 1.0,
+   "un": "kg"
+  },
+  "10": {
+   "st": "ok",
+   "qcom": 4.055,
+   "ucom": "KG",
+   "chegou": 4.055,
+   "slug": "mussarela_kg",
+   "fator": 1.0,
+   "un": "kg"
+  },
+  "11": {
+   "st": "ok",
+   "qcom": 4.255,
+   "ucom": "KG",
+   "chegou": 4.255,
+   "slug": "mussarela_kg",
+   "fator": 1.0,
+   "un": "kg"
+  },
+  "12": {
+   "st": "ok",
+   "qcom": 4.105,
+   "ucom": "KG",
+   "chegou": 4.105,
+   "slug": "mussarela_kg",
+   "fator": 1.0,
+   "un": "kg"
+  },
+  "13": {
+   "st": "ok",
+   "qcom": 4.13,
+   "ucom": "KG",
+   "chegou": 4.13,
+   "slug": "mussarela_kg",
+   "fator": 1.0,
+   "un": "kg"
+  },
+  "14": {
+   "st": "ok",
+   "qcom": 4.195,
+   "ucom": "KG",
+   "chegou": 4.195,
+   "slug": "mussarela_kg",
+   "fator": 1.0,
+   "un": "kg"
+  },
+  "15": {
+   "st": "ok",
+   "qcom": 4.125,
+   "ucom": "KG",
+   "chegou": 4.125,
+   "slug": "mussarela_kg",
+   "fator": 1.0,
+   "un": "kg"
+  },
+  "16": {
+   "st": "ok",
+   "qcom": 4.16,
+   "ucom": "KG",
+   "chegou": 4.16,
+   "slug": "mussarela_kg",
+   "fator": 1.0,
+   "un": "kg"
+  },
+  "17": {
+   "st": "ok",
+   "qcom": 4.245,
+   "ucom": "KG",
+   "chegou": 4.245,
+   "slug": "mussarela_kg",
+   "fator": 1.0,
+   "un": "kg"
+  },
+  "18": {
+   "st": "ok",
+   "qcom": 4.14,
+   "ucom": "KG",
+   "chegou": 4.14,
+   "slug": "mussarela_kg",
+   "fator": 1.0,
+   "un": "kg"
+  },
+  "19": {
+   "st": "ok",
+   "qcom": 4.235,
+   "ucom": "KG",
+   "chegou": 4.235,
+   "slug": "mussarela_kg",
+   "fator": 1.0,
+   "un": "kg"
+  },
+  "20": {
+   "st": "ok",
+   "qcom": 4.32,
+   "ucom": "KG",
+   "chegou": 4.32,
+   "slug": "mussarela_kg",
+   "fator": 1.0,
+   "un": "kg"
+  },
+  "21": {
+   "st": "ok",
+   "qcom": 4.12,
+   "ucom": "KG",
+   "chegou": 4.12,
+   "slug": "mussarela_kg",
+   "fator": 1.0,
+   "un": "kg"
+  },
+  "22": {
+   "st": "ok",
+   "qcom": 4.18,
+   "ucom": "KG",
+   "chegou": 4.18,
+   "slug": "mussarela_kg",
+   "fator": 1.0,
+   "un": "kg"
+  },
+  "23": {
+   "st": "ok",
+   "qcom": 4.22,
+   "ucom": "KG",
+   "chegou": 4.22,
+   "slug": "mussarela_kg",
+   "fator": 1.0,
+   "un": "kg"
+  },
+  "24": {
+   "st": "ok",
+   "qcom": 4.075,
+   "ucom": "KG",
+   "chegou": 4.075,
+   "slug": "mussarela_kg",
+   "fator": 1.0,
+   "un": "kg"
+  },
+  "25": {
+   "st": "ok",
+   "qcom": 25.21,
+   "ucom": "KG",
+   "chegou": 25.21,
+   "slug": "mussarela_kg",
+   "fator": 1.0,
+   "un": "kg"
+  },
+  "26": {
+   "st": "ok",
+   "qcom": 25.25,
+   "ucom": "KG",
+   "chegou": 25.25,
+   "slug": "mussarela_kg",
+   "fator": 1.0,
+   "un": "kg"
+  },
+  "27": {
+   "st": "ok",
+   "qcom": 25.29,
+   "ucom": "KG",
+   "chegou": 25.29,
+   "slug": "mussarela_kg",
+   "fator": 1.0,
+   "un": "kg"
+  },
+  "28": {
+   "st": "ok",
+   "qcom": 25.33,
+   "ucom": "KG",
+   "chegou": 25.33,
+   "slug": "mussarela_kg",
+   "fator": 1.0,
+   "un": "kg"
+  },
+  "29": {
+   "st": "ok",
+   "qcom": 25.62,
+   "ucom": "KG",
+   "chegou": 25.62,
+   "slug": "mussarela_kg",
+   "fator": 1.0,
+   "un": "kg"
+  },
+  "30": {
+   "st": "ok",
+   "qcom": 25.54,
+   "ucom": "KG",
+   "chegou": 25.54,
+   "slug": "mussarela_kg",
+   "fator": 1.0,
+   "un": "kg"
+  },
+  "31": {
+   "st": "ok",
+   "qcom": 25.43,
+   "ucom": "KG",
+   "chegou": 25.43,
+   "slug": "mussarela_kg",
+   "fator": 1.0,
+   "un": "kg"
+  },
+  "32": {
+   "st": "ok",
+   "qcom": 25.38,
+   "ucom": "KG",
+   "chegou": 25.38,
+   "slug": "mussarela_kg",
+   "fator": 1.0,
+   "un": "kg"
+  }
+ }
+}

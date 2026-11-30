@@ -1,0 +1,86 @@
+{
+ "versao": 1,
+ "chave": "53261175315333034356550010001547881754287854",
+ "num": "154788",
+ "forn": "Atacadao",
+ "emissao": "2026-11-27",
+ "dia": "2026-11-30",
+ "quando": "2026-11-30T16:11:29-03:00",
+ "quem": "Daniel",
+ "obs": "Entrada confirmada pelo Claude a pedido do Daniel (terminal, 30/11/2026: \"Confirma as 4\"; a mercadoria chegou antes do fechamento de domingo 29/11), sem conferência item a item.",
+ "origem": "lote",
+ "itens": {
+  "1": {
+   "st": "ok",
+   "qcom": 13.0,
+   "ucom": "UND9",
+   "chegou": 13.0,
+   "slug": "farinha_kg",
+   "fator": 5.0,
+   "un": "kg"
+  },
+  "2": {
+   "st": "ok",
+   "qcom": 1.38,
+   "ucom": "KG9",
+   "chegou": 1.38,
+   "slug": "pimentao_kg",
+   "fator": 1.0,
+   "un": "kg"
+  },
+  "3": {
+   "st": "ok",
+   "qcom": 3.235,
+   "ucom": "KG9",
+   "chegou": 3.235,
+   "slug": "banana_kg",
+   "fator": 1.0,
+   "un": "kg"
+  },
+  "4": {
+   "st": "ok",
+   "qcom": 20.0,
+   "ucom": "EMB1",
+   "chegou": 20.0,
+   "slug": "refri_kuat_guarana_15l_un",
+   "fator": 12.0,
+   "un": "un"
+  },
+  "5": {
+   "st": "ok",
+   "qcom": 14.0,
+   "ucom": "UND9",
+   "chegou": 14.0,
+   "slug": "farinha_kg",
+   "fator": 5.0,
+   "un": "kg"
+  },
+  "6": {
+   "st": "ok",
+   "qcom": 7.0,
+   "ucom": "CXA2",
+   "chegou": 7.0,
+   "slug": "lata_coca_un",
+   "fator": 12.0,
+   "un": "un"
+  },
+  "7": {
+   "st": "ok",
+   "qcom": 4.0,
+   "ucom": "CXA1",
+   "chegou": 4.0,
+   "slug": "lata_coca_zero_un",
+   "fator": 6.0,
+   "un": "un"
+  },
+  "8": {
+   "st": "ok",
+   "qcom": 6.0,
+   "ucom": "FDO1",
+   "chegou": 6.0,
+   "slug": "refri_coca_original_2l_un",
+   "fator": 9.0,
+   "un": "un"
+  }
+ }
+}
