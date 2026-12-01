@@ -1383,6 +1383,20 @@
    "lanc_forn": "Qualicarnes — Mesquita Indústria de Alimentos (blend)",
    "pago_em": "2026-11-27",
    "obs_baixa": "30/11: paga adiantada pelo Pix de R$ 16.009,00 à Mesquita em 27/11 11:38 (700 kg × R$ 22,87) · 30/11: no DRE, R$ 1.829,60 em nov (sn-1796065893499) e R$ 14.179,40 em dez (sn-1796068636365)"
+  },
+  {
+   "id": "dup-53261150737538000151550010000573411002415963-001",
+   "desc": "NF 57341 — Top Frios Food Ltda",
+   "forn": "Top Frios Food Ltda",
+   "valor": 3118.12,
+   "venc": "2026-12-07",
+   "comp": "2026-11-30",
+   "cat": "FORNECEDOR",
+   "pago": false,
+   "nf": "57341",
+   "conf": false,
+   "chave": "53261150737538000151550010000573411002415963",
+   "vnf": 3118.12
   }
  ],
  "notas": {
@@ -5688,6 +5702,35 @@
    "tpag": "03",
    "tem_dup": false,
    "n_dup": 0,
+   "soma_dup_ok": true
+  },
+  "53261150737538000151550010000573411002415963": {
+   "status": "pendente",
+   "forn": "TOP FRIOS FOOD LTDA",
+   "cnpj": "50737538000151",
+   "nf": "57341",
+   "emissao": "2026-11-30",
+   "vnf": 3118.12,
+   "criada_em": "2026-12-01T09:08:58-03:00",
+   "hist": [
+    {
+     "ev": "importada",
+     "quando": "2026-12-01T09:08:58-03:00",
+     "por": "robo",
+     "obs": "XML completo"
+    },
+    {
+     "ev": "conta_gerada",
+     "quando": "2026-12-01T09:08:58-03:00",
+     "por": "robo",
+     "obs": "1 boleto(s): dup-53261150737538000151550010000573411002415963-001"
+    }
+   ],
+   "resumo": false,
+   "sem_xml": false,
+   "tpag": "14",
+   "tem_dup": true,
+   "n_dup": 1,
    "soma_dup_ok": true
   }
  },
