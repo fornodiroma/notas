@@ -1,6 +1,61 @@
 {
- "atualizado": "2026-12-01T08:42:36-03:00",
+ "atualizado": "2026-12-01T14:46:24-03:00",
  "itens": [
+  {
+   "loja": "Casa da Pizza",
+   "comp_ini": "2026-11-30",
+   "comp_fim": "2026-11-30",
+   "tipo": "REPASSE",
+   "valor": 241.25,
+   "status": "SCHEDULED",
+   "pgto": "2026-12-30",
+   "doc": "61578523000104",
+   "banco": ""
+  },
+  {
+   "loja": "Casa da Pizza",
+   "comp_ini": "2026-11-30",
+   "comp_fim": "2026-11-30",
+   "tipo": "REPASSE",
+   "valor": 88.71,
+   "status": "SCHEDULED",
+   "pgto": "2026-12-30",
+   "doc": "61578523000104",
+   "banco": ""
+  },
+  {
+   "loja": "Casa da Pizza",
+   "comp_ini": "2026-11-30",
+   "comp_fim": "2026-11-30",
+   "tipo": "SALDO POSITIVO",
+   "valor": 241.25,
+   "status": "CLOSED",
+   "pgto": "2026-12-30",
+   "doc": "",
+   "banco": ""
+  },
+  {
+   "loja": "Casa da Pizza",
+   "comp_ini": "2026-11-30",
+   "comp_fim": "2026-11-30",
+   "tipo": "SALDO POSITIVO",
+   "valor": 88.71,
+   "status": "CLOSED",
+   "pgto": "2026-12-30",
+   "doc": "",
+   "banco": ""
+  },
+  {
+   "loja": "Casa da Pizza",
+   "comp_ini": "2026-12-01",
+   "comp_fim": "2026-12-06",
+   "tipo": "SALDO POSITIVO",
+   "valor": 212.44,
+   "status": "OPEN",
+   "pgto": "2026-12-30",
+   "doc": "",
+   "banco": ""
+  },
   {
    "loja": "Casa da Pizza",
    "comp_ini": "2026-11-23",
@@ -141,8 +196,8 @@
    "valor": 2298.21,
    "status": "SCHEDULED",
    "pgto": "2026-12-02",
-   "doc": "61578523000104",
-   "banco": ""
+   "doc": "52327260000170",
+   "banco": "ITAÚ UNIBANCO S.A."
   },
   {
    "loja": "Casa da Pizza",
@@ -520,6 +575,61 @@
   },
   {
    "loja": "Forno & Sabor",
+   "comp_ini": "2026-11-30",
+   "comp_fim": "2026-11-30",
+   "tipo": "REPASSE",
+   "valor": 95.59,
+   "status": "SCHEDULED",
+   "pgto": "2026-12-30",
+   "doc": "62102105000109",
+   "banco": ""
+  },
+  {
+   "loja": "Forno & Sabor",
+   "comp_ini": "2026-11-30",
+   "comp_fim": "2026-11-30",
+   "tipo": "REPASSE",
+   "valor": 358.8,
+   "status": "SCHEDULED",
+   "pgto": "2026-12-30",
+   "doc": "62102105000109",
+   "banco": ""
+  },
+  {
+   "loja": "Forno & Sabor",
+   "comp_ini": "2026-11-30",
+   "comp_fim": "2026-11-30",
+   "tipo": "SALDO POSITIVO",
+   "valor": 95.59,
+   "status": "CLOSED",
+   "pgto": "2026-12-30",
+   "doc": "",
+   "banco": ""
+  },
+  {
+   "loja": "Forno & Sabor",
+   "comp_ini": "2026-11-30",
+   "comp_fim": "2026-11-30",
+   "tipo": "SALDO POSITIVO",
+   "valor": 358.8,
+   "status": "CLOSED",
+   "pgto": "2026-12-30",
+   "doc": "",
+   "banco": ""
+  },
+  {
+   "loja": "Forno & Sabor",
+   "comp_ini": "2026-12-01",
+   "comp_fim": "2026-12-06",
+   "tipo": "SALDO POSITIVO",
+   "valor": 57.63,
+   "status": "OPEN",
+   "pgto": "2026-12-30",
+   "doc": "",
+   "banco": ""
+  },
+  {
+   "loja": "Forno & Sabor",
    "comp_ini": "2026-11-23",
    "comp_fim": "2026-11-29",
    "tipo": "REPASSE",
@@ -654,9 +764,64 @@
    "loja": "Forno & Sabor",
    "comp_ini": "2026-11-02",
    "comp_fim": "2026-11-08",
+   "tipo": "REGISTRO_RECEBIVEIS",
+   "valor": 425.36,
+   "status": "SCHEDULED",
+   "pgto": "2026-12-02",
+   "doc": "62102105000109",
+   "banco": ""
+  },
+  {
+   "loja": "Forno & Sabor",
+   "comp_ini": "2026-11-02",
+   "comp_fim": "2026-11-08",
    "tipo": "RENEGOCIADA",
    "valor": 3247.29,
    "status": "TRANSFER_RENEGOTIATED",
+   "pgto": "2026-12-02",
+   "doc": "62102105000109",
+   "banco": ""
+  },
+  {
+   "loja": "Forno & Sabor",
+   "comp_ini": "2026-11-02",
+   "comp_fim": "2026-11-08",
+   "tipo": "REGISTRO_RECEBIVEIS",
+   "valor": 219.72,
+   "status": "SCHEDULED",
+   "pgto": "2026-12-02",
+   "doc": "62102105000109",
+   "banco": ""
+  },
+  {
+   "loja": "Forno & Sabor",
+   "comp_ini": "2026-11-02",
+   "comp_fim": "2026-11-08",
+   "tipo": "REGISTRO_RECEBIVEIS",
+   "valor": 402.43,
+   "status": "SCHEDULED",
+   "pgto": "2026-12-02",
+   "doc": "62102105000109",
+   "banco": ""
+  },
+  {
+   "loja": "Forno & Sabor",
+   "comp_ini": "2026-11-02",
+   "comp_fim": "2026-11-08",
+   "tipo": "REGISTRO_RECEBIVEIS",
+   "valor": 63.51,
+   "status": "SCHEDULED",
+   "pgto": "2026-12-02",
+   "doc": "62102105000109",
+   "banco": ""
+  },
+  {
+   "loja": "Forno & Sabor",
+   "comp_ini": "2026-11-02",
+   "comp_fim": "2026-11-08",
+   "tipo": "REGISTRO_RECEBIVEIS",
+   "valor": 156.51,
+   "status": "SCHEDULED",
    "pgto": "2026-12-02",
    "doc": "62102105000109",
    "banco": ""
@@ -680,8 +845,8 @@
    "valor": 3247.29,
    "status": "SCHEDULED",
    "pgto": "2026-12-02",
-   "doc": "62102105000109",
-   "banco": ""
+   "doc": "52327260000170",
+   "banco": "ITAÚ UNIBANCO S.A."
   },
   {
    "loja": "Forno & Sabor",
@@ -1015,6 +1180,72 @@
   },
   {
    "loja": "Forno Di Roma",
+   "comp_ini": "2026-11-30",
+   "comp_fim": "2026-11-30",
+   "tipo": "REPASSE",
+   "valor": 2130.52,
+   "status": "SCHEDULED",
+   "pgto": "2026-12-30",
+   "doc": "61556983000131",
+   "banco": ""
+  },
+  {
+   "loja": "Forno Di Roma",
+   "comp_ini": "2026-11-30",
+   "comp_fim": "2026-11-30",
+   "tipo": "REPASSE",
+   "valor": 1296.13,
+   "status": "SCHEDULED",
+   "pgto": "2026-12-30",
+   "doc": "61556983000131",
+   "banco": ""
+  },
+  {
+   "loja": "Forno Di Roma",
+   "comp_ini": "2026-11-30",
+   "comp_fim": "2026-11-30",
+   "tipo": "SALDO POSITIVO",
+   "valor": 2130.52,
+   "status": "CLOSED",
+   "pgto": "2026-12-30",
+   "doc": "",
+   "banco": ""
+  },
+  {
+   "loja": "Forno Di Roma",
+   "comp_ini": "2026-11-30",
+   "comp_fim": "2026-11-30",
+   "tipo": "SALDO POSITIVO",
+   "valor": 1296.13,
+   "status": "CLOSED",
+   "pgto": "2026-12-30",
+   "doc": "",
+   "banco": ""
+  },
+  {
+   "loja": "Forno Di Roma",
+   "comp_ini": "2026-12-01",
+   "comp_fim": "2026-12-06",
+   "tipo": "SALDO POSITIVO",
+   "valor": 658.82,
+   "status": "OPEN",
+   "pgto": "2026-12-30",
+   "doc": "",
+   "banco": ""
+  },
+  {
+   "loja": "Forno Di Roma",
+   "comp_ini": "2026-12-01",
+   "comp_fim": "2026-12-06",
+   "tipo": "SALDO POSITIVO",
+   "valor": 327.33,
+   "status": "OPEN",
+   "pgto": "2026-12-30",
+   "doc": "",
+   "banco": ""
+  },
+  {
+   "loja": "Forno Di Roma",
    "comp_ini": "2026-11-23",
    "comp_fim": "2026-11-29",
    "tipo": "REPASSE",
@@ -1274,8 +1505,8 @@
    "valor": 14073.24,
    "status": "SCHEDULED",
    "pgto": "2026-12-02",
-   "doc": "61556983000131",
-   "banco": ""
+   "doc": "52327260000170",
+   "banco": "ITAÚ UNIBANCO S.A."
   },
   {
    "loja": "Forno Di Roma",
@@ -1840,6 +2071,72 @@
   },
   {
    "loja": "Mestre Burguer / Fastburger",
+   "comp_ini": "2026-11-30",
+   "comp_fim": "2026-11-30",
+   "tipo": "REPASSE",
+   "valor": 169.56,
+   "status": "SCHEDULED",
+   "pgto": "2026-12-30",
+   "doc": "61572231000164",
+   "banco": ""
+  },
+  {
+   "loja": "Mestre Burguer / Fastburger",
+   "comp_ini": "2026-11-30",
+   "comp_fim": "2026-11-30",
+   "tipo": "REPASSE",
+   "valor": 139.89,
+   "status": "SCHEDULED",
+   "pgto": "2026-12-30",
+   "doc": "61572231000164",
+   "banco": ""
+  },
+  {
+   "loja": "Mestre Burguer / Fastburger",
+   "comp_ini": "2026-11-30",
+   "comp_fim": "2026-11-30",
+   "tipo": "SALDO POSITIVO",
+   "valor": 169.56,
+   "status": "CLOSED",
+   "pgto": "2026-12-30",
+   "doc": "",
+   "banco": ""
+  },
+  {
+   "loja": "Mestre Burguer / Fastburger",
+   "comp_ini": "2026-11-30",
+   "comp_fim": "2026-11-30",
+   "tipo": "SALDO POSITIVO",
+   "valor": 139.89,
+   "status": "CLOSED",
+   "pgto": "2026-12-30",
+   "doc": "",
+   "banco": ""
+  },
+  {
+   "loja": "Mestre Burguer / Fastburger",
+   "comp_ini": "2026-12-01",
+   "comp_fim": "2026-12-06",
+   "tipo": "SALDO POSITIVO",
+   "valor": 295.04,
+   "status": "OPEN",
+   "pgto": "2026-12-30",
+   "doc": "",
+   "banco": ""
+  },
+  {
+   "loja": "Mestre Burguer / Fastburger",
+   "comp_ini": "2026-12-01",
+   "comp_fim": "2026-12-06",
+   "tipo": "SALDO POSITIVO",
+   "valor": 48.31,
+   "status": "OPEN",
+   "pgto": "2026-12-30",
+   "doc": "",
+   "banco": ""
+  },
+  {
+   "loja": "Mestre Burguer / Fastburger",
    "comp_ini": "2026-11-23",
    "comp_fim": "2026-11-29",
    "tipo": "REPASSE",
@@ -2033,8 +2330,8 @@
    "valor": 739.52,
    "status": "SCHEDULED",
    "pgto": "2026-12-02",
-   "doc": "61572231000164",
-   "banco": ""
+   "doc": "52327260000170",
+   "banco": "ITAÚ UNIBANCO S.A."
   },
   {
    "loja": "Mestre Burguer / Fastburger",
@@ -2335,6 +2632,50 @@
   },
   {
    "loja": "Speed Burguer",
+   "comp_ini": "2026-11-30",
+   "comp_fim": "2026-11-30",
+   "tipo": "REPASSE",
+   "valor": 84.78,
+   "status": "SCHEDULED",
+   "pgto": "2026-12-30",
+   "doc": "59751753000181",
+   "banco": ""
+  },
+  {
+   "loja": "Speed Burguer",
+   "comp_ini": "2026-11-30",
+   "comp_fim": "2026-11-30",
+   "tipo": "SALDO POSITIVO",
+   "valor": 84.78,
+   "status": "CLOSED",
+   "pgto": "2026-12-30",
+   "doc": "",
+   "banco": ""
+  },
+  {
+   "loja": "Speed Burguer",
+   "comp_ini": "2026-12-01",
+   "comp_fim": "2026-12-06",
+   "tipo": "SALDO POSITIVO",
+   "valor": 111.06,
+   "status": "OPEN",
+   "pgto": "2026-12-30",
+   "doc": "",
+   "banco": ""
+  },
+  {
+   "loja": "Speed Burguer",
+   "comp_ini": "2026-12-01",
+   "comp_fim": "2026-12-06",
+   "tipo": "SALDO POSITIVO",
+   "valor": 25.42,
+   "status": "OPEN",
+   "pgto": "2026-12-30",
+   "doc": "",
+   "banco": ""
+  },
+  {
+   "loja": "Speed Burguer",
    "comp_ini": "2026-11-23",
    "comp_fim": "2026-11-29",
    "tipo": "REPASSE",
@@ -2550,8 +2891,8 @@
    "valor": 1273.55,
    "status": "SCHEDULED",
    "pgto": "2026-12-02",
-   "doc": "59751753000181",
-   "banco": ""
+   "doc": "52327260000170",
+   "banco": "ITAÚ UNIBANCO S.A."
   },
   {
    "loja": "Speed Burguer",
@@ -2795,6 +3136,6 @@
    "Mestre Burguer / Fastburger": 652.8,
    "Speed Burguer": 221.26
   },
-  "atualizado": "2026-12-01T14:35:27-03:00"
+  "atualizado": "2026-12-01T14:46:24-03:00"
  }
 }
