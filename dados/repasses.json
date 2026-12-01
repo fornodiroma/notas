@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-01T02:42:20-03:00",
+ "atualizado": "2026-12-01T08:42:36-03:00",
  "itens": [
   {
    "loja": "Casa da Pizza",
@@ -148,6 +148,61 @@
    "loja": "Casa da Pizza",
    "comp_ini": "2026-11-02",
    "comp_fim": "2026-11-08",
+   "tipo": "REGISTRO_RECEBIVEIS",
+   "valor": 42.22,
+   "status": "SCHEDULED",
+   "pgto": "2026-12-02",
+   "doc": "61578523000104",
+   "banco": ""
+  },
+  {
+   "loja": "Casa da Pizza",
+   "comp_ini": "2026-11-02",
+   "comp_fim": "2026-11-08",
+   "tipo": "REGISTRO_RECEBIVEIS",
+   "valor": 42.22,
+   "status": "SCHEDULED",
+   "pgto": "2026-12-02",
+   "doc": "61578523000104",
+   "banco": ""
+  },
+  {
+   "loja": "Casa da Pizza",
+   "comp_ini": "2026-11-02",
+   "comp_fim": "2026-11-08",
+   "tipo": "REGISTRO_RECEBIVEIS",
+   "valor": 119.49,
+   "status": "SCHEDULED",
+   "pgto": "2026-12-02",
+   "doc": "61578523000104",
+   "banco": ""
+  },
+  {
+   "loja": "Casa da Pizza",
+   "comp_ini": "2026-11-02",
+   "comp_fim": "2026-11-08",
+   "tipo": "REGISTRO_RECEBIVEIS",
+   "valor": 101.41,
+   "status": "SCHEDULED",
+   "pgto": "2026-12-02",
+   "doc": "61578523000104",
+   "banco": ""
+  },
+  {
+   "loja": "Casa da Pizza",
+   "comp_ini": "2026-11-02",
+   "comp_fim": "2026-11-08",
+   "tipo": "REGISTRO_RECEBIVEIS",
+   "valor": 280.77,
+   "status": "SCHEDULED",
+   "pgto": "2026-12-02",
+   "doc": "61578523000104",
+   "banco": ""
+  },
+  {
+   "loja": "Casa da Pizza",
+   "comp_ini": "2026-11-02",
+   "comp_fim": "2026-11-08",
    "tipo": "RENEGOCIADA",
    "valor": 2298.21,
    "status": "TRANSFER_RENEGOTIATED",
@@ -159,9 +214,9 @@
    "loja": "Casa da Pizza",
    "comp_ini": "2026-11-02",
    "comp_fim": "2026-11-08",
-   "tipo": "REPASSE",
+   "tipo": "RENEGOCIADA",
    "valor": 586.11,
-   "status": "SCHEDULED",
+   "status": "TRANSFER_RENEGOTIATED",
    "pgto": "2026-12-02",
    "doc": "61578523000104",
    "banco": ""
@@ -610,9 +665,9 @@
    "loja": "Forno & Sabor",
    "comp_ini": "2026-11-02",
    "comp_fim": "2026-11-08",
-   "tipo": "REPASSE",
+   "tipo": "RENEGOCIADA",
    "valor": 1267.53,
-   "status": "SCHEDULED",
+   "status": "TRANSFER_RENEGOTIATED",
    "pgto": "2026-12-02",
    "doc": "62102105000109",
    "banco": ""
@@ -1183,6 +1238,39 @@
    "comp_ini": "2026-11-02",
    "comp_fim": "2026-11-08",
    "tipo": "REGISTRO_RECEBIVEIS",
+   "valor": 988.54,
+   "status": "SCHEDULED",
+   "pgto": "2026-12-02",
+   "doc": "61556983000131",
+   "banco": ""
+  },
+  {
+   "loja": "Forno Di Roma",
+   "comp_ini": "2026-11-02",
+   "comp_fim": "2026-11-08",
+   "tipo": "REGISTRO_RECEBIVEIS",
+   "valor": 2154.08,
+   "status": "SCHEDULED",
+   "pgto": "2026-12-02",
+   "doc": "61556983000131",
+   "banco": ""
+  },
+  {
+   "loja": "Forno Di Roma",
+   "comp_ini": "2026-11-02",
+   "comp_fim": "2026-11-08",
+   "tipo": "REGISTRO_RECEBIVEIS",
+   "valor": 113.26,
+   "status": "SCHEDULED",
+   "pgto": "2026-12-02",
+   "doc": "61556983000131",
+   "banco": ""
+  },
+  {
+   "loja": "Forno Di Roma",
+   "comp_ini": "2026-11-02",
+   "comp_fim": "2026-11-08",
+   "tipo": "REGISTRO_RECEBIVEIS",
    "valor": 14073.24,
    "status": "SCHEDULED",
    "pgto": "2026-12-02",
@@ -1193,8 +1281,19 @@
    "loja": "Forno Di Roma",
    "comp_ini": "2026-11-02",
    "comp_fim": "2026-11-08",
-   "tipo": "REPASSE",
+   "tipo": "RENEGOCIADA",
    "valor": 8236.54,
+   "status": "TRANSFER_RENEGOTIATED",
+   "pgto": "2026-12-02",
+   "doc": "61556983000131",
+   "banco": ""
+  },
+  {
+   "loja": "Forno Di Roma",
+   "comp_ini": "2026-11-02",
+   "comp_fim": "2026-11-08",
+   "tipo": "REGISTRO_RECEBIVEIS",
+   "valor": 213.6,
    "status": "SCHEDULED",
    "pgto": "2026-12-02",
    "doc": "61556983000131",
@@ -1207,6 +1306,28 @@
    "tipo": "RENEGOCIADA",
    "valor": 14073.24,
    "status": "TRANSFER_RENEGOTIATED",
+   "pgto": "2026-12-02",
+   "doc": "61556983000131",
+   "banco": ""
+  },
+  {
+   "loja": "Forno Di Roma",
+   "comp_ini": "2026-11-02",
+   "comp_fim": "2026-11-08",
+   "tipo": "REGISTRO_RECEBIVEIS",
+   "valor": 362.44,
+   "status": "SCHEDULED",
+   "pgto": "2026-12-02",
+   "doc": "61556983000131",
+   "banco": ""
+  },
+  {
+   "loja": "Forno Di Roma",
+   "comp_ini": "2026-11-02",
+   "comp_fim": "2026-11-08",
+   "tipo": "REGISTRO_RECEBIVEIS",
+   "valor": 4404.62,
+   "status": "SCHEDULED",
    "pgto": "2026-12-02",
    "doc": "61556983000131",
    "banco": ""
@@ -1853,6 +1974,28 @@
    "loja": "Mestre Burguer / Fastburger",
    "comp_ini": "2026-11-02",
    "comp_fim": "2026-11-08",
+   "tipo": "REGISTRO_RECEBIVEIS",
+   "valor": 84.79,
+   "status": "SCHEDULED",
+   "pgto": "2026-12-02",
+   "doc": "61572231000164",
+   "banco": ""
+  },
+  {
+   "loja": "Mestre Burguer / Fastburger",
+   "comp_ini": "2026-11-02",
+   "comp_fim": "2026-11-08",
+   "tipo": "REGISTRO_RECEBIVEIS",
+   "valor": 29.67,
+   "status": "SCHEDULED",
+   "pgto": "2026-12-02",
+   "doc": "61572231000164",
+   "banco": ""
+  },
+  {
+   "loja": "Mestre Burguer / Fastburger",
+   "comp_ini": "2026-11-02",
+   "comp_fim": "2026-11-08",
    "tipo": "RENEGOCIADA",
    "valor": 739.52,
    "status": "TRANSFER_RENEGOTIATED",
@@ -1864,9 +2007,20 @@
    "loja": "Mestre Burguer / Fastburger",
    "comp_ini": "2026-11-02",
    "comp_fim": "2026-11-08",
-   "tipo": "REPASSE",
-   "valor": 244.97,
+   "tipo": "REGISTRO_RECEBIVEIS",
+   "valor": 130.51,
    "status": "SCHEDULED",
+   "pgto": "2026-12-02",
+   "doc": "61572231000164",
+   "banco": ""
+  },
+  {
+   "loja": "Mestre Burguer / Fastburger",
+   "comp_ini": "2026-11-02",
+   "comp_fim": "2026-11-08",
+   "tipo": "RENEGOCIADA",
+   "valor": 244.97,
+   "status": "TRANSFER_RENEGOTIATED",
    "pgto": "2026-12-02",
    "doc": "61572231000164",
    "banco": ""
@@ -2315,8 +2469,52 @@
    "loja": "Speed Burguer",
    "comp_ini": "2026-11-02",
    "comp_fim": "2026-11-08",
-   "tipo": "REPASSE",
+   "tipo": "REGISTRO_RECEBIVEIS",
+   "valor": 84.76,
+   "status": "SCHEDULED",
+   "pgto": "2026-12-02",
+   "doc": "59751753000181",
+   "banco": ""
+  },
+  {
+   "loja": "Speed Burguer",
+   "comp_ini": "2026-11-02",
+   "comp_fim": "2026-11-08",
+   "tipo": "REGISTRO_RECEBIVEIS",
+   "valor": 133.07,
+   "status": "SCHEDULED",
+   "pgto": "2026-12-02",
+   "doc": "59751753000181",
+   "banco": ""
+  },
+  {
+   "loja": "Speed Burguer",
+   "comp_ini": "2026-11-02",
+   "comp_fim": "2026-11-08",
+   "tipo": "RENEGOCIADA",
    "valor": 351.77,
+   "status": "TRANSFER_RENEGOTIATED",
+   "pgto": "2026-12-02",
+   "doc": "59751753000181",
+   "banco": ""
+  },
+  {
+   "loja": "Speed Burguer",
+   "comp_ini": "2026-11-02",
+   "comp_fim": "2026-11-08",
+   "tipo": "REGISTRO_RECEBIVEIS",
+   "valor": 35.6,
+   "status": "SCHEDULED",
+   "pgto": "2026-12-02",
+   "doc": "59751753000181",
+   "banco": ""
+  },
+  {
+   "loja": "Speed Burguer",
+   "comp_ini": "2026-11-02",
+   "comp_fim": "2026-11-08",
+   "tipo": "REGISTRO_RECEBIVEIS",
+   "valor": 77.15,
    "status": "SCHEDULED",
    "pgto": "2026-12-02",
    "doc": "59751753000181",
@@ -2329,6 +2527,17 @@
    "tipo": "RENEGOCIADA",
    "valor": 1273.55,
    "status": "TRANSFER_RENEGOTIATED",
+   "pgto": "2026-12-02",
+   "doc": "59751753000181",
+   "banco": ""
+  },
+  {
+   "loja": "Speed Burguer",
+   "comp_ini": "2026-11-02",
+   "comp_fim": "2026-11-08",
+   "tipo": "REGISTRO_RECEBIVEIS",
+   "valor": 21.19,
+   "status": "SCHEDULED",
    "pgto": "2026-12-02",
    "doc": "59751753000181",
    "banco": ""
@@ -2586,6 +2795,6 @@
    "Mestre Burguer / Fastburger": 652.8,
    "Speed Burguer": 221.26
   },
-  "atualizado": "2026-12-01T08:34:20-03:00"
+  "atualizado": "2026-12-01T08:42:39-03:00"
  }
 }
