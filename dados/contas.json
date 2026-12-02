@@ -1038,12 +1038,13 @@
    "venc": "2026-12-02",
    "comp": "2026-11-24",
    "cat": "FORNECEDOR",
-   "pago": false,
+   "pago": true,
    "conf": true,
    "emp": "FDR",
    "sem_nota": true,
    "lanc": "sn-1795542676799",
-   "lanc_forn": "Laralac"
+   "lanc_forn": "Laralac",
+   "pago_em": "2026-12-02"
   },
   {
    "id": "dup-53261160926788000193550020000006151638886418-001",
