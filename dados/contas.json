@@ -5857,6 +5857,25 @@
    "tem_dup": true,
    "n_dup": 1,
    "soma_dup_ok": true
+  },
+  "53261206057223053372553000001603681595596972": {
+   "status": "pendente",
+   "forn": "SENDAS DISTRIBUIDORA S/A LJ306",
+   "cnpj": "06057223053372",
+   "nf": "160368",
+   "emissao": "2026-12-02",
+   "vnf": 1313.4,
+   "criada_em": "2026-12-02T19:05:43-03:00",
+   "hist": [
+    {
+     "ev": "importada",
+     "quando": "2026-12-02T19:05:43-03:00",
+     "por": "robo",
+     "obs": "só resumo da SEFAZ"
+    }
+   ],
+   "resumo": true,
+   "sem_xml": false
   }
  },
  "sem_nota_ids": [
