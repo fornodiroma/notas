@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-02T03:02:42-03:00",
+ "atualizado": "2026-12-02T09:04:00-03:00",
  "itens": [
   {
    "loja": "Casa da Pizza",
@@ -50,7 +50,18 @@
    "comp_ini": "2026-12-01",
    "comp_fim": "2026-12-06",
    "tipo": "SALDO POSITIVO",
-   "valor": 382.96,
+   "valor": 614.92,
+   "status": "OPEN",
+   "pgto": "2026-12-30",
+   "doc": "",
+   "banco": ""
+  },
+  {
+   "loja": "Casa da Pizza",
+   "comp_ini": "2026-12-01",
+   "comp_fim": "2026-12-06",
+   "tipo": "SALDO NEGATIVO",
+   "valor": -16.99,
    "status": "OPEN",
    "pgto": "2026-12-30",
    "doc": "",
@@ -249,7 +260,7 @@
    "comp_fim": "2026-11-08",
    "tipo": "REGISTRO_RECEBIVEIS",
    "valor": 280.77,
-   "status": "SCHEDULED",
+   "status": "SUCCEED",
    "pgto": "2026-12-02",
    "doc": "52327260000170",
    "banco": "ITAÚ UNIBANCO S.A."
@@ -622,7 +633,7 @@
    "comp_ini": "2026-12-01",
    "comp_fim": "2026-12-06",
    "tipo": "SALDO POSITIVO",
-   "valor": 303.35,
+   "valor": 400.61,
    "status": "OPEN",
    "pgto": "2026-12-30",
    "doc": "",
@@ -1238,7 +1249,7 @@
    "comp_ini": "2026-12-01",
    "comp_fim": "2026-12-06",
    "tipo": "SALDO POSITIVO",
-   "valor": 1209.68,
+   "valor": 2063.95,
    "status": "OPEN",
    "pgto": "2026-12-30",
    "doc": "",
@@ -1249,7 +1260,7 @@
    "comp_ini": "2026-12-01",
    "comp_fim": "2026-12-06",
    "tipo": "SALDO POSITIVO",
-   "valor": 906.61,
+   "valor": 1192.05,
    "status": "OPEN",
    "pgto": "2026-12-30",
    "doc": "",
@@ -2129,7 +2140,7 @@
    "comp_ini": "2026-12-01",
    "comp_fim": "2026-12-06",
    "tipo": "SALDO POSITIVO",
-   "valor": 477.21,
+   "valor": 583.27,
    "status": "OPEN",
    "pgto": "2026-12-30",
    "doc": "",
@@ -2140,7 +2151,7 @@
    "comp_ini": "2026-12-01",
    "comp_fim": "2026-12-06",
    "tipo": "SALDO POSITIVO",
-   "valor": 100.62,
+   "valor": 135.61,
    "status": "OPEN",
    "pgto": "2026-12-30",
    "doc": "",
@@ -2668,7 +2679,7 @@
    "comp_ini": "2026-12-01",
    "comp_fim": "2026-12-06",
    "tipo": "SALDO POSITIVO",
-   "valor": 157.67,
+   "valor": 215.29,
    "status": "OPEN",
    "pgto": "2026-12-30",
    "doc": "",
@@ -2679,7 +2690,7 @@
    "comp_ini": "2026-12-01",
    "comp_fim": "2026-12-06",
    "tipo": "SALDO POSITIVO",
-   "valor": 25.42,
+   "valor": 80.53,
    "status": "OPEN",
    "pgto": "2026-12-30",
    "doc": "",
@@ -3147,6 +3158,6 @@
    "Mestre Burguer / Fastburger": 1028.33,
    "Speed Burguer": 380.6
   },
-  "atualizado": "2026-12-02T08:58:23-03:00"
+  "atualizado": "2026-12-02T09:04:00-03:00"
  }
 }
