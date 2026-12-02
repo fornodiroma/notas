@@ -1360,12 +1360,13 @@
    "venc": "2026-12-02",
    "comp": "2026-11-26",
    "cat": "FORNECEDOR",
-   "pago": false,
+   "pago": true,
    "conf": true,
    "emp": "FDR",
    "sem_nota": true,
    "lanc": "sn-1796058139479",
-   "lanc_forn": "Distribuidora Varejista Melo (pão)"
+   "lanc_forn": "Distribuidora Varejista Melo (pão)",
+   "pago_em": "2026-12-02"
   },
   {
    "id": "sn-1796065893499",
