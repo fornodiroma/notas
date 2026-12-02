@@ -1230,7 +1230,7 @@
    "id": "dup-53261160926788000193550020000006831605143475-001",
    "desc": "Boleto 1/8 — NF 683 — Etitec Refrigeracao E Etiquetas Lt",
    "forn": "Etitec Refrigeracao E Etiquetas Lt",
-   "valor": 3875.0,
+   "valor": 3875,
    "venc": "2026-12-24",
    "comp": "2026-11-26",
    "cat": "EQUIPAMENTOS",
@@ -1238,13 +1238,13 @@
    "nf": "683",
    "conf": false,
    "chave": "53261160926788000193550020000006831605143475",
-   "vnf": 31000.0
+   "vnf": 31000
   },
   {
    "id": "dup-53261160926788000193550020000006831605143475-002",
    "desc": "Boleto 2/8 — NF 683 — Etitec Refrigeracao E Etiquetas Lt",
    "forn": "Etitec Refrigeracao E Etiquetas Lt",
-   "valor": 3875.0,
+   "valor": 3875,
    "venc": "2027-01-21",
    "comp": "2026-11-26",
    "cat": "EQUIPAMENTOS",
@@ -1252,13 +1252,13 @@
    "nf": "683",
    "conf": false,
    "chave": "53261160926788000193550020000006831605143475",
-   "vnf": 31000.0
+   "vnf": 31000
   },
   {
    "id": "dup-53261160926788000193550020000006831605143475-003",
    "desc": "Boleto 3/8 — NF 683 — Etitec Refrigeracao E Etiquetas Lt",
    "forn": "Etitec Refrigeracao E Etiquetas Lt",
-   "valor": 3875.0,
+   "valor": 3875,
    "venc": "2027-02-18",
    "comp": "2026-11-26",
    "cat": "EQUIPAMENTOS",
@@ -1266,13 +1266,13 @@
    "nf": "683",
    "conf": false,
    "chave": "53261160926788000193550020000006831605143475",
-   "vnf": 31000.0
+   "vnf": 31000
   },
   {
    "id": "dup-53261160926788000193550020000006831605143475-004",
    "desc": "Boleto 4/8 — NF 683 — Etitec Refrigeracao E Etiquetas Lt",
    "forn": "Etitec Refrigeracao E Etiquetas Lt",
-   "valor": 3875.0,
+   "valor": 3875,
    "venc": "2027-03-18",
    "comp": "2026-11-26",
    "cat": "EQUIPAMENTOS",
@@ -1280,13 +1280,13 @@
    "nf": "683",
    "conf": false,
    "chave": "53261160926788000193550020000006831605143475",
-   "vnf": 31000.0
+   "vnf": 31000
   },
   {
    "id": "dup-53261160926788000193550020000006831605143475-005",
    "desc": "Boleto 5/8 — NF 683 — Etitec Refrigeracao E Etiquetas Lt",
    "forn": "Etitec Refrigeracao E Etiquetas Lt",
-   "valor": 3875.0,
+   "valor": 3875,
    "venc": "2027-04-15",
    "comp": "2026-11-26",
    "cat": "EQUIPAMENTOS",
@@ -1294,13 +1294,13 @@
    "nf": "683",
    "conf": false,
    "chave": "53261160926788000193550020000006831605143475",
-   "vnf": 31000.0
+   "vnf": 31000
   },
   {
    "id": "dup-53261160926788000193550020000006831605143475-006",
    "desc": "Boleto 6/8 — NF 683 — Etitec Refrigeracao E Etiquetas Lt",
    "forn": "Etitec Refrigeracao E Etiquetas Lt",
-   "valor": 3875.0,
+   "valor": 3875,
    "venc": "2027-05-13",
    "comp": "2026-11-26",
    "cat": "EQUIPAMENTOS",
@@ -1308,13 +1308,13 @@
    "nf": "683",
    "conf": false,
    "chave": "53261160926788000193550020000006831605143475",
-   "vnf": 31000.0
+   "vnf": 31000
   },
   {
    "id": "dup-53261160926788000193550020000006831605143475-007",
    "desc": "Boleto 7/8 — NF 683 — Etitec Refrigeracao E Etiquetas Lt",
    "forn": "Etitec Refrigeracao E Etiquetas Lt",
-   "valor": 3875.0,
+   "valor": 3875,
    "venc": "2027-06-10",
    "comp": "2026-11-26",
    "cat": "EQUIPAMENTOS",
@@ -1322,13 +1322,13 @@
    "nf": "683",
    "conf": false,
    "chave": "53261160926788000193550020000006831605143475",
-   "vnf": 31000.0
+   "vnf": 31000
   },
   {
    "id": "dup-53261160926788000193550020000006831605143475-008",
    "desc": "Boleto 8/8 — NF 683 — Etitec Refrigeracao E Etiquetas Lt",
    "forn": "Etitec Refrigeracao E Etiquetas Lt",
-   "valor": 3875.0,
+   "valor": 3875,
    "venc": "2027-07-08",
    "comp": "2026-11-26",
    "cat": "EQUIPAMENTOS",
@@ -1336,7 +1336,7 @@
    "nf": "683",
    "conf": false,
    "chave": "53261160926788000193550020000006831605143475",
-   "vnf": 31000.0
+   "vnf": 31000
   },
   {
    "id": "dup-53261150737538000151550010000572721002412043-001",
@@ -1356,7 +1356,7 @@
    "id": "sn-1796058139479",
    "desc": "Sem nota — Pão brioche (burger) 900 un",
    "forn": "Distribuidora Varejista Melo (pão)",
-   "valor": 1017.0,
+   "valor": 1017,
    "venc": "2026-12-02",
    "comp": "2026-11-26",
    "cat": "FORNECEDOR",
@@ -1371,7 +1371,7 @@
    "id": "sn-1796065893499",
    "desc": "Sem nota — Blend bovino (burger) 700 kg (80 kg entregues, 620 kg a receber)",
    "forn": "Qualicarnes — Mesquita Indústria de Alimentos (blend)",
-   "valor": 16009.0,
+   "valor": 16009,
    "venc": "2026-11-27",
    "comp": "2026-11-27",
    "cat": "FORNECEDOR",
@@ -1408,7 +1408,7 @@
    "cat": "FORNECEDOR",
    "pago": false,
    "nf": "57441",
-   "conf": false,
+   "conf": true,
    "chave": "53261250737538000151550010000574411002416446",
    "vnf": 109.75
   },
@@ -5588,7 +5588,7 @@
    "cnpj": "60926788000193",
    "nf": "683",
    "emissao": "2026-11-26",
-   "vnf": 31000.0,
+   "vnf": 31000,
    "criada_em": "2026-11-26T19:03:28-03:00",
    "hist": [
     {
@@ -5762,7 +5762,7 @@
    "soma_dup_ok": true
   },
   "53261250737538000151550010000574411002416446": {
-   "status": "pendente",
+   "status": "aprovada",
    "forn": "TOP FRIOS FOOD LTDA",
    "cnpj": "50737538000151",
    "nf": "57441",
@@ -5781,6 +5781,12 @@
      "quando": "2026-12-01T14:06:12-03:00",
      "por": "robo",
      "obs": "1 boleto(s): dup-53261250737538000151550010000574411002416446-001"
+    },
+    {
+     "ev": "aprovada",
+     "quando": "2026-12-02T13:18:54-03:00",
+     "por": "painel:Daniel",
+     "obs": "1 boleto(s) agendados"
     }
    ],
    "resumo": false,
