@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-02T15:07:35-03:00",
+ "atualizado": "2026-12-02T21:13:59-03:00",
  "itens": [
   {
    "loja": "Casa da Pizza",
@@ -50,7 +50,7 @@
    "comp_ini": "2026-12-01",
    "comp_fim": "2026-12-06",
    "tipo": "SALDO POSITIVO",
-   "valor": 614.92,
+   "valor": 758.76,
    "status": "OPEN",
    "pgto": "2026-12-30",
    "doc": "",
@@ -205,7 +205,7 @@
    "comp_fim": "2026-11-08",
    "tipo": "REGISTRO_RECEBIVEIS",
    "valor": 2298.21,
-   "status": "SCHEDULED",
+   "status": "SUCCEED",
    "pgto": "2026-12-02",
    "doc": "52327260000170",
    "banco": "ITAÚ UNIBANCO S.A."
@@ -633,7 +633,7 @@
    "comp_ini": "2026-12-01",
    "comp_fim": "2026-12-06",
    "tipo": "SALDO POSITIVO",
-   "valor": 400.61,
+   "valor": 428.43,
    "status": "OPEN",
    "pgto": "2026-12-30",
    "doc": "",
@@ -865,7 +865,7 @@
    "comp_fim": "2026-11-08",
    "tipo": "REGISTRO_RECEBIVEIS",
    "valor": 3247.29,
-   "status": "SCHEDULED",
+   "status": "SUCCEED",
    "pgto": "2026-12-02",
    "doc": "52327260000170",
    "banco": "ITAÚ UNIBANCO S.A."
@@ -1249,7 +1249,7 @@
    "comp_ini": "2026-12-01",
    "comp_fim": "2026-12-06",
    "tipo": "SALDO POSITIVO",
-   "valor": 2063.95,
+   "valor": 2249.32,
    "status": "OPEN",
    "pgto": "2026-12-30",
    "doc": "",
@@ -1260,7 +1260,18 @@
    "comp_ini": "2026-12-01",
    "comp_fim": "2026-12-06",
    "tipo": "SALDO POSITIVO",
-   "valor": 1192.05,
+   "valor": 1369.7,
+   "status": "OPEN",
+   "pgto": "2026-12-30",
+   "doc": "",
+   "banco": ""
+  },
+  {
+   "loja": "Forno Di Roma",
+   "comp_ini": "2026-12-01",
+   "comp_fim": "2026-12-06",
+   "tipo": "SALDO NEGATIVO",
+   "valor": -20.99,
    "status": "OPEN",
    "pgto": "2026-12-30",
    "doc": "",
@@ -1525,7 +1536,7 @@
    "comp_fim": "2026-11-08",
    "tipo": "REGISTRO_RECEBIVEIS",
    "valor": 14073.24,
-   "status": "SCHEDULED",
+   "status": "SUCCEED",
    "pgto": "2026-12-02",
    "doc": "52327260000170",
    "banco": "ITAÚ UNIBANCO S.A."
@@ -2140,7 +2151,7 @@
    "comp_ini": "2026-12-01",
    "comp_fim": "2026-12-06",
    "tipo": "SALDO POSITIVO",
-   "valor": 583.27,
+   "valor": 634.14,
    "status": "OPEN",
    "pgto": "2026-12-30",
    "doc": "",
@@ -2151,7 +2162,7 @@
    "comp_ini": "2026-12-01",
    "comp_fim": "2026-12-06",
    "tipo": "SALDO POSITIVO",
-   "valor": 135.61,
+   "valor": 171.21,
    "status": "OPEN",
    "pgto": "2026-12-30",
    "doc": "",
@@ -2350,7 +2361,7 @@
    "comp_fim": "2026-11-08",
    "tipo": "REGISTRO_RECEBIVEIS",
    "valor": 739.52,
-   "status": "SCHEDULED",
+   "status": "SUCCEED",
    "pgto": "2026-12-02",
    "doc": "52327260000170",
    "banco": "ITAÚ UNIBANCO S.A."
@@ -2911,7 +2922,7 @@
    "comp_fim": "2026-11-08",
    "tipo": "REGISTRO_RECEBIVEIS",
    "valor": 1273.55,
-   "status": "SCHEDULED",
+   "status": "SUCCEED",
    "pgto": "2026-12-02",
    "doc": "52327260000170",
    "banco": "ITAÚ UNIBANCO S.A."
@@ -3152,12 +3163,12 @@
   "ini": "2026-11-30",
   "ate": "2026-12-02",
   "valores": {
-   "Forno Di Roma": 6988.27,
-   "Casa da Pizza": 1074.47,
+   "Forno Di Roma": 7024.68,
+   "Casa da Pizza": 1071.73,
    "Forno & Sabor": 903.93,
-   "Mestre Burguer / Fastburger": 1058.01,
+   "Mestre Burguer / Fastburger": 1114.8,
    "Speed Burguer": 380.6
   },
-  "atualizado": "2026-12-02T20:57:42-03:00"
+  "atualizado": "2026-12-02T21:14:04-03:00"
  }
 }
