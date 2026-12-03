@@ -5902,6 +5902,44 @@
    ],
    "resumo": true,
    "sem_xml": false
+  },
+  "53261261285340000109550220000033871000715302": {
+   "status": "pendente",
+   "forn": "ARMAZEM MESQUITA LTDA",
+   "cnpj": "61285340000109",
+   "nf": "3387",
+   "emissao": "2026-12-03",
+   "vnf": 2213.92,
+   "criada_em": "2026-12-03T19:01:24-03:00",
+   "hist": [
+    {
+     "ev": "importada",
+     "quando": "2026-12-03T19:01:24-03:00",
+     "por": "robo",
+     "obs": "só resumo da SEFAZ"
+    }
+   ],
+   "resumo": true,
+   "sem_xml": false
+  },
+  "53261275315333034356550010001556211754311015": {
+   "status": "pendente",
+   "forn": "ATACADAO S.A.",
+   "cnpj": "75315333034356",
+   "nf": "155621",
+   "emissao": "2026-12-03",
+   "vnf": 752.43,
+   "criada_em": "2026-12-03T19:01:24-03:00",
+   "hist": [
+    {
+     "ev": "importada",
+     "quando": "2026-12-03T19:01:24-03:00",
+     "por": "robo",
+     "obs": "só resumo da SEFAZ"
+    }
+   ],
+   "resumo": true,
+   "sem_xml": false
   }
  },
  "sem_nota_ids": [
