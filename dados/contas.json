@@ -5722,7 +5722,7 @@
    "soma_dup_ok": true
   },
   "53261175315333034356550010001547881754287854": {
-   "status": "pendente",
+   "status": "aprovada",
    "forn": "ATACADAO S.A.",
    "cnpj": "75315333034356",
    "nf": "154788",
@@ -5735,6 +5735,12 @@
      "quando": "2026-11-27T19:03:31-03:00",
      "por": "robo",
      "obs": "XML completo"
+    },
+    {
+     "ev": "aprovada",
+     "quando": "2026-12-03T13:50:47-03:00",
+     "por": "painel:Daniel",
+     "obs": "ciência — XML lido, sem boleto"
     }
    ],
    "resumo": false,
