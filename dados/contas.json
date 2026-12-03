@@ -5652,7 +5652,7 @@
    "soma_dup_ok": true
   },
   "53261107738069001138550010000066971156192237": {
-   "status": "pendente",
+   "status": "aprovada",
    "forn": "S.A. ATACADISTA DE ALIMENTOS LTDA-15",
    "cnpj": "07738069001138",
    "nf": "6697",
@@ -5665,6 +5665,12 @@
      "quando": "2026-11-27T09:01:12-03:00",
      "por": "robo",
      "obs": "XML completo"
+    },
+    {
+     "ev": "aprovada",
+     "quando": "2026-12-03T13:50:34-03:00",
+     "por": "painel:Daniel",
+     "obs": "ciência — XML lido, sem boleto"
     }
    ],
    "resumo": false,
