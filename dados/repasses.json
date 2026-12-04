@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-03T15:28:42-03:00",
+ "atualizado": "2026-12-03T21:32:02-03:00",
  "itens": [
   {
    "loja": "Casa da Pizza",
@@ -50,7 +50,7 @@
    "comp_ini": "2026-12-01",
    "comp_fim": "2026-12-06",
    "tipo": "SALDO POSITIVO",
-   "valor": 1244.5,
+   "valor": 1303.69,
    "status": "OPEN",
    "pgto": "2026-12-30",
    "doc": "",
@@ -1260,7 +1260,7 @@
    "comp_ini": "2026-12-01",
    "comp_fim": "2026-12-06",
    "tipo": "SALDO POSITIVO",
-   "valor": 3642.27,
+   "valor": 4056.68,
    "status": "OPEN",
    "pgto": "2026-12-30",
    "doc": "",
@@ -1271,7 +1271,7 @@
    "comp_ini": "2026-12-01",
    "comp_fim": "2026-12-06",
    "tipo": "SALDO POSITIVO",
-   "valor": 1600.88,
+   "valor": 1699.82,
    "status": "OPEN",
    "pgto": "2026-12-30",
    "doc": "",
@@ -2162,7 +2162,7 @@
    "comp_ini": "2026-12-01",
    "comp_fim": "2026-12-06",
    "tipo": "SALDO POSITIVO",
-   "valor": 1215.36,
+   "valor": 1312.87,
    "status": "OPEN",
    "pgto": "2026-12-30",
    "doc": "",
