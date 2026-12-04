@@ -5953,6 +5953,25 @@
    ],
    "resumo": true,
    "sem_xml": false
+  },
+  "53261250737538000151550010000577751002423994": {
+   "status": "pendente",
+   "forn": "TOP FRIOS FOOD LTDA",
+   "cnpj": "50737538000151",
+   "nf": "57775",
+   "emissao": "2026-12-04",
+   "vnf": 3559.88,
+   "criada_em": "2026-12-04T14:12:11-03:00",
+   "hist": [
+    {
+     "ev": "importada",
+     "quando": "2026-12-04T14:12:11-03:00",
+     "por": "robo",
+     "obs": "só resumo da SEFAZ"
+    }
+   ],
+   "resumo": true,
+   "sem_xml": false
   }
  },
  "sem_nota_ids": [
