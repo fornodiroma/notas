@@ -1436,6 +1436,19 @@
    "conf": true,
    "chave": "53261250737538000151550010000574591002419326",
    "vnf": 485.1
+  },
+  {
+   "id": "c-1796399032752",
+   "desc": "Aluguel da loja QR 406 (Samambaia), dez/26: boleto R$ 3.530,42, sai R$ 3.101,35 pago até 04/12 (desconto de pontualidade R$ 429,07)",
+   "forn": "Soares e Silva Imóveis (Soares Imobiliária)",
+   "valor": 3101.35,
+   "venc": "2026-12-04",
+   "comp": "2026-11-24",
+   "cat": "OCUPACAO",
+   "pago": false,
+   "conf": true,
+   "emp": "FDR",
+   "cod": "75691.40416 01088.388309 00298.160011 8 16500000353042"
   }
  ],
  "notas": {
