@@ -1450,6 +1450,19 @@
    "emp": "FDR",
    "cod": "75691.40416 01088.388309 00298.160011 8 16500000353042",
    "pago_em": "2026-12-04"
+  },
+  {
+   "id": "nf-1002423994-20261211",
+   "desc": "NF 57775 — TOP FRIOS FOOD LTDA",
+   "forn": "TOP FRIOS FOOD LTDA",
+   "valor": 3559.88,
+   "venc": "2026-12-11",
+   "comp": "2026-12-04",
+   "cat": "FORNECEDOR",
+   "pago": false,
+   "nf": "57775",
+   "chave": "53261250737538000151550010000577751002423994",
+   "vnf": 3559.88
   }
  ],
  "notas": {
@@ -5956,7 +5969,7 @@
    "sem_xml": false
   },
   "53261250737538000151550010000577751002423994": {
-   "status": "pendente",
+   "status": "aprovada",
    "forn": "TOP FRIOS FOOD LTDA",
    "cnpj": "50737538000151",
    "nf": "57775",
@@ -5969,10 +5982,17 @@
      "quando": "2026-12-04T14:12:11-03:00",
      "por": "robo",
      "obs": "só resumo da SEFAZ"
+    },
+    {
+     "ev": "aprovada",
+     "quando": "2026-12-05T14:08:14-03:00",
+     "por": "painel:Daniel",
+     "obs": "boleto lançado à mão: venc 2026-12-11 · R$ 3559.88"
     }
    ],
    "resumo": true,
-   "sem_xml": false
+   "sem_xml": false,
+   "boleto_checado": true
   }
  },
  "sem_nota_ids": [
