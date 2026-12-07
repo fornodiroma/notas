@@ -1,0 +1,754 @@
+{
+ "versao": 4,
+ "dia": "2026-12-06",
+ "quando": "2026-12-07T20:53:00-03:00",
+ "quem": "Isaque",
+ "obs": "",
+ "tipo": "parcial",
+ "parcial": true,
+ "origem": "whatsapp",
+ "itens": {
+  "farinha_kg": 140.001,
+  "milho_kg": 11.9,
+  "oleo_l": 14.4,
+  "fermento_un": 2,
+  "molho_kg": 13.6,
+  "chocolate_kg": 9.045,
+  "x_avela": 8.04,
+  "x_detergente": 4,
+  "x_limpador": 3,
+  "x_papel_hig": 1.08,
+  "x_esponja": 2,
+  "ovo_un": 90,
+  "catupiry_kg": 25.2,
+  "x_caixa_broto": 275,
+  "x_caixa_pizza": 25,
+  "oregano_kg": 1,
+  "sal_kg": 29,
+  "lata_coca_un": 55,
+  "lata_guarana_un": 54,
+  "lata_guarana_zero_un": 16,
+  "lata_coca_zero_un": 0,
+  "refri_coca_original_2l_un": 6,
+  "refri_coca_zero_2l_un": 17,
+  "refri_kuat_guarana_15l_un": 94,
+  "batata_palito_kg": 8,
+  "frango_kg": 45.1,
+  "presunto_kg": 16.8,
+  "mussarela_kg": 74.855,
+  "calabresa_kg": 37.2,
+  "blend_burger_kg": 3.6,
+  "pao_brioche_un": 332,
+  "bacon_kg": 6,
+  "cheddar_kg": 13.2,
+  "x_sacola_g": 100,
+  "x_sacola_p": 200,
+  "x_papel_xadrez": 2,
+  "cheddar_fatiado_kg": 2.27,
+  "bacon_fatiado_kg": 4
+ },
+ "detalhe": {
+  "farinha_kg": {
+   "local": "Estoque seco",
+   "total": 140.001,
+   "zero": false,
+   "solto": 110,
+   "linhas": [
+    {
+     "emb": "Bola de massa pronta (grande)",
+     "fator": 0.2381,
+     "qtd": 126
+    }
+   ]
+  },
+  "milho_kg": {
+   "local": "Estoque seco",
+   "total": 11.9,
+   "zero": false,
+   "solto": 0,
+   "linhas": [
+    {
+     "emb": "Unidade de 1,7 kg",
+     "fator": 1.7,
+     "qtd": 7
+    }
+   ]
+  },
+  "oleo_l": {
+   "local": "Estoque seco",
+   "total": 14.4,
+   "zero": false,
+   "solto": 0,
+   "linhas": [
+    {
+     "emb": "Unidade de 0,9 L",
+     "fator": 0.9,
+     "qtd": 16
+    }
+   ]
+  },
+  "fermento_un": {
+   "local": "Estoque seco",
+   "total": 2,
+   "zero": false,
+   "solto": 2,
+   "linhas": []
+  },
+  "molho_kg": {
+   "local": "Estoque seco",
+   "total": 13.6,
+   "zero": false,
+   "solto": 0,
+   "linhas": [
+    {
+     "emb": "Unidade de 1,7 kg",
+     "fator": 1.7,
+     "qtd": 8
+    }
+   ]
+  },
+  "chocolate_kg": {
+   "local": "Estoque seco",
+   "total": 9.045,
+   "zero": false,
+   "solto": 0,
+   "linhas": [
+    {
+     "emb": "Unidade de 1,005 kg",
+     "fator": 1.005,
+     "qtd": 9
+    }
+   ]
+  },
+  "x_avela": {
+   "local": "Estoque seco",
+   "total": 8.04,
+   "zero": false,
+   "solto": 0,
+   "linhas": [
+    {
+     "emb": "Embalagem de 1,005 kg",
+     "fator": 1.005,
+     "qtd": 8
+    }
+   ]
+  },
+  "x_detergente": {
+   "local": "Limpeza",
+   "total": 4,
+   "zero": false,
+   "solto": 0,
+   "linhas": [
+    {
+     "emb": "Frasco de 500 ml",
+     "fator": 0.5,
+     "qtd": 8
+    }
+   ]
+  },
+  "x_limpador": {
+   "local": "Limpeza",
+   "total": 3,
+   "zero": false,
+   "solto": 3,
+   "linhas": []
+  },
+  "x_papel_hig": {
+   "local": "Limpeza",
+   "total": 1.08,
+   "zero": false,
+   "solto": 1.08,
+   "linhas": []
+  },
+  "x_esponja": {
+   "local": "Limpeza",
+   "total": 2,
+   "zero": false,
+   "solto": 2,
+   "linhas": []
+  },
+  "ovo_un": {
+   "local": "Câmara fria",
+   "total": 90,
+   "zero": false,
+   "solto": 0,
+   "linhas": [
+    {
+     "emb": "Bandeja de 30 un",
+     "fator": 30,
+     "qtd": 3
+    }
+   ]
+  },
+  "catupiry_kg": {
+   "local": "Câmara fria",
+   "total": 25.2,
+   "zero": false,
+   "solto": 0,
+   "linhas": [
+    {
+     "emb": "Unidade de 1,8 kg",
+     "fator": 1.8,
+     "qtd": 14
+    }
+   ]
+  },
+  "x_caixa_broto": {
+   "local": "Embalagens",
+   "total": 275,
+   "zero": false,
+   "solto": 0,
+   "linhas": [
+    {
+     "emb": "Fardo com 25",
+     "fator": 25,
+     "qtd": 11
+    }
+   ]
+  },
+  "x_caixa_pizza": {
+   "local": "Embalagens",
+   "total": 25,
+   "zero": false,
+   "solto": 0,
+   "linhas": [
+    {
+     "emb": "Fardo com 25",
+     "fator": 25,
+     "qtd": 1
+    }
+   ]
+  },
+  "oregano_kg": {
+   "local": "Estoque seco",
+   "total": 1,
+   "zero": false,
+   "solto": 0,
+   "linhas": [
+    {
+     "emb": "Unidade de 0,5 kg",
+     "fator": 0.5,
+     "qtd": 2
+    }
+   ]
+  },
+  "sal_kg": {
+   "local": "Estoque seco",
+   "total": 29,
+   "zero": false,
+   "solto": 29,
+   "linhas": []
+  },
+  "lata_coca_un": {
+   "local": "Bebidas",
+   "total": 55,
+   "zero": false,
+   "solto": 55,
+   "linhas": []
+  },
+  "lata_guarana_un": {
+   "local": "Bebidas",
+   "total": 54,
+   "zero": false,
+   "solto": 54,
+   "linhas": []
+  },
+  "lata_guarana_zero_un": {
+   "local": "Bebidas",
+   "total": 16,
+   "zero": false,
+   "solto": 16,
+   "linhas": []
+  },
+  "lata_coca_zero_un": {
+   "local": "Bebidas",
+   "total": 0,
+   "zero": true,
+   "solto": 0,
+   "linhas": []
+  },
+  "refri_coca_original_2l_un": {
+   "local": "Bebidas",
+   "total": 6,
+   "zero": false,
+   "solto": 6,
+   "linhas": []
+  },
+  "refri_coca_zero_2l_un": {
+   "local": "Bebidas",
+   "total": 17,
+   "zero": false,
+   "solto": 17,
+   "linhas": []
+  },
+  "refri_kuat_guarana_15l_un": {
+   "local": "Bebidas",
+   "total": 94,
+   "zero": false,
+   "solto": 94,
+   "linhas": []
+  },
+  "batata_palito_kg": {
+   "local": "Câmara fria",
+   "total": 8,
+   "zero": false,
+   "solto": 0,
+   "linhas": [
+    {
+     "emb": "Unidade de 2 kg",
+     "fator": 2,
+     "qtd": 4
+    }
+   ]
+  },
+  "frango_kg": {
+   "local": "Câmara fria",
+   "total": 45.1,
+   "zero": false,
+   "solto": 45.1,
+   "linhas": []
+  },
+  "presunto_kg": {
+   "local": "Câmara fria",
+   "total": 16.8,
+   "zero": false,
+   "solto": 16.8,
+   "linhas": []
+  },
+  "mussarela_kg": {
+   "local": "Câmara fria",
+   "total": 74.855,
+   "zero": false,
+   "solto": 74.855,
+   "linhas": []
+  },
+  "calabresa_kg": {
+   "local": "Câmara fria",
+   "total": 37.2,
+   "zero": false,
+   "solto": 1.2,
+   "linhas": [
+    {
+     "emb": "Embalagem de 3 kg",
+     "fator": 3,
+     "qtd": 12
+    }
+   ]
+  },
+  "blend_burger_kg": {
+   "local": "Câmara fria",
+   "total": 3.6,
+   "zero": false,
+   "solto": 0,
+   "linhas": [
+    {
+     "emb": "Blend (100 g cada)",
+     "fator": 0.1,
+     "qtd": 36
+    }
+   ]
+  },
+  "pao_brioche_un": {
+   "local": "Estoque seco",
+   "total": 332,
+   "zero": false,
+   "solto": 332,
+   "linhas": []
+  },
+  "bacon_kg": {
+   "local": "Câmara fria",
+   "total": 6,
+   "zero": false,
+   "solto": 6,
+   "linhas": []
+  },
+  "cheddar_kg": {
+   "local": "Câmara fria",
+   "total": 13.2,
+   "zero": false,
+   "solto": 0,
+   "linhas": [
+    {
+     "emb": "Unidade de 1,2 kg",
+     "fator": 1.2,
+     "qtd": 11
+    }
+   ]
+  },
+  "x_sacola_g": {
+   "local": "Embalagens",
+   "total": 100,
+   "zero": false,
+   "solto": 0,
+   "linhas": [
+    {
+     "emb": "Pacote com 100",
+     "fator": 100,
+     "qtd": 1
+    }
+   ]
+  },
+  "x_sacola_p": {
+   "local": "Embalagens",
+   "total": 200,
+   "zero": false,
+   "solto": 0,
+   "linhas": [
+    {
+     "emb": "Pacote com 100",
+     "fator": 100,
+     "qtd": 2
+    }
+   ]
+  },
+  "x_papel_xadrez": {
+   "local": "Embalagens",
+   "total": 2,
+   "zero": false,
+   "solto": 2,
+   "linhas": []
+  },
+  "cheddar_fatiado_kg": {
+   "local": "Câmara fria",
+   "total": 2.27,
+   "zero": false,
+   "solto": 0,
+   "linhas": [
+    {
+     "emb": "Unidade de 2,27 kg",
+     "fator": 2.27,
+     "qtd": 1
+    }
+   ]
+  },
+  "bacon_fatiado_kg": {
+   "local": "Câmara fria",
+   "total": 4,
+   "zero": false,
+   "solto": 0,
+   "linhas": [
+    {
+     "emb": "Embalagem de 2 kg",
+     "fator": 2,
+     "qtd": 2
+    }
+   ]
+  }
+ },
+ "contadores": [
+  {
+   "quem": "Isaque",
+   "quando": "2026-12-07T20:53:00-03:00",
+   "n": 38,
+   "origem": "whatsapp",
+   "rodada": 1,
+   "auto": true
+  }
+ ],
+ "rodadas": {
+  "farinha_kg": [
+   {
+    "r": 1,
+    "q": 140.001,
+    "quem": "Isaque",
+    "quando": "2026-12-07T20:53:00-03:00"
+   }
+  ],
+  "milho_kg": [
+   {
+    "r": 1,
+    "q": 11.9,
+    "quem": "Isaque",
+    "quando": "2026-12-07T20:53:00-03:00"
+   }
+  ],
+  "oleo_l": [
+   {
+    "r": 1,
+    "q": 14.4,
+    "quem": "Isaque",
+    "quando": "2026-12-07T20:53:00-03:00"
+   }
+  ],
+  "fermento_un": [
+   {
+    "r": 1,
+    "q": 2,
+    "quem": "Isaque",
+    "quando": "2026-12-07T20:53:00-03:00"
+   }
+  ],
+  "molho_kg": [
+   {
+    "r": 1,
+    "q": 13.6,
+    "quem": "Isaque",
+    "quando": "2026-12-07T20:53:00-03:00"
+   }
+  ],
+  "chocolate_kg": [
+   {
+    "r": 1,
+    "q": 9.045,
+    "quem": "Isaque",
+    "quando": "2026-12-07T20:53:00-03:00"
+   }
+  ],
+  "x_avela": [
+   {
+    "r": 1,
+    "q": 8.04,
+    "quem": "Isaque",
+    "quando": "2026-12-07T20:53:00-03:00"
+   }
+  ],
+  "x_detergente": [
+   {
+    "r": 1,
+    "q": 4,
+    "quem": "Isaque",
+    "quando": "2026-12-07T20:53:00-03:00"
+   }
+  ],
+  "x_limpador": [
+   {
+    "r": 1,
+    "q": 3,
+    "quem": "Isaque",
+    "quando": "2026-12-07T20:53:00-03:00"
+   }
+  ],
+  "x_papel_hig": [
+   {
+    "r": 1,
+    "q": 1.08,
+    "quem": "Isaque",
+    "quando": "2026-12-07T20:53:00-03:00"
+   }
+  ],
+  "x_esponja": [
+   {
+    "r": 1,
+    "q": 2,
+    "quem": "Isaque",
+    "quando": "2026-12-07T20:53:00-03:00"
+   }
+  ],
+  "ovo_un": [
+   {
+    "r": 1,
+    "q": 90,
+    "quem": "Isaque",
+    "quando": "2026-12-07T20:53:00-03:00"
+   }
+  ],
+  "catupiry_kg": [
+   {
+    "r": 1,
+    "q": 25.2,
+    "quem": "Isaque",
+    "quando": "2026-12-07T20:53:00-03:00"
+   }
+  ],
+  "x_caixa_broto": [
+   {
+    "r": 1,
+    "q": 275,
+    "quem": "Isaque",
+    "quando": "2026-12-07T20:53:00-03:00"
+   }
+  ],
+  "x_caixa_pizza": [
+   {
+    "r": 1,
+    "q": 25,
+    "quem": "Isaque",
+    "quando": "2026-12-07T20:53:00-03:00"
+   }
+  ],
+  "oregano_kg": [
+   {
+    "r": 1,
+    "q": 1,
+    "quem": "Isaque",
+    "quando": "2026-12-07T20:53:00-03:00"
+   }
+  ],
+  "sal_kg": [
+   {
+    "r": 1,
+    "q": 29,
+    "quem": "Isaque",
+    "quando": "2026-12-07T20:53:00-03:00"
+   }
+  ],
+  "lata_coca_un": [
+   {
+    "r": 1,
+    "q": 55,
+    "quem": "Isaque",
+    "quando": "2026-12-07T20:53:00-03:00"
+   }
+  ],
+  "lata_guarana_un": [
+   {
+    "r": 1,
+    "q": 54,
+    "quem": "Isaque",
+    "quando": "2026-12-07T20:53:00-03:00"
+   }
+  ],
+  "lata_guarana_zero_un": [
+   {
+    "r": 1,
+    "q": 16,
+    "quem": "Isaque",
+    "quando": "2026-12-07T20:53:00-03:00"
+   }
+  ],
+  "lata_coca_zero_un": [
+   {
+    "r": 1,
+    "q": 0,
+    "quem": "Isaque",
+    "quando": "2026-12-07T20:53:00-03:00"
+   }
+  ],
+  "refri_coca_original_2l_un": [
+   {
+    "r": 1,
+    "q": 6,
+    "quem": "Isaque",
+    "quando": "2026-12-07T20:53:00-03:00"
+   }
+  ],
+  "refri_coca_zero_2l_un": [
+   {
+    "r": 1,
+    "q": 17,
+    "quem": "Isaque",
+    "quando": "2026-12-07T20:53:00-03:00"
+   }
+  ],
+  "refri_kuat_guarana_15l_un": [
+   {
+    "r": 1,
+    "q": 94,
+    "quem": "Isaque",
+    "quando": "2026-12-07T20:53:00-03:00"
+   }
+  ],
+  "batata_palito_kg": [
+   {
+    "r": 1,
+    "q": 8,
+    "quem": "Isaque",
+    "quando": "2026-12-07T20:53:00-03:00"
+   }
+  ],
+  "frango_kg": [
+   {
+    "r": 1,
+    "q": 45.1,
+    "quem": "Isaque",
+    "quando": "2026-12-07T20:53:00-03:00"
+   }
+  ],
+  "presunto_kg": [
+   {
+    "r": 1,
+    "q": 16.8,
+    "quem": "Isaque",
+    "quando": "2026-12-07T20:53:00-03:00"
+   }
+  ],
+  "mussarela_kg": [
+   {
+    "r": 1,
+    "q": 74.855,
+    "quem": "Isaque",
+    "quando": "2026-12-07T20:53:00-03:00"
+   }
+  ],
+  "calabresa_kg": [
+   {
+    "r": 1,
+    "q": 37.2,
+    "quem": "Isaque",
+    "quando": "2026-12-07T20:53:00-03:00"
+   }
+  ],
+  "blend_burger_kg": [
+   {
+    "r": 1,
+    "q": 3.6,
+    "quem": "Isaque",
+    "quando": "2026-12-07T20:53:00-03:00"
+   }
+  ],
+  "pao_brioche_un": [
+   {
+    "r": 1,
+    "q": 332,
+    "quem": "Isaque",
+    "quando": "2026-12-07T20:53:00-03:00"
+   }
+  ],
+  "bacon_kg": [
+   {
+    "r": 1,
+    "q": 6,
+    "quem": "Isaque",
+    "quando": "2026-12-07T20:53:00-03:00"
+   }
+  ],
+  "cheddar_kg": [
+   {
+    "r": 1,
+    "q": 13.2,
+    "quem": "Isaque",
+    "quando": "2026-12-07T20:53:00-03:00"
+   }
+  ],
+  "x_sacola_g": [
+   {
+    "r": 1,
+    "q": 100,
+    "quem": "Isaque",
+    "quando": "2026-12-07T20:53:00-03:00"
+   }
+  ],
+  "x_sacola_p": [
+   {
+    "r": 1,
+    "q": 200,
+    "quem": "Isaque",
+    "quando": "2026-12-07T20:53:00-03:00"
+   }
+  ],
+  "x_papel_xadrez": [
+   {
+    "r": 1,
+    "q": 2,
+    "quem": "Isaque",
+    "quando": "2026-12-07T20:53:00-03:00"
+   }
+  ],
+  "cheddar_fatiado_kg": [
+   {
+    "r": 1,
+    "q": 2.27,
+    "quem": "Isaque",
+    "quando": "2026-12-07T20:53:00-03:00"
+   }
+  ],
+  "bacon_fatiado_kg": [
+   {
+    "r": 1,
+    "q": 4,
+    "quem": "Isaque",
+    "quando": "2026-12-07T20:53:00-03:00"
+   }
+  ]
+ }
+}
