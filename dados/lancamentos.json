@@ -419,5 +419,33 @@
   "fornecedor": "Distribuidora Varejista Melo (pão)",
   "vencimento": "2026-12-09",
   "obs": "20 caixas de 60 pães = 1200 pães a R$ 1,13, deixadas na quinta 03/12; pagamento na quarta 09/12 (dono no chat, 07/12)"
+ },
+ {
+  "id": "sn-1796668463270",
+  "data": "2026-12-07",
+  "tipo": "saida",
+  "valor": 1356,
+  "categoria": "MERCADORIA (mercado/hortifruti sem nota)",
+  "descricao": "Sem nota — Distribuidora Varejista Melo (pão)",
+  "local": "Distribuidora Varejista Melo (pão)",
+  "pagamento": "a-prazo",
+  "origem": "chat",
+  "quando": "2026-12-07T15:34:23-03:00",
+  "quem": "Claude (a pedido do Daniel)",
+  "itens": [
+   {
+    "slug": "pao_brioche_un",
+    "nome": "Pão brioche (burger)",
+    "emb": "Caixa",
+    "fator": 60,
+    "n": 20,
+    "qtd": 1200,
+    "unidade": "un",
+    "brl": 1356
+   }
+  ],
+  "fornecedor": "Distribuidora Varejista Melo (pão)",
+  "vencimento": "2026-12-09",
+  "obs": "20 caixas de 60 pães = 1200 pães a R$ 1,13, pegas na segunda 07/12 com o Mattheus (dono no chat, 07/12: 'peguei mais 20 caixas de pao hoje com o mattheus'). Entrega SEPARADA da de quinta 03/12 (sn-1796668060198). Fornecedor mantido como Melo e vencimento na quarta 09/12 pela regra da quarta seguinte: suposição do Claude, a confirmar com o dono."
  }
 ]
