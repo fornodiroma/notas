@@ -391,5 +391,33 @@
   "fornecedor": "Qualicarnes — Mesquita Indústria de Alimentos (blend)",
   "vencimento": "2026-11-27",
   "obs": "Parte ainda NÃO entregue da compra de 700 kg de blend (620 kg × R$ 22,87), paga adiantada no Pix de R$ 16.009,00 de 27/11. Custo na competência de dezembro, quando a carne chega (dono, 30/11: 'pode passar'). Sem itens de propósito: cada entrega entra no estoque como ENTRADA SEM CUSTO. A conta da agenda é a sn-1796065893499 (R$ 16.009,00, paga em 27/11)."
+ },
+ {
+  "id": "sn-1796668060198",
+  "data": "2026-12-03",
+  "tipo": "saida",
+  "valor": 1356,
+  "categoria": "MERCADORIA (mercado/hortifruti sem nota)",
+  "descricao": "Sem nota — Distribuidora Varejista Melo (pão)",
+  "local": "Distribuidora Varejista Melo (pão)",
+  "pagamento": "a-prazo",
+  "origem": "chat",
+  "quando": "2026-12-07T15:27:40-03:00",
+  "quem": "Claude (a pedido do Daniel)",
+  "itens": [
+   {
+    "slug": "pao_brioche_un",
+    "nome": "Pão brioche (burger)",
+    "emb": "Caixa",
+    "fator": 60,
+    "n": 20,
+    "qtd": 1200,
+    "unidade": "un",
+    "brl": 1356
+   }
+  ],
+  "fornecedor": "Distribuidora Varejista Melo (pão)",
+  "vencimento": "2026-12-09",
+  "obs": "20 caixas de 60 pães = 1200 pães a R$ 1,13, deixadas na quinta 03/12; pagamento na quarta 09/12 (dono no chat, 07/12)"
  }
 ]
