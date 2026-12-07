@@ -1,0 +1,22 @@
+[
+ {
+  "id": "mv-1796660620356",
+  "dia": "2026-12-03",
+  "tipo": "entrada",
+  "slug": "blend_burger_kg",
+  "qtd": 60,
+  "unidade": "kg",
+  "brl": 1372.2,
+  "local": "Qualicarnes (Mesquita)",
+  "motivo": "Entrega de compra já paga",
+  "ref": "ar-2026-11-27-blend-qualicarnes",
+  "obs": "Entrega de compra já paga — Qualicarnes (Mesquita) (pago em 27/11; faltavam 620 kg); valor = preço pago, só para o custo médio, não vai ao DRE — 6 caixas (600 blends de 100 g) deixadas na quinta 03/12 (dono no chat, 07/12)",
+  "emb": {
+   "nome": "caixa",
+   "fator": 10,
+   "qtd": 6
+  },
+  "quem": "Claude (a pedido do Daniel)",
+  "quando": "2026-12-07T13:23:40-03:00"
+ }
+]
