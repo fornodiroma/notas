@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-06T16:50:03-03:00",
+ "atualizado": "2026-12-06T22:59:45-03:00",
  "itens": [
   {
    "loja": "Casa da Pizza",
@@ -50,7 +50,7 @@
    "comp_ini": "2026-12-01",
    "comp_fim": "2026-12-06",
    "tipo": "SALDO POSITIVO",
-   "valor": 2600.26,
+   "valor": 2621.38,
    "status": "OPEN",
    "pgto": "2026-12-30",
    "doc": "",
@@ -644,7 +644,7 @@
    "comp_ini": "2026-12-01",
    "comp_fim": "2026-12-06",
    "tipo": "SALDO POSITIVO",
-   "valor": 2267.59,
+   "valor": 2392.35,
    "status": "OPEN",
    "pgto": "2026-12-30",
    "doc": "",
@@ -655,7 +655,7 @@
    "comp_ini": "2026-12-01",
    "comp_fim": "2026-12-06",
    "tipo": "SALDO POSITIVO",
-   "valor": 649.39,
+   "valor": 708.58,
    "status": "OPEN",
    "pgto": "2026-12-30",
    "doc": "",
@@ -1271,7 +1271,7 @@
    "comp_ini": "2026-12-01",
    "comp_fim": "2026-12-06",
    "tipo": "SALDO POSITIVO",
-   "valor": 12592.64,
+   "valor": 12974.93,
    "status": "OPEN",
    "pgto": "2026-12-30",
    "doc": "",
@@ -1282,7 +1282,7 @@
    "comp_ini": "2026-12-01",
    "comp_fim": "2026-12-06",
    "tipo": "SALDO POSITIVO",
-   "valor": 5743.21,
+   "valor": 6191.24,
    "status": "OPEN",
    "pgto": "2026-12-30",
    "doc": "",
@@ -1293,7 +1293,7 @@
    "comp_ini": "2026-12-01",
    "comp_fim": "2026-12-06",
    "tipo": "SALDO NEGATIVO",
-   "valor": -135.94,
+   "valor": -221.89,
    "status": "OPEN",
    "pgto": "2026-12-30",
    "doc": "",
@@ -2173,7 +2173,7 @@
    "comp_ini": "2026-12-01",
    "comp_fim": "2026-12-06",
    "tipo": "SALDO POSITIVO",
-   "valor": 2557.28,
+   "valor": 2578.47,
    "status": "OPEN",
    "pgto": "2026-12-30",
    "doc": "",
@@ -2184,7 +2184,7 @@
    "comp_ini": "2026-12-01",
    "comp_fim": "2026-12-06",
    "tipo": "SALDO POSITIVO",
-   "valor": 805.32,
+   "valor": 834.34,
    "status": "OPEN",
    "pgto": "2026-12-30",
    "doc": "",
@@ -3207,12 +3207,12 @@
   "ini": "2026-11-30",
   "ate": "2026-12-06",
   "valores": {
-   "Forno Di Roma": 22285.85,
+   "Forno Di Roma": 22361.53,
    "Casa da Pizza": 3317.02,
    "Forno & Sabor": 3536.33,
-   "Mestre Burguer / Fastburger": 3711.27,
+   "Mestre Burguer / Fastburger": 3708.27,
    "Speed Burguer": 1350.31
   },
-  "atualizado": "2026-12-06T22:42:00-03:00"
+  "atualizado": "2026-12-06T23:00:00-03:00"
  }
 }
