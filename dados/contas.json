@@ -1464,6 +1464,21 @@
    "chave": "53261250737538000151550010000577751002423994",
    "vnf": 3559.88,
    "conf": true
+  },
+  {
+   "id": "sn-1796668060198",
+   "desc": "Sem nota — Pão brioche (burger) 1.200 un",
+   "forn": "Distribuidora Varejista Melo (pão)",
+   "valor": 1356.0,
+   "venc": "2026-12-09",
+   "comp": "2026-12-03",
+   "cat": "FORNECEDOR",
+   "pago": false,
+   "conf": true,
+   "emp": "FDR",
+   "sem_nota": true,
+   "lanc": "sn-1796668060198",
+   "lanc_forn": "Distribuidora Varejista Melo (pão)"
   }
  ],
  "notas": {
@@ -6051,6 +6066,7 @@
   "sn-1795542676799",
   "sn-1796058139479",
   "sn-1796065893499",
-  "sn-1796068636365"
+  "sn-1796068636365",
+  "sn-1796668060198"
  ]
 }
