@@ -5926,10 +5926,19 @@
      "quando": "2026-12-02T19:05:43-03:00",
      "por": "robo",
      "obs": "só resumo da SEFAZ"
+    },
+    {
+     "ev": "xml_completo",
+     "quando": "2026-12-07T14:05:04-03:00",
+     "por": "robo"
     }
    ],
-   "resumo": true,
-   "sem_xml": false
+   "resumo": false,
+   "sem_xml": false,
+   "tpag": "03",
+   "tem_dup": false,
+   "n_dup": 0,
+   "soma_dup_ok": true
   },
   "53261261285340000109550220000033871000715302": {
    "status": "pendente",
@@ -5994,6 +6003,44 @@
    "resumo": true,
    "sem_xml": false,
    "boleto_checado": true
+  },
+  "53261206057223053372553000001609261597575347": {
+   "status": "pendente",
+   "forn": "SENDAS DISTRIBUIDORA S/A LJ306",
+   "cnpj": "06057223053372",
+   "nf": "160926",
+   "emissao": "2026-12-07",
+   "vnf": 671.88,
+   "criada_em": "2026-12-07T14:05:04-03:00",
+   "hist": [
+    {
+     "ev": "importada",
+     "quando": "2026-12-07T14:05:04-03:00",
+     "por": "robo",
+     "obs": "só resumo da SEFAZ"
+    }
+   ],
+   "resumo": true,
+   "sem_xml": false
+  },
+  "53261275315333034356550010001561501754326194": {
+   "status": "pendente",
+   "forn": "ATACADAO S.A.",
+   "cnpj": "75315333034356",
+   "nf": "156150",
+   "emissao": "2026-12-07",
+   "vnf": 1817.87,
+   "criada_em": "2026-12-07T14:05:04-03:00",
+   "hist": [
+    {
+     "ev": "importada",
+     "quando": "2026-12-07T14:05:04-03:00",
+     "por": "robo",
+     "obs": "só resumo da SEFAZ"
+    }
+   ],
+   "resumo": true,
+   "sem_xml": false
   }
  },
  "sem_nota_ids": [
