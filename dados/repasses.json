@@ -2844,12 +2844,12 @@
   "ini": "2026-12-07",
   "ate": "2026-12-07",
   "valores": {
-   "Forno Di Roma": -2.49,
-   "Casa da Pizza": 0.0,
-   "Forno & Sabor": 0.0,
-   "Mestre Burguer / Fastburger": 0.0,
+   "Forno Di Roma": 252.96,
+   "Casa da Pizza": -1.8,
+   "Forno & Sabor": 38.08,
+   "Mestre Burguer / Fastburger": 54.35,
    "Speed Burguer": 0.0
   },
-  "atualizado": "2026-12-07T12:18:38-03:00"
+  "atualizado": "2026-12-07T12:38:08-03:00"
  }
 }
