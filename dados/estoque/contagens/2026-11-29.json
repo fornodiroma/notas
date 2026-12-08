@@ -1,9 +1,9 @@
 {
  "versao": 4,
  "dia": "2026-11-29",
- "quando": "2026-11-30T16:57:35-03:00",
- "quem": "Molho pizza",
- "obs": "",
+ "quando": "2026-12-07T21:55:09-03:00",
+ "quem": "Molho pizza + Claude a pedido do Daniel",
+ "obs": "Parmesão ralado: corrigido de 6000 para 6 kg (erro de digitacao: 6.000 kg lido como 6000; a unica compra foi de 5,96 kg em 23/11; Claude a pedido do Daniel, terminal, 2026-12-07 21:55).",
  "tipo": "parcial",
  "parcial": true,
  "origem": "painel",
@@ -21,7 +21,7 @@
   "ovo_un": 73,
   "cheddar_kg": 15.004,
   "gorgonzola_kg": 1.123,
-  "parmesao_kg": 6000,
+  "parmesao_kg": 6,
   "x_pepperoni": 0.923,
   "farinha_kg": 5030,
   "molho_kg": 45.9,
@@ -201,9 +201,9 @@
   },
   "parmesao_kg": {
    "local": "Câmara fria",
-   "total": 6000,
+   "total": 6,
    "zero": false,
-   "solto": 6000,
+   "solto": 6,
    "linhas": []
   },
   "x_pepperoni": {
@@ -594,6 +594,14 @@
    "n": 50,
    "origem": "painel",
    "rodada": 1
+  },
+  {
+   "quem": "Claude a pedido do Daniel",
+   "quando": "2026-12-07T21:55:09-03:00",
+   "n": 1,
+   "origem": "terminal",
+   "rodada": 1,
+   "auto": true
   }
  ],
  "rodadas": {
@@ -707,6 +715,12 @@
     "q": 6000,
     "quem": "Molho pizza",
     "quando": "2026-11-30T16:33:59-03:00"
+   },
+   {
+    "r": 1,
+    "q": 6,
+    "quem": "Claude a pedido do Daniel",
+    "quando": "2026-12-07T21:55:09-03:00"
    }
   ],
   "x_pepperoni": [
