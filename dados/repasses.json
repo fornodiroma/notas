@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T11:54:36-03:00",
+ "atualizado": "2026-12-08T17:58:15-03:00",
  "itens": [
   {
    "loja": "Casa da Pizza",
@@ -218,8 +218,8 @@
    "valor": 177.79,
    "status": "SCHEDULED",
    "pgto": "2026-12-09",
-   "doc": "61578523000104",
-   "banco": ""
+   "doc": "52327260000170",
+   "banco": "ITAÚ UNIBANCO S.A."
   },
   {
    "loja": "Casa da Pizza",
@@ -262,8 +262,8 @@
    "valor": 2260.83,
    "status": "SCHEDULED",
    "pgto": "2026-12-09",
-   "doc": "61578523000104",
-   "banco": ""
+   "doc": "52327260000170",
+   "banco": "ITAÚ UNIBANCO S.A."
   },
   {
    "loja": "Casa da Pizza",
@@ -284,8 +284,8 @@
    "valor": 417.79,
    "status": "SCHEDULED",
    "pgto": "2026-12-09",
-   "doc": "61578523000104",
-   "banco": ""
+   "doc": "52327260000170",
+   "banco": "ITAÚ UNIBANCO S.A."
   },
   {
    "loja": "Casa da Pizza",
@@ -812,8 +812,8 @@
    "valor": 213.26,
    "status": "SCHEDULED",
    "pgto": "2026-12-09",
-   "doc": "62102105000109",
-   "banco": ""
+   "doc": "52327260000170",
+   "banco": "ITAÚ UNIBANCO S.A."
   },
   {
    "loja": "Forno & Sabor",
@@ -823,8 +823,8 @@
    "valor": 2355.68,
    "status": "SCHEDULED",
    "pgto": "2026-12-09",
-   "doc": "62102105000109",
-   "banco": ""
+   "doc": "52327260000170",
+   "banco": "ITAÚ UNIBANCO S.A."
   },
   {
    "loja": "Forno & Sabor",
@@ -856,8 +856,8 @@
    "valor": 446.98,
    "status": "SCHEDULED",
    "pgto": "2026-12-09",
-   "doc": "62102105000109",
-   "banco": ""
+   "doc": "52327260000170",
+   "banco": "ITAÚ UNIBANCO S.A."
   },
   {
    "loja": "Forno & Sabor",
@@ -1494,8 +1494,8 @@
    "valor": 12441.95,
    "status": "SCHEDULED",
    "pgto": "2026-12-09",
-   "doc": "61556983000131",
-   "banco": ""
+   "doc": "52327260000170",
+   "banco": "ITAÚ UNIBANCO S.A."
   },
   {
    "loja": "Forno Di Roma",
@@ -1516,8 +1516,8 @@
    "valor": 257.89,
    "status": "SCHEDULED",
    "pgto": "2026-12-09",
-   "doc": "61556983000131",
-   "banco": ""
+   "doc": "52327260000170",
+   "banco": "ITAÚ UNIBANCO S.A."
   },
   {
    "loja": "Forno Di Roma",
@@ -1527,8 +1527,8 @@
    "valor": 4718.44,
    "status": "SCHEDULED",
    "pgto": "2026-12-09",
-   "doc": "61556983000131",
-   "banco": ""
+   "doc": "52327260000170",
+   "banco": "ITAÚ UNIBANCO S.A."
   },
   {
    "loja": "Forno Di Roma",
@@ -1538,8 +1538,8 @@
    "valor": 1922.51,
    "status": "SCHEDULED",
    "pgto": "2026-12-09",
-   "doc": "61556983000131",
-   "banco": ""
+   "doc": "52327260000170",
+   "banco": "ITAÚ UNIBANCO S.A."
   },
   {
    "loja": "Forno Di Roma",
@@ -2275,8 +2275,8 @@
    "valor": 349.25,
    "status": "SCHEDULED",
    "pgto": "2026-12-09",
-   "doc": "61572231000164",
-   "banco": ""
+   "doc": "52327260000170",
+   "banco": "ITAÚ UNIBANCO S.A."
   },
   {
    "loja": "Mestre Burguer / Fastburger",
@@ -2308,8 +2308,8 @@
    "valor": 1511.69,
    "status": "SCHEDULED",
    "pgto": "2026-12-09",
-   "doc": "61572231000164",
-   "banco": ""
+   "doc": "52327260000170",
+   "banco": "ITAÚ UNIBANCO S.A."
   },
   {
    "loja": "Mestre Burguer / Fastburger",
@@ -2330,8 +2330,8 @@
    "valor": 100.01,
    "status": "SCHEDULED",
    "pgto": "2026-12-09",
-   "doc": "61572231000164",
-   "banco": ""
+   "doc": "52327260000170",
+   "banco": "ITAÚ UNIBANCO S.A."
   },
   {
    "loja": "Mestre Burguer / Fastburger",
@@ -2935,8 +2935,8 @@
    "valor": 77.98,
    "status": "SCHEDULED",
    "pgto": "2026-12-09",
-   "doc": "59751753000181",
-   "banco": ""
+   "doc": "52327260000170",
+   "banco": "ITAÚ UNIBANCO S.A."
   },
   {
    "loja": "Speed Burguer",
@@ -2957,8 +2957,8 @@
    "valor": 624.25,
    "status": "SCHEDULED",
    "pgto": "2026-12-09",
-   "doc": "59751753000181",
-   "banco": ""
+   "doc": "52327260000170",
+   "banco": "ITAÚ UNIBANCO S.A."
   },
   {
    "loja": "Speed Burguer",
@@ -3323,6 +3323,6 @@
    "Mestre Burguer / Fastburger": 1349.36,
    "Speed Burguer": 269.55
   },
-  "atualizado": "2026-12-08T17:40:13-03:00"
+  "atualizado": "2026-12-08T17:58:18-03:00"
  }
 }
