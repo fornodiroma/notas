@@ -270,8 +270,17 @@
    "quando": "2026-11-30T13:38:36-03:00",
    "origem": "NF Atacadão 05/11/2026 (24 un a R$ 2,09)",
    "obs": "garrafinha de 200 ml pelo preço (igual à Coca 200 ml do mesmo dia), não é o Guaraná 1,5 L: sai do estoque do refri de 1,5 L"
+  },
+  "FUBA RAINHA|FDO1": {
+   "fator": 10,
+   "unidade": "kg",
+   "conferido": false,
+   "obs": "NF 156150 Atacadão 07/12: fardo a R$ 30,90; leitura pelo preço = 10 pacotes de 1 kg (R$ 3,09/kg; o avulso UND9 saiu a R$ 3,25 em 06/10). Conferir na prateleira",
+   "quem": "Claude a pedido do Daniel",
+   "quando": "2026-12-07T21:28:59-03:00",
+   "origem": "entrada das notas de 02 a 07/12 (07/12/2026)"
   }
  },
- "atualizado": "2026-11-30T13:38:36-03:00",
- "quem": "claude (360)"
+ "atualizado": "2026-12-07T21:28:59-03:00",
+ "quem": "Claude a pedido do Daniel"
 }
