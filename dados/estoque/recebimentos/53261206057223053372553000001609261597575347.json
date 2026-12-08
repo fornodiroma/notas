@@ -1,0 +1,23 @@
+{
+ "versao": 1,
+ "chave": "53261206057223053372553000001609261597575347",
+ "num": "160926",
+ "forn": "Sendas Distribuidora S/a Lj306",
+ "emissao": "2026-12-07",
+ "dia": "2026-12-07",
+ "quando": "2026-12-07T21:28:59-03:00",
+ "quem": "Daniel",
+ "obs": "Entrada confirmada pelo Claude a pedido do Daniel (07/12/2026: \"puxa apenas as notas de hoje, as compras de hoje, coloca pra entrar no estoque junto com o estoque que o isaque passou\"), sem conferência item a item.",
+ "origem": "lote",
+ "itens": {
+  "1": {
+   "st": "ok",
+   "qcom": 132.0,
+   "ucom": "UN1",
+   "chegou": 132.0,
+   "slug": "refri_kuat_guarana_15l_un",
+   "fator": 1.0,
+   "un": "un"
+  }
+ }
+}
