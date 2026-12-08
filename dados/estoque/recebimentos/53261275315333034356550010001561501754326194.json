@@ -1,0 +1,122 @@
+{
+ "versao": 1,
+ "chave": "53261275315333034356550010001561501754326194",
+ "num": "156150",
+ "forn": "Atacadao",
+ "emissao": "2026-12-07",
+ "dia": "2026-12-07",
+ "quando": "2026-12-07T21:28:59-03:00",
+ "quem": "Daniel",
+ "obs": "Entrada confirmada pelo Claude a pedido do Daniel (07/12/2026: \"puxa apenas as notas de hoje, as compras de hoje, coloca pra entrar no estoque junto com o estoque que o isaque passou\"), sem conferência item a item.",
+ "origem": "lote",
+ "itens": {
+  "1": {
+   "st": "ok",
+   "qcom": 4.0,
+   "ucom": "UND9",
+   "chegou": 4.0,
+   "slug": "x_saco_plastico",
+   "fator": 1.0,
+   "un": "un"
+  },
+  "2": {
+   "st": "ok",
+   "qcom": 1.0,
+   "ucom": "UND8",
+   "chegou": 1.0,
+   "slug": "x_papel_toalha",
+   "fator": 1.0,
+   "un": "un"
+  },
+  "3": {
+   "st": "ok",
+   "qcom": 45.0,
+   "ucom": "UND9",
+   "chegou": 45.0,
+   "slug": "lata_guarana_un",
+   "fator": 1.0,
+   "un": "un"
+  },
+  "4": {
+   "st": "ok",
+   "qcom": 8.0,
+   "ucom": "CXA1",
+   "chegou": 8.0,
+   "slug": "lata_coca_zero_un",
+   "fator": 6.0,
+   "un": "un"
+  },
+  "5": {
+   "st": "ok",
+   "qcom": 3.0,
+   "ucom": "CXA2",
+   "chegou": 3.0,
+   "slug": "lata_coca_un",
+   "fator": 12.0,
+   "un": "un"
+  },
+  "6": {
+   "st": "ok",
+   "qcom": 1.0,
+   "ucom": "UND9",
+   "chegou": 1.0,
+   "slug": "x_papel_hig",
+   "fator": 1.0,
+   "un": "un"
+  },
+  "7": {
+   "st": "ok",
+   "qcom": 90.0,
+   "ucom": "UND9",
+   "chegou": 90.0,
+   "slug": "refri_coca_original_2l_un",
+   "fator": 1.0,
+   "un": "un"
+  },
+  "8": {
+   "st": "ok",
+   "qcom": 36.0,
+   "ucom": "GFA9",
+   "chegou": 36.0,
+   "slug": "refri_coca_zero_2l_un",
+   "fator": 1.0,
+   "un": "un"
+  },
+  "9": {
+   "st": "ok",
+   "qcom": 8.0,
+   "ucom": "UND9",
+   "chegou": 8.0,
+   "slug": null,
+   "fator": null,
+   "un": null
+  },
+  "10": {
+   "st": "ok",
+   "qcom": 4.0,
+   "ucom": "UND9",
+   "chegou": 4.0,
+   "slug": "x_limpador",
+   "fator": 1.0,
+   "un": "un"
+  },
+  "11": {
+   "st": "ok",
+   "qcom": 1.0,
+   "ucom": "UND9",
+   "chegou": 1.0,
+   "slug": null,
+   "fator": null,
+   "un": null
+  },
+  "12": {
+   "st": "ok",
+   "qcom": 2.0,
+   "ucom": "FDO1",
+   "chegou": 2.0,
+   "slug": "x_fuba",
+   "fator": 10,
+   "un": "kg"
+  }
+ }
+}
