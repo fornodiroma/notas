@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T17:58:15-03:00",
+ "atualizado": "2026-12-09T00:03:57-03:00",
  "itens": [
   {
    "loja": "Casa da Pizza",
@@ -3315,14 +3315,14 @@
  ],
  "impacto_aberto": {
   "ini": "2026-12-07",
-  "ate": "2026-12-08",
+  "ate": "2026-12-09",
   "valores": {
-   "Forno Di Roma": 5928.68,
+   "Forno Di Roma": 5993.8,
    "Casa da Pizza": 725.44,
    "Forno & Sabor": 780.56,
-   "Mestre Burguer / Fastburger": 1637.61,
+   "Mestre Burguer / Fastburger": 1673.21,
    "Speed Burguer": 371.29
   },
-  "atualizado": "2026-12-08T23:56:25-03:00"
+  "atualizado": "2026-12-09T00:04:03-03:00"
  }
 }
