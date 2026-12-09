@@ -6279,6 +6279,52 @@
    "tem_dup": true,
    "n_dup": 1,
    "soma_dup_ok": true
+  },
+  "53261240564928000113550610000000211737750870": {
+   "status": "pendente",
+   "forn": "VM ESSENCIA DISTRIBUIDORA DE BEBIDAS LTDA",
+   "cnpj": "40564928000113",
+   "nf": "21",
+   "emissao": "2026-12-09",
+   "vnf": 2606.76,
+   "criada_em": "2026-12-09T14:07:48-03:00",
+   "hist": [
+    {
+     "ev": "importada",
+     "quando": "2026-12-09T14:07:48-03:00",
+     "por": "robo",
+     "obs": "XML completo"
+    }
+   ],
+   "resumo": false,
+   "sem_xml": false,
+   "tpag": "03",
+   "tem_dup": false,
+   "n_dup": 0,
+   "soma_dup_ok": true
+  },
+  "53261275315333034356550010001564821754335525": {
+   "status": "pendente",
+   "forn": "ATACADAO S.A.",
+   "cnpj": "75315333034356",
+   "nf": "156482",
+   "emissao": "2026-12-09",
+   "vnf": 1383.0,
+   "criada_em": "2026-12-09T14:07:48-03:00",
+   "hist": [
+    {
+     "ev": "importada",
+     "quando": "2026-12-09T14:07:48-03:00",
+     "por": "robo",
+     "obs": "XML completo"
+    }
+   ],
+   "resumo": false,
+   "sem_xml": false,
+   "tpag": "03",
+   "tem_dup": false,
+   "n_dup": 0,
+   "soma_dup_ok": true
   }
  },
  "sem_nota_ids": [
