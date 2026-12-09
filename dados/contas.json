@@ -6006,7 +6006,7 @@
    "soma_dup_ok": true
   },
   "53261261285340000109550220000033871000715302": {
-   "status": "pendente",
+   "status": "aprovada",
    "forn": "ARMAZEM MESQUITA LTDA",
    "cnpj": "61285340000109",
    "nf": "3387",
@@ -6024,6 +6024,12 @@
      "ev": "xml_completo",
      "quando": "2026-12-07T20:53:21-03:00",
      "por": "robo"
+    },
+    {
+     "ev": "aprovada",
+     "quando": "2026-12-09T12:04:20-03:00",
+     "por": "painel:Daniel",
+     "obs": "ciência — XML lido, sem boleto"
     }
    ],
    "resumo": false,
