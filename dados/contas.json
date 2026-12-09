@@ -6109,7 +6109,7 @@
    "soma_dup_ok": true
   },
   "53261206057223053372553000001609261597575347": {
-   "status": "pendente",
+   "status": "aprovada",
    "forn": "SENDAS DISTRIBUIDORA S/A LJ306",
    "cnpj": "06057223053372",
    "nf": "160926",
@@ -6127,6 +6127,12 @@
      "ev": "xml_completo",
      "quando": "2026-12-07T20:53:21-03:00",
      "por": "robo"
+    },
+    {
+     "ev": "aprovada",
+     "quando": "2026-12-09T12:04:06-03:00",
+     "por": "painel:Daniel",
+     "obs": "ciência — XML lido, sem boleto"
     }
    ],
    "resumo": false,
