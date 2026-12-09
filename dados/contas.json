@@ -1532,6 +1532,20 @@
    "conf": false,
    "chave": "53261250737538000151550010000579761002432541",
    "vnf": 4847.26
+  },
+  {
+   "id": "dup-53261250737538000151550010000581921002437270-001",
+   "desc": "NF 58192 — Top Frios Food Ltda",
+   "forn": "Top Frios Food Ltda",
+   "valor": 183.26,
+   "venc": "2026-12-16",
+   "comp": "2026-12-09",
+   "cat": "FORNECEDOR",
+   "pago": false,
+   "nf": "58192",
+   "conf": false,
+   "chave": "53261250737538000151550010000581921002437270",
+   "vnf": 183.26
   }
  ],
  "notas": {
@@ -6324,6 +6338,35 @@
    "tpag": "03",
    "tem_dup": false,
    "n_dup": 0,
+   "soma_dup_ok": true
+  },
+  "53261250737538000151550010000581921002437270": {
+   "status": "pendente",
+   "forn": "TOP FRIOS FOOD LTDA",
+   "cnpj": "50737538000151",
+   "nf": "58192",
+   "emissao": "2026-12-09",
+   "vnf": 183.26,
+   "criada_em": "2026-12-09T19:06:23-03:00",
+   "hist": [
+    {
+     "ev": "importada",
+     "quando": "2026-12-09T19:06:23-03:00",
+     "por": "robo",
+     "obs": "XML completo"
+    },
+    {
+     "ev": "conta_gerada",
+     "quando": "2026-12-09T19:06:23-03:00",
+     "por": "robo",
+     "obs": "1 boleto(s): dup-53261250737538000151550010000581921002437270-001"
+    }
+   ],
+   "resumo": false,
+   "sem_xml": false,
+   "tpag": "14",
+   "tem_dup": true,
+   "n_dup": 1,
    "soma_dup_ok": true
   }
  },
