@@ -6368,6 +6368,29 @@
    "tem_dup": true,
    "n_dup": 1,
    "soma_dup_ok": true
+  },
+  "53261228993634000101550050000007951230977232": {
+   "status": "pendente",
+   "forn": "DANILLU'S EQUIPAMENTOS GASTRONOMICOS",
+   "cnpj": "28993634000101",
+   "nf": "795",
+   "emissao": "2026-12-10",
+   "vnf": 2200.0,
+   "criada_em": "2026-12-10T19:08:10-03:00",
+   "hist": [
+    {
+     "ev": "importada",
+     "quando": "2026-12-10T19:08:10-03:00",
+     "por": "robo",
+     "obs": "XML completo"
+    }
+   ],
+   "resumo": false,
+   "sem_xml": false,
+   "tpag": "03",
+   "tem_dup": false,
+   "n_dup": 0,
+   "soma_dup_ok": true
   }
  },
  "sem_nota_ids": [
