@@ -1,0 +1,59 @@
+{
+ "versao": 1,
+ "chave": "53261261285340000109550220000033871000715302",
+ "num": "3387",
+ "forn": "Armazem Mesquita",
+ "emissao": "2026-12-03",
+ "dia": "2026-12-10",
+ "quando": "2026-12-10T00:06:56-03:00",
+ "quem": "Daniel",
+ "obs": "Entrada confirmada pelo Claude a pedido do Daniel (10/12/2026: \"pode confirmar as duas, e ja faz as conversoes\"), sem conferência item a item.",
+ "origem": "lote",
+ "itens": {
+  "1": {
+   "st": "ok",
+   "qcom": 20.0,
+   "ucom": "UN",
+   "chegou": 20.0,
+   "slug": "refri_kuat_guarana_15l_un",
+   "fator": 12,
+   "un": "un"
+  },
+  "2": {
+   "st": "ok",
+   "qcom": 8.0,
+   "ucom": "UN",
+   "chegou": 8.0,
+   "slug": "refri_coca_original_2l_un",
+   "fator": 9,
+   "un": "un"
+  },
+  "3": {
+   "st": "ok",
+   "qcom": 2.0,
+   "ucom": "UN",
+   "chegou": 2.0,
+   "slug": "refri_coca_zero_2l_un",
+   "fator": 9,
+   "un": "un"
+  },
+  "4": {
+   "st": "ok",
+   "qcom": 6.0,
+   "ucom": "CX",
+   "chegou": 6.0,
+   "slug": "lata_coca_un",
+   "fator": 12,
+   "un": "un"
+  },
+  "5": {
+   "st": "ok",
+   "qcom": 4.0,
+   "ucom": "UN",
+   "chegou": 4.0,
+   "slug": "lata_coca_zero_un",
+   "fator": 6,
+   "un": "un"
+  }
+ }
+}
