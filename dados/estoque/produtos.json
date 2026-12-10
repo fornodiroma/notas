@@ -279,8 +279,74 @@
    "quem": "Claude a pedido do Daniel",
    "quando": "2026-12-07T21:28:59-03:00",
    "origem": "entrada das notas de 02 a 07/12 (07/12/2026)"
+  },
+  "KUAT 12X1.5ML|UN": {
+   "slug": "refri_kuat_guarana_15l_un",
+   "fator": 12,
+   "unidade": "un",
+   "obs": "1 UN = pacote com 12 garrafas de 1,5 L (NF 3387 Armazém Mesquita R$ 52,00; NF 21 VM Essência R$ 53,56)",
+   "classe": "INSUMO",
+   "conferido": true,
+   "quem": "Claude a pedido do Daniel",
+   "quando": "2026-12-10T00:06:56-03:00",
+   "origem": "entrada das notas Mesquita 3387 e VM Essência 21 (10/12/2026)"
+  },
+  "COCA COLA 9X2LT|UN": {
+   "slug": "refri_coca_original_2l_un",
+   "fator": 9,
+   "unidade": "un",
+   "obs": "1 UN = fardo com 9 garrafas de 2 L (NF 3387 Armazém Mesquita R$ 90,06; NF 21 VM Essência R$ 84,46)",
+   "classe": "INSUMO",
+   "conferido": true,
+   "quem": "Claude a pedido do Daniel",
+   "quando": "2026-12-10T00:06:56-03:00",
+   "origem": "entrada das notas Mesquita 3387 e VM Essência 21 (10/12/2026)"
+  },
+  "COCA COLA ZERO 9X2LT|UN": {
+   "slug": "refri_coca_zero_2l_un",
+   "fator": 9,
+   "unidade": "un",
+   "obs": "1 UN = fardo com 9 garrafas de 2 L (NF 3387 Armazém Mesquita R$ 82,00; NF 21 VM Essência R$ 84,46)",
+   "classe": "INSUMO",
+   "conferido": true,
+   "quem": "Claude a pedido do Daniel",
+   "quando": "2026-12-10T00:06:56-03:00",
+   "origem": "entrada das notas Mesquita 3387 e VM Essência 21 (10/12/2026)"
+  },
+  "COCA COLA 12X310ML|CX": {
+   "slug": "lata_coca_un",
+   "fator": 12,
+   "unidade": "un",
+   "obs": "caixa com 12 latas de 310 ml (NF 3387 Mesquita R$ 36,68; NF 21 VM Essência R$ 37,78); é lata, não a garrafa de 2 L",
+   "classe": "INSUMO",
+   "conferido": true,
+   "quem": "Claude a pedido do Daniel",
+   "quando": "2026-12-10T00:06:56-03:00",
+   "origem": "entrada das notas Mesquita 3387 e VM Essência 21 (10/12/2026)"
+  },
+  "COCA COLA ZERO 6X310ML|UN": {
+   "slug": "lata_coca_zero_un",
+   "fator": 6,
+   "unidade": "un",
+   "obs": "1 UN = pacote com 6 latas de 310 ml (NF 3387 Mesquita R$ 17,34; NF 21 VM Essência R$ 17,86); é lata, não a garrafa de 2 L",
+   "classe": "INSUMO",
+   "conferido": true,
+   "quem": "Claude a pedido do Daniel",
+   "quando": "2026-12-10T00:06:56-03:00",
+   "origem": "entrada das notas Mesquita 3387 e VM Essência 21 (10/12/2026)"
+  },
+  "GUARANA ANTARTICA ZERO 12X350ML|UN": {
+   "slug": "lata_guarana_zero_un",
+   "fator": 12,
+   "unidade": "un",
+   "obs": "1 UN = pacote com 12 latas de 350 ml (NF 21 VM Essência R$ 36,05)",
+   "classe": "INSUMO",
+   "conferido": true,
+   "quem": "Claude a pedido do Daniel",
+   "quando": "2026-12-10T00:06:56-03:00",
+   "origem": "entrada das notas Mesquita 3387 e VM Essência 21 (10/12/2026)"
   }
  },
- "atualizado": "2026-12-07T21:28:59-03:00",
+ "atualizado": "2026-12-10T00:06:56-03:00",
  "quem": "Claude a pedido do Daniel"
 }
