@@ -447,5 +447,33 @@
   "fornecedor": "Distribuidora Varejista Melo (pão)",
   "vencimento": "2026-12-09",
   "obs": "20 caixas de 60 pães = 1200 pães a R$ 1,13, pegas na segunda 07/12 com o Mattheus (dono no chat, 07/12: 'peguei mais 20 caixas de pao hoje com o mattheus'). Entrega SEPARADA da de quinta 03/12 (sn-1796668060198). Fornecedor mantido como Melo e vencimento na quarta 09/12 pela regra da quarta seguinte: suposição do Claude, a confirmar com o dono."
+ },
+ {
+  "id": "sn-1797027288895",
+  "data": "2026-12-10",
+  "tipo": "saida",
+  "valor": 5143.6,
+  "categoria": "MERCADORIA (mercado/hortifruti sem nota)",
+  "descricao": "Sem nota — Laralac",
+  "local": "Laralac",
+  "pagamento": "a-prazo",
+  "origem": "chat",
+  "quando": "2026-12-11T19:14:48-03:00",
+  "quem": "Claude (a pedido do Daniel)",
+  "itens": [
+   {
+    "slug": "mussarela_kg",
+    "nome": "Mussarela",
+    "emb": "",
+    "fator": 1,
+    "n": 183.7,
+    "qtd": 183.7,
+    "unidade": "kg",
+    "brl": 5143.6
+   }
+  ],
+  "fornecedor": "Laralac",
+  "vencimento": "2026-12-16",
+  "obs": "183,7 kg a R$ 28/kg deixados pelo fornecedor na quinta 10/12; pagamento na quarta 16/12 (dono no chat, 11/12)"
  }
 ]
