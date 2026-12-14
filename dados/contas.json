@@ -1247,9 +1247,9 @@
   },
   {
    "id": "dup-53261160926788000193550020000006831605143475-001",
-   "desc": "Boleto 1/8 — NF 683 — Etitec Refrigeracao E Etiquetas Lt",
+   "desc": "Boleto 1/10 — NF 683 — Etitec Refrigeracao E Etiquetas Lt",
    "forn": "Etitec Refrigeracao E Etiquetas Lt",
-   "valor": 3875,
+   "valor": 3100,
    "venc": "2026-12-24",
    "comp": "2026-11-26",
    "cat": "EQUIPAMENTOS",
@@ -1257,13 +1257,14 @@
    "nf": "683",
    "conf": true,
    "chave": "53261160926788000193550020000006831605143475",
-   "vnf": 31000
+   "vnf": 31000,
+   "cod": "00190.00009 03756.291005 00067.697177 5 16700000310000"
   },
   {
    "id": "dup-53261160926788000193550020000006831605143475-002",
-   "desc": "Boleto 2/8 — NF 683 — Etitec Refrigeracao E Etiquetas Lt",
+   "desc": "Boleto 2/10 — NF 683 — Etitec Refrigeracao E Etiquetas Lt",
    "forn": "Etitec Refrigeracao E Etiquetas Lt",
-   "valor": 3875,
+   "valor": 3100,
    "venc": "2027-01-21",
    "comp": "2026-11-26",
    "cat": "EQUIPAMENTOS",
@@ -1271,13 +1272,14 @@
    "nf": "683",
    "conf": true,
    "chave": "53261160926788000193550020000006831605143475",
-   "vnf": 31000
+   "vnf": 31000,
+   "cod": "00190.00009 03756.291005 00067.698175 4 16980000310000"
   },
   {
    "id": "dup-53261160926788000193550020000006831605143475-003",
-   "desc": "Boleto 3/8 — NF 683 — Etitec Refrigeracao E Etiquetas Lt",
+   "desc": "Boleto 3/10 — NF 683 — Etitec Refrigeracao E Etiquetas Lt",
    "forn": "Etitec Refrigeracao E Etiquetas Lt",
-   "valor": 3875,
+   "valor": 3100,
    "venc": "2027-02-18",
    "comp": "2026-11-26",
    "cat": "EQUIPAMENTOS",
@@ -1285,13 +1287,14 @@
    "nf": "683",
    "conf": true,
    "chave": "53261160926788000193550020000006831605143475",
-   "vnf": 31000
+   "vnf": 31000,
+   "cod": "00190.00009 03756.291005 00067.699173 1 17260000310000"
   },
   {
    "id": "dup-53261160926788000193550020000006831605143475-004",
-   "desc": "Boleto 4/8 — NF 683 — Etitec Refrigeracao E Etiquetas Lt",
+   "desc": "Boleto 4/10 — NF 683 — Etitec Refrigeracao E Etiquetas Lt",
    "forn": "Etitec Refrigeracao E Etiquetas Lt",
-   "valor": 3875,
+   "valor": 3100,
    "venc": "2027-03-18",
    "comp": "2026-11-26",
    "cat": "EQUIPAMENTOS",
@@ -1299,13 +1302,14 @@
    "nf": "683",
    "conf": true,
    "chave": "53261160926788000193550020000006831605143475",
-   "vnf": 31000
+   "vnf": 31000,
+   "cod": "00190.00009 03756.291005 00067.700179 2 17540000310000"
   },
   {
    "id": "dup-53261160926788000193550020000006831605143475-005",
-   "desc": "Boleto 5/8 — NF 683 — Etitec Refrigeracao E Etiquetas Lt",
+   "desc": "Boleto 5/10 — NF 683 — Etitec Refrigeracao E Etiquetas Lt",
    "forn": "Etitec Refrigeracao E Etiquetas Lt",
-   "valor": 3875,
+   "valor": 3100,
    "venc": "2027-04-15",
    "comp": "2026-11-26",
    "cat": "EQUIPAMENTOS",
@@ -1313,13 +1317,14 @@
    "nf": "683",
    "conf": true,
    "chave": "53261160926788000193550020000006831605143475",
-   "vnf": 31000
+   "vnf": 31000,
+   "cod": "00190.00009 03756.291005 00067.701177 1 17820000310000"
   },
   {
    "id": "dup-53261160926788000193550020000006831605143475-006",
-   "desc": "Boleto 6/8 — NF 683 — Etitec Refrigeracao E Etiquetas Lt",
+   "desc": "Boleto 6/10 — NF 683 — Etitec Refrigeracao E Etiquetas Lt",
    "forn": "Etitec Refrigeracao E Etiquetas Lt",
-   "valor": 3875,
+   "valor": 3100,
    "venc": "2027-05-13",
    "comp": "2026-11-26",
    "cat": "EQUIPAMENTOS",
@@ -1327,13 +1332,14 @@
    "nf": "683",
    "conf": true,
    "chave": "53261160926788000193550020000006831605143475",
-   "vnf": 31000
+   "vnf": 31000,
+   "cod": "00190.00009 03756.291005 00067.702175 9 18100000310000"
   },
   {
    "id": "dup-53261160926788000193550020000006831605143475-007",
-   "desc": "Boleto 7/8 — NF 683 — Etitec Refrigeracao E Etiquetas Lt",
+   "desc": "Boleto 7/10 — NF 683 — Etitec Refrigeracao E Etiquetas Lt",
    "forn": "Etitec Refrigeracao E Etiquetas Lt",
-   "valor": 3875,
+   "valor": 3100,
    "venc": "2027-06-10",
    "comp": "2026-11-26",
    "cat": "EQUIPAMENTOS",
@@ -1341,13 +1347,14 @@
    "nf": "683",
    "conf": true,
    "chave": "53261160926788000193550020000006831605143475",
-   "vnf": 31000
+   "vnf": 31000,
+   "cod": "00190.00009 03756.291005 00067.703173 8 18380000310000"
   },
   {
    "id": "dup-53261160926788000193550020000006831605143475-008",
-   "desc": "Boleto 8/8 — NF 683 — Etitec Refrigeracao E Etiquetas Lt",
+   "desc": "Boleto 8/10 — NF 683 — Etitec Refrigeracao E Etiquetas Lt",
    "forn": "Etitec Refrigeracao E Etiquetas Lt",
-   "valor": 3875,
+   "valor": 3100,
    "venc": "2027-07-08",
    "comp": "2026-11-26",
    "cat": "EQUIPAMENTOS",
@@ -1355,7 +1362,8 @@
    "nf": "683",
    "conf": true,
    "chave": "53261160926788000193550020000006831605143475",
-   "vnf": 31000
+   "vnf": 31000,
+   "cod": "00190.00009 03756.291005 00067.704171 7 18660000310000"
   },
   {
    "id": "dup-53261150737538000151550010000572721002412043-001",
@@ -1561,6 +1569,36 @@
    "sem_nota": true,
    "lanc": "sn-1797027288895",
    "lanc_forn": "Laralac"
+  },
+  {
+   "id": "dup-53261160926788000193550020000006831605143475-009",
+   "desc": "Boleto 9/10 — NF 683 — Etitec Refrigeracao E Etiquetas Lt",
+   "forn": "Etitec Refrigeracao E Etiquetas Lt",
+   "valor": 3100,
+   "venc": "2027-08-05",
+   "comp": "2026-11-26",
+   "cat": "EQUIPAMENTOS",
+   "pago": false,
+   "nf": "683",
+   "conf": true,
+   "chave": "53261160926788000193550020000006831605143475",
+   "vnf": 31000,
+   "cod": "00190.00009 03756.291005 00067.705178 6 18940000310000"
+  },
+  {
+   "id": "dup-53261160926788000193550020000006831605143475-010",
+   "desc": "Boleto 10/10 — NF 683 — Etitec Refrigeracao E Etiquetas Lt",
+   "forn": "Etitec Refrigeracao E Etiquetas Lt",
+   "valor": 3100,
+   "venc": "2027-09-02",
+   "comp": "2026-11-26",
+   "cat": "EQUIPAMENTOS",
+   "pago": false,
+   "nf": "683",
+   "conf": true,
+   "chave": "53261160926788000193550020000006831605143475",
+   "vnf": 31000,
+   "cod": "00190.00009 03756.291005 00067.706176 3 19220000310000"
   }
  ],
  "notas": {
@@ -5744,6 +5782,12 @@
      "quando": "2026-12-03T13:50:41-03:00",
      "por": "painel:Daniel",
      "obs": "8 boleto(s) agendados"
+    },
+    {
+     "ev": "boletos_refeitos",
+     "quando": "2026-12-14T14:28:23-03:00",
+     "por": "claude",
+     "obs": "a Etitec (Rafael Tozetti) refez a venda PV-00824 em 10 × R$ 3.100,00 (era 8 × R$ 3.875,00 no XML; o combinado com o dono era 10x) — PDF no WhatsApp em 11/12/2026 15:22; parcelas 1–8 com valor novo e linha digitável, 9 (05/08/2027) e 10 (02/09/2027) criadas; total igual, R$ 31.000,00"
     }
    ],
    "resumo": false,
