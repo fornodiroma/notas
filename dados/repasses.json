@@ -1,6 +1,83 @@
 {
- "atualizado": "2026-12-14T14:38:59-03:00",
+ "atualizado": "2026-12-14T20:42:02-03:00",
  "itens": [
+  {
+   "loja": "Casa da Pizza",
+   "comp_ini": "2026-12-07",
+   "comp_fim": "2026-12-13",
+   "tipo": "REPASSE",
+   "valor": 1602.49,
+   "status": "SCHEDULED",
+   "pgto": "2027-01-06",
+   "doc": "61578523000104",
+   "banco": ""
+  },
+  {
+   "loja": "Casa da Pizza",
+   "comp_ini": "2026-12-07",
+   "comp_fim": "2026-12-13",
+   "tipo": "REPASSE",
+   "valor": 384.71,
+   "status": "SCHEDULED",
+   "pgto": "2027-01-06",
+   "doc": "61578523000104",
+   "banco": ""
+  },
+  {
+   "loja": "Casa da Pizza",
+   "comp_ini": "2026-12-07",
+   "comp_fim": "2026-12-13",
+   "tipo": "SALDO POSITIVO",
+   "valor": 1635.47,
+   "status": "CLOSED",
+   "pgto": "2027-01-06",
+   "doc": "",
+   "banco": ""
+  },
+  {
+   "loja": "Casa da Pizza",
+   "comp_ini": "2026-12-07",
+   "comp_fim": "2026-12-13",
+   "tipo": "SALDO POSITIVO",
+   "valor": 384.71,
+   "status": "CLOSED",
+   "pgto": "2027-01-06",
+   "doc": "",
+   "banco": ""
+  },
+  {
+   "loja": "Casa da Pizza",
+   "comp_ini": "2026-12-07",
+   "comp_fim": "2026-12-13",
+   "tipo": "SALDO NEGATIVO",
+   "valor": -32.98,
+   "status": "CLOSED",
+   "pgto": "2027-01-06",
+   "doc": "",
+   "banco": ""
+  },
+  {
+   "loja": "Casa da Pizza",
+   "comp_ini": "2026-12-07",
+   "comp_fim": "2026-12-13",
+   "tipo": "SALDO POSITIVO",
+   "valor": 1635.47,
+   "status": "COMPENSATED",
+   "pgto": "2027-01-06",
+   "doc": "",
+   "banco": ""
+  },
+  {
+   "loja": "Casa da Pizza",
+   "comp_ini": "2026-12-07",
+   "comp_fim": "2026-12-13",
+   "tipo": "SALDO NEGATIVO",
+   "valor": -32.98,
+   "status": "COMPENSATED",
+   "pgto": "2027-01-06",
+   "doc": "",
+   "banco": ""
+  },
   {
    "loja": "Casa da Pizza",
    "comp_ini": "2026-12-01",
@@ -421,6 +498,83 @@
   },
   {
    "loja": "Forno & Sabor",
+   "comp_ini": "2026-12-07",
+   "comp_fim": "2026-12-13",
+   "tipo": "REPASSE",
+   "valor": 482.69,
+   "status": "SCHEDULED",
+   "pgto": "2027-01-06",
+   "doc": "62102105000109",
+   "banco": ""
+  },
+  {
+   "loja": "Forno & Sabor",
+   "comp_ini": "2026-12-07",
+   "comp_fim": "2026-12-13",
+   "tipo": "REPASSE",
+   "valor": 1849.61,
+   "status": "SCHEDULED",
+   "pgto": "2027-01-06",
+   "doc": "62102105000109",
+   "banco": ""
+  },
+  {
+   "loja": "Forno & Sabor",
+   "comp_ini": "2026-12-07",
+   "comp_fim": "2026-12-13",
+   "tipo": "SALDO POSITIVO",
+   "valor": 1883.59,
+   "status": "CLOSED",
+   "pgto": "2027-01-06",
+   "doc": "",
+   "banco": ""
+  },
+  {
+   "loja": "Forno & Sabor",
+   "comp_ini": "2026-12-07",
+   "comp_fim": "2026-12-13",
+   "tipo": "SALDO POSITIVO",
+   "valor": 482.69,
+   "status": "CLOSED",
+   "pgto": "2027-01-06",
+   "doc": "",
+   "banco": ""
+  },
+  {
+   "loja": "Forno & Sabor",
+   "comp_ini": "2026-12-07",
+   "comp_fim": "2026-12-13",
+   "tipo": "SALDO NEGATIVO",
+   "valor": -33.98,
+   "status": "CLOSED",
+   "pgto": "2027-01-06",
+   "doc": "",
+   "banco": ""
+  },
+  {
+   "loja": "Forno & Sabor",
+   "comp_ini": "2026-12-07",
+   "comp_fim": "2026-12-13",
+   "tipo": "SALDO POSITIVO",
+   "valor": 1883.59,
+   "status": "COMPENSATED",
+   "pgto": "2027-01-06",
+   "doc": "",
+   "banco": ""
+  },
+  {
+   "loja": "Forno & Sabor",
+   "comp_ini": "2026-12-07",
+   "comp_fim": "2026-12-13",
+   "tipo": "SALDO NEGATIVO",
+   "valor": -33.98,
+   "status": "COMPENSATED",
+   "pgto": "2027-01-06",
+   "doc": "",
+   "banco": ""
+  },
+  {
+   "loja": "Forno & Sabor",
    "comp_ini": "2026-12-01",
    "comp_fim": "2026-12-06",
    "tipo": "REPASSE",
@@ -823,6 +977,83 @@
    "valor": 1267.53,
    "status": "CLOSED",
    "pgto": "2026-12-02",
+   "doc": "",
+   "banco": ""
+  },
+  {
+   "loja": "Forno Di Roma",
+   "comp_ini": "2026-12-07",
+   "comp_fim": "2026-12-13",
+   "tipo": "REPASSE",
+   "valor": 7645.2,
+   "status": "SCHEDULED",
+   "pgto": "2027-01-06",
+   "doc": "61556983000131",
+   "banco": ""
+  },
+  {
+   "loja": "Forno Di Roma",
+   "comp_ini": "2026-12-07",
+   "comp_fim": "2026-12-13",
+   "tipo": "REPASSE",
+   "valor": 13001.47,
+   "status": "SCHEDULED",
+   "pgto": "2027-01-06",
+   "doc": "61556983000131",
+   "banco": ""
+  },
+  {
+   "loja": "Forno Di Roma",
+   "comp_ini": "2026-12-07",
+   "comp_fim": "2026-12-13",
+   "tipo": "SALDO POSITIVO",
+   "valor": 13116.4,
+   "status": "CLOSED",
+   "pgto": "2027-01-06",
+   "doc": "",
+   "banco": ""
+  },
+  {
+   "loja": "Forno Di Roma",
+   "comp_ini": "2026-12-07",
+   "comp_fim": "2026-12-13",
+   "tipo": "SALDO POSITIVO",
+   "valor": 7645.2,
+   "status": "CLOSED",
+   "pgto": "2027-01-06",
+   "doc": "",
+   "banco": ""
+  },
+  {
+   "loja": "Forno Di Roma",
+   "comp_ini": "2026-12-07",
+   "comp_fim": "2026-12-13",
+   "tipo": "SALDO NEGATIVO",
+   "valor": -114.93,
+   "status": "CLOSED",
+   "pgto": "2027-01-06",
+   "doc": "",
+   "banco": ""
+  },
+  {
+   "loja": "Forno Di Roma",
+   "comp_ini": "2026-12-07",
+   "comp_fim": "2026-12-13",
+   "tipo": "SALDO POSITIVO",
+   "valor": 13116.4,
+   "status": "COMPENSATED",
+   "pgto": "2027-01-06",
+   "doc": "",
+   "banco": ""
+  },
+  {
+   "loja": "Forno Di Roma",
+   "comp_ini": "2026-12-07",
+   "comp_fim": "2026-12-13",
+   "tipo": "SALDO NEGATIVO",
+   "valor": -114.93,
+   "status": "COMPENSATED",
+   "pgto": "2027-01-06",
    "doc": "",
    "banco": ""
   },
@@ -1389,6 +1620,83 @@
   },
   {
    "loja": "Mestre Burguer / Fastburger",
+   "comp_ini": "2026-12-07",
+   "comp_fim": "2026-12-13",
+   "tipo": "REPASSE",
+   "valor": 2446.46,
+   "status": "SCHEDULED",
+   "pgto": "2027-01-06",
+   "doc": "61572231000164",
+   "banco": ""
+  },
+  {
+   "loja": "Mestre Burguer / Fastburger",
+   "comp_ini": "2026-12-07",
+   "comp_fim": "2026-12-13",
+   "tipo": "REPASSE",
+   "valor": 1729.85,
+   "status": "SCHEDULED",
+   "pgto": "2027-01-06",
+   "doc": "61572231000164",
+   "banco": ""
+  },
+  {
+   "loja": "Mestre Burguer / Fastburger",
+   "comp_ini": "2026-12-07",
+   "comp_fim": "2026-12-13",
+   "tipo": "SALDO POSITIVO",
+   "valor": 2476.44,
+   "status": "CLOSED",
+   "pgto": "2027-01-06",
+   "doc": "",
+   "banco": ""
+  },
+  {
+   "loja": "Mestre Burguer / Fastburger",
+   "comp_ini": "2026-12-07",
+   "comp_fim": "2026-12-13",
+   "tipo": "SALDO POSITIVO",
+   "valor": 1729.85,
+   "status": "CLOSED",
+   "pgto": "2027-01-06",
+   "doc": "",
+   "banco": ""
+  },
+  {
+   "loja": "Mestre Burguer / Fastburger",
+   "comp_ini": "2026-12-07",
+   "comp_fim": "2026-12-13",
+   "tipo": "SALDO NEGATIVO",
+   "valor": -29.98,
+   "status": "CLOSED",
+   "pgto": "2027-01-06",
+   "doc": "",
+   "banco": ""
+  },
+  {
+   "loja": "Mestre Burguer / Fastburger",
+   "comp_ini": "2026-12-07",
+   "comp_fim": "2026-12-13",
+   "tipo": "SALDO POSITIVO",
+   "valor": 2476.44,
+   "status": "COMPENSATED",
+   "pgto": "2027-01-06",
+   "doc": "",
+   "banco": ""
+  },
+  {
+   "loja": "Mestre Burguer / Fastburger",
+   "comp_ini": "2026-12-07",
+   "comp_fim": "2026-12-13",
+   "tipo": "SALDO NEGATIVO",
+   "valor": -29.98,
+   "status": "COMPENSATED",
+   "pgto": "2027-01-06",
+   "doc": "",
+   "banco": ""
+  },
+  {
+   "loja": "Mestre Burguer / Fastburger",
    "comp_ini": "2026-12-01",
    "comp_fim": "2026-12-06",
    "tipo": "REPASSE",
@@ -1818,6 +2126,50 @@
   },
   {
    "loja": "Speed Burguer",
+   "comp_ini": "2026-12-07",
+   "comp_fim": "2026-12-13",
+   "tipo": "REPASSE",
+   "valor": 156.79,
+   "status": "SCHEDULED",
+   "pgto": "2027-01-06",
+   "doc": "59751753000181",
+   "banco": ""
+  },
+  {
+   "loja": "Speed Burguer",
+   "comp_ini": "2026-12-07",
+   "comp_fim": "2026-12-13",
+   "tipo": "REPASSE",
+   "valor": 876.06,
+   "status": "SCHEDULED",
+   "pgto": "2027-01-06",
+   "doc": "59751753000181",
+   "banco": ""
+  },
+  {
+   "loja": "Speed Burguer",
+   "comp_ini": "2026-12-07",
+   "comp_fim": "2026-12-13",
+   "tipo": "SALDO POSITIVO",
+   "valor": 876.06,
+   "status": "CLOSED",
+   "pgto": "2027-01-06",
+   "doc": "",
+   "banco": ""
+  },
+  {
+   "loja": "Speed Burguer",
+   "comp_ini": "2026-12-07",
+   "comp_fim": "2026-12-13",
+   "tipo": "SALDO POSITIVO",
+   "valor": 156.79,
+   "status": "CLOSED",
+   "pgto": "2027-01-06",
+   "doc": "",
+   "banco": ""
+  },
+  {
+   "loja": "Speed Burguer",
    "comp_ini": "2026-12-01",
    "comp_fim": "2026-12-06",
    "tipo": "REPASSE",
@@ -2195,12 +2547,12 @@
   "ini": "2026-12-14",
   "ate": "2026-12-14",
   "valores": {
-   "Forno Di Roma": 1296.94,
+   "Forno Di Roma": 1362.82,
    "Casa da Pizza": 153.81,
    "Forno & Sabor": 55.78,
-   "Mestre Burguer / Fastburger": 275.7,
+   "Mestre Burguer / Fastburger": 302.82,
    "Speed Burguer": 131.77
   },
-  "atualizado": "2026-12-14T20:23:09-03:00"
+  "atualizado": "2026-12-14T20:42:15-03:00"
  }
 }
