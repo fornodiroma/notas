@@ -1,0 +1,27 @@
+{
+ "versao": 1,
+ "retiradas": [
+  {
+   "id": "rt-1797269866485",
+   "dia": "2026-12-14",
+   "fornecedor": "Top Frios Food",
+   "itens": [
+    {
+     "slug": "batata_palito_kg",
+     "nome": "Batata palito congelada",
+     "emb": "",
+     "fator": 1.0,
+     "n": 1.0,
+     "qtd": 1.0,
+     "unidade": "kg"
+    }
+   ],
+   "quem": "Dono (WhatsApp, agente Hermes)",
+   "origem": "whatsapp",
+   "obs": "TESTE do Claude em 14/12 (gravação real, cancelada em seguida)",
+   "fala": "teste do Claude",
+   "quando": "2026-12-14T14:37:46-03:00"
+  }
+ ],
+ "notas": {}
+}
