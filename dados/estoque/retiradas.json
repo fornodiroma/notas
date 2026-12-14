@@ -20,7 +20,11 @@
    "origem": "whatsapp",
    "obs": "TESTE do Claude em 14/12 (gravação real, cancelada em seguida)",
    "fala": "teste do Claude",
-   "quando": "2026-12-14T14:37:46-03:00"
+   "quando": "2026-12-14T14:37:46-03:00",
+   "cancelada": {
+    "quando": "2026-12-14T14:37:57-03:00",
+    "motivo": "teste do Claude em 14/12: gravação real conferida"
+   }
   }
  ],
  "notas": {}
