@@ -18,5 +18,21 @@
   },
   "quem": "Claude (a pedido do Daniel)",
   "quando": "2026-12-07T13:23:40-03:00"
+ },
+ {
+  "id": "mv-1797356635254",
+  "dia": "2026-12-06",
+  "tipo": "entrada",
+  "slug": "blend_burger_kg",
+  "qtd": 8.64,
+  "unidade": "kg",
+  "brl": 197.6,
+  "local": "Qualicarnes (Mesquita)",
+  "motivo": "Entrega de compra já paga",
+  "ref": "ar-2026-11-27-blend-qualicarnes",
+  "obs": "Entrega de compra já paga — Qualicarnes (Mesquita) (pago em 27/11; faltavam 560 kg); valor = preço pago, só para o custo médio, não vai ao DRE — Empréstimo da Top Frios (pai) no domingo: 1 cx 4×120 g c/18 = 72 blends; NF 57972 cancelada ('apenas emprestada'); dono pediu à Qualicarnes repor lá. CONFIRMAR com o dono se a reposição sai deste crédito.",
+  "emb": null,
+  "quem": "Claude (conferência do WhatsApp da Qualicarnes, 15/12/2026)",
+  "quando": "2026-12-15T14:43:55-03:00"
  }
 ]
