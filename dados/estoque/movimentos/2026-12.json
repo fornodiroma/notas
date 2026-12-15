@@ -34,5 +34,25 @@
   "emb": null,
   "quem": "Claude (conferência do WhatsApp da Qualicarnes, 15/12/2026)",
   "quando": "2026-12-15T14:43:55-03:00"
+ },
+ {
+  "id": "mv-1797356642829",
+  "dia": "2026-12-07",
+  "tipo": "entrada",
+  "slug": "blend_burger_kg",
+  "qtd": 29.4,
+  "unidade": "kg",
+  "brl": 790.86,
+  "local": "Qualicarnes (Mesquita)",
+  "motivo": "Entrega de compra já paga",
+  "ref": "ar-2026-11-27-blend-qualicarnes",
+  "obs": "Entrega de compra já paga — Qualicarnes (Mesquita) (pago em 27/11; faltavam 551,36 kg); valor do pedido do fornecedor, só para o custo médio, não vai ao DRE — Pedido 31179 (PDF de 14/12): 240 un de 120 g, 'INCLUSO NO PEDIDO DE 700KG DA BLACK FRIDAY'; valor do PDF corrigido (R$ 26,90/kg). Buscou ~16:30.",
+  "emb": {
+   "nome": "caixa de 120 g",
+   "fator": 9.8,
+   "qtd": 3.0
+  },
+  "quem": "Claude (conferência do WhatsApp da Qualicarnes, 15/12/2026)",
+  "quando": "2026-12-15T14:44:02-03:00"
  }
 ]
