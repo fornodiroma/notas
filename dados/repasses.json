@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T09:13:58-03:00",
+ "atualizado": "2026-12-16T15:22:22-03:00",
  "itens": [
   {
    "loja": "Casa da Pizza",
@@ -260,7 +260,7 @@
    "comp_fim": "2026-11-22",
    "tipo": "REGISTRO_RECEBIVEIS",
    "valor": 253.86,
-   "status": "SCHEDULED",
+   "status": "SUCCEED",
    "pgto": "2026-12-16",
    "doc": "52327260000170",
    "banco": "ITAÚ UNIBANCO S.A."
@@ -271,7 +271,7 @@
    "comp_fim": "2026-11-22",
    "tipo": "REGISTRO_RECEBIVEIS",
    "valor": 176.75,
-   "status": "SCHEDULED",
+   "status": "SUCCEED",
    "pgto": "2026-12-16",
    "doc": "52327260000170",
    "banco": "ITAÚ UNIBANCO S.A."
@@ -282,7 +282,7 @@
    "comp_fim": "2026-11-22",
    "tipo": "REGISTRO_RECEBIVEIS",
    "valor": 248.14,
-   "status": "SCHEDULED",
+   "status": "SUCCEED",
    "pgto": "2026-12-16",
    "doc": "52327260000170",
    "banco": "ITAÚ UNIBANCO S.A."
@@ -293,7 +293,7 @@
    "comp_fim": "2026-11-22",
    "tipo": "REGISTRO_RECEBIVEIS",
    "valor": 21.11,
-   "status": "SCHEDULED",
+   "status": "SUCCEED",
    "pgto": "2026-12-16",
    "doc": "52327260000170",
    "banco": "ITAÚ UNIBANCO S.A."
@@ -315,7 +315,7 @@
    "comp_fim": "2026-11-22",
    "tipo": "REGISTRO_RECEBIVEIS",
    "valor": 2417.26,
-   "status": "SCHEDULED",
+   "status": "SUCCEED",
    "pgto": "2026-12-16",
    "doc": "52327260000170",
    "banco": "ITAÚ UNIBANCO S.A."
@@ -799,7 +799,7 @@
    "comp_fim": "2026-11-22",
    "tipo": "REGISTRO_RECEBIVEIS",
    "valor": 1733.48,
-   "status": "SCHEDULED",
+   "status": "SUCCEED",
    "pgto": "2026-12-16",
    "doc": "52327260000170",
    "banco": "ITAÚ UNIBANCO S.A."
@@ -810,7 +810,7 @@
    "comp_fim": "2026-11-22",
    "tipo": "REGISTRO_RECEBIVEIS",
    "valor": 114.1,
-   "status": "SCHEDULED",
+   "status": "SUCCEED",
    "pgto": "2026-12-16",
    "doc": "52327260000170",
    "banco": "ITAÚ UNIBANCO S.A."
@@ -821,7 +821,7 @@
    "comp_fim": "2026-11-22",
    "tipo": "REGISTRO_RECEBIVEIS",
    "valor": 192.03,
-   "status": "SCHEDULED",
+   "status": "SUCCEED",
    "pgto": "2026-12-16",
    "doc": "52327260000170",
    "banco": "ITAÚ UNIBANCO S.A."
@@ -1393,7 +1393,7 @@
    "comp_fim": "2026-11-22",
    "tipo": "REGISTRO_RECEBIVEIS",
    "valor": 898.14,
-   "status": "SCHEDULED",
+   "status": "SUCCEED",
    "pgto": "2026-12-16",
    "doc": "52327260000170",
    "banco": "ITAÚ UNIBANCO S.A."
@@ -1404,7 +1404,7 @@
    "comp_fim": "2026-11-22",
    "tipo": "REGISTRO_RECEBIVEIS",
    "valor": 1653.32,
-   "status": "SCHEDULED",
+   "status": "SUCCEED",
    "pgto": "2026-12-16",
    "doc": "52327260000170",
    "banco": "ITAÚ UNIBANCO S.A."
@@ -1426,7 +1426,7 @@
    "comp_fim": "2026-11-22",
    "tipo": "REGISTRO_RECEBIVEIS",
    "valor": 376.72,
-   "status": "SCHEDULED",
+   "status": "SUCCEED",
    "pgto": "2026-12-16",
    "doc": "52327260000170",
    "banco": "ITAÚ UNIBANCO S.A."
@@ -1437,7 +1437,7 @@
    "comp_fim": "2026-11-22",
    "tipo": "REGISTRO_RECEBIVEIS",
    "valor": 3827.26,
-   "status": "SCHEDULED",
+   "status": "SUCCEED",
    "pgto": "2026-12-16",
    "doc": "52327260000170",
    "banco": "ITAÚ UNIBANCO S.A."
@@ -1459,7 +1459,7 @@
    "comp_fim": "2026-11-22",
    "tipo": "REGISTRO_RECEBIVEIS",
    "valor": 10807.41,
-   "status": "SCHEDULED",
+   "status": "SUCCEED",
    "pgto": "2026-12-16",
    "doc": "52327260000170",
    "banco": "ITAÚ UNIBANCO S.A."
@@ -2031,7 +2031,7 @@
    "comp_fim": "2026-11-22",
    "tipo": "REGISTRO_RECEBIVEIS",
    "valor": 21.19,
-   "status": "SCHEDULED",
+   "status": "SUCCEED",
    "pgto": "2026-12-16",
    "doc": "52327260000170",
    "banco": "ITAÚ UNIBANCO S.A."
@@ -2053,7 +2053,7 @@
    "comp_fim": "2026-11-22",
    "tipo": "REGISTRO_RECEBIVEIS",
    "valor": 171.26,
-   "status": "SCHEDULED",
+   "status": "SUCCEED",
    "pgto": "2026-12-16",
    "doc": "52327260000170",
    "banco": "ITAÚ UNIBANCO S.A."
@@ -2064,7 +2064,7 @@
    "comp_fim": "2026-11-22",
    "tipo": "REGISTRO_RECEBIVEIS",
    "valor": 457.0,
-   "status": "SCHEDULED",
+   "status": "SUCCEED",
    "pgto": "2026-12-16",
    "doc": "52327260000170",
    "banco": "ITAÚ UNIBANCO S.A."
@@ -2086,7 +2086,7 @@
    "comp_fim": "2026-11-22",
    "tipo": "REGISTRO_RECEBIVEIS",
    "valor": 1312.22,
-   "status": "SCHEDULED",
+   "status": "SUCCEED",
    "pgto": "2026-12-16",
    "doc": "52327260000170",
    "banco": "ITAÚ UNIBANCO S.A."
@@ -2570,7 +2570,7 @@
    "comp_fim": "2026-11-22",
    "tipo": "REGISTRO_RECEBIVEIS",
    "valor": 465.97,
-   "status": "SCHEDULED",
+   "status": "SUCCEED",
    "pgto": "2026-12-16",
    "doc": "52327260000170",
    "banco": "ITAÚ UNIBANCO S.A."
@@ -2789,12 +2789,12 @@
   "ini": "2026-12-14",
   "ate": "2026-12-16",
   "valores": {
-   "Forno Di Roma": 6693.81,
+   "Forno Di Roma": 6697.93,
    "Casa da Pizza": 1239.69,
    "Forno & Sabor": 898.18,
    "Mestre Burguer / Fastburger": 2341.7,
    "Speed Burguer": 514.31
   },
-  "atualizado": "2026-12-16T15:11:21-03:00"
+  "atualizado": "2026-12-16T15:22:28-03:00"
  }
 }
