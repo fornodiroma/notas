@@ -6509,7 +6509,7 @@
    "soma_dup_ok": true
   },
   "53261240564928000113550610000000781929149972": {
-   "status": "pendente",
+   "status": "aprovada",
    "forn": "VM ESSENCIA DISTRIBUIDORA DE BEBIDAS LTDA",
    "cnpj": "40564928000113",
    "nf": "78",
@@ -6522,6 +6522,12 @@
      "quando": "2026-12-14T19:05:22-03:00",
      "por": "robo",
      "obs": "XML completo"
+    },
+    {
+     "ev": "aprovada",
+     "quando": "2026-12-16T10:56:26-03:00",
+     "por": "painel:Daniel",
+     "obs": "ciência — XML lido, sem boleto"
     }
    ],
    "resumo": false,
