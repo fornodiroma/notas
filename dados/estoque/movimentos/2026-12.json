@@ -94,5 +94,26 @@
   },
   "quem": "Claude (conferência do WhatsApp da Qualicarnes, 15/12/2026)",
   "quando": "2026-12-15T14:44:17-03:00"
+ },
+ {
+  "id": "mv-1797451987249",
+  "dia": "2026-12-16",
+  "tipo": "entrada",
+  "slug": "blend_burger_kg",
+  "qtd": 60.0,
+  "unidade": "kg",
+  "brl": 1372.2,
+  "local": "Qualicarnes (Mesquita)",
+  "motivo": "Entrega de compra já paga",
+  "ref": "ar-2026-11-27-blend-qualicarnes",
+  "obs": "Entrega de compra já paga — Qualicarnes (Mesquita) (pago em 27/11; faltavam 361,96 kg); valor = preço pago, só para o custo médio, não vai ao DRE — 6 cx de 100 g pedidas em 15/12",
+  "emb": {
+   "nome": "caixa",
+   "fator": 10.0,
+   "qtd": 6.0
+  },
+  "quem": "Claude (pedido do dono no chat, 16/12/2026)",
+  "fala": "lanca pra mim 60kg de carne de hamburger da qualicarnes pra mim, chegou hj",
+  "quando": "2026-12-16T17:13:07-03:00"
  }
 ]
