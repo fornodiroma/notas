@@ -1,0 +1,68 @@
+{
+ "versao": 1,
+ "chave": "53261250737538000151550010000579751002428466",
+ "num": "57975",
+ "forn": "Top Frios Food",
+ "emissao": "2026-12-08",
+ "dia": "2026-12-16",
+ "quando": "2026-12-16T19:57:13-03:00",
+ "quem": "Daniel",
+ "origem": "lote",
+ "obs": "Entrada confirmada pelo Claude a pedido do Daniel (16/12/2026: \"da entrada em tudo q esta pendente\"), sem conferência item a item.",
+ "itens": {
+  "1": {
+   "st": "ok",
+   "qcom": 6.0,
+   "ucom": "UN",
+   "chegou": 6.0,
+   "slug": "milho_kg",
+   "fator": 1.7,
+   "un": "kg"
+  },
+  "2": {
+   "st": "ok",
+   "qcom": 10.0,
+   "ucom": "KG",
+   "chegou": 10.0,
+   "slug": "bacon_kg",
+   "fator": 1.0,
+   "un": "kg"
+  },
+  "3": {
+   "st": "ok",
+   "qcom": 6.0,
+   "ucom": "KG",
+   "chegou": 6.0,
+   "slug": "bacon_fatiado_kg",
+   "fator": 1.0,
+   "un": "kg"
+  },
+  "4": {
+   "st": "ok",
+   "qcom": 1.0,
+   "ucom": "CX",
+   "chegou": 1.0,
+   "slug": "batata_palito_kg",
+   "fator": 14.0,
+   "un": "kg"
+  },
+  "5": {
+   "st": "ok",
+   "qcom": 11.0,
+   "ucom": "PC",
+   "chegou": 11.0,
+   "slug": "frango_kg",
+   "fator": 2.0,
+   "un": "kg"
+  },
+  "6": {
+   "st": "ok",
+   "qcom": 51.0,
+   "ucom": "KG",
+   "chegou": 51.0,
+   "slug": "calabresa_kg",
+   "fator": 1.0,
+   "un": "kg"
+  }
+ }
+}

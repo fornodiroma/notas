@@ -1525,7 +1525,7 @@
    "cat": "FORNECEDOR",
    "pago": false,
    "nf": "57975",
-   "conf": false,
+   "conf": true,
    "chave": "53261250737538000151550010000579751002428466",
    "vnf": 2258.92
   },
@@ -1539,7 +1539,7 @@
    "cat": "FORNECEDOR",
    "pago": false,
    "nf": "57976",
-   "conf": false,
+   "conf": true,
    "chave": "53261250737538000151550010000579761002432541",
    "vnf": 4847.26
   },
@@ -1553,7 +1553,7 @@
    "cat": "FORNECEDOR",
    "pago": false,
    "nf": "58192",
-   "conf": false,
+   "conf": true,
    "chave": "53261250737538000151550010000581921002437270",
    "vnf": 183.26
   },
@@ -1613,7 +1613,7 @@
    "cat": "FORNECEDOR",
    "pago": false,
    "nf": "58653",
-   "conf": false,
+   "conf": true,
    "chave": "53261250737538000151550010000586531002449448",
    "vnf": 358.74
   },
@@ -6189,7 +6189,7 @@
    "soma_dup_ok": true
   },
   "53261250737538000151550010000577751002423994": {
-   "status": "pendente",
+   "status": "aprovada",
    "forn": "TOP FRIOS FOOD LTDA",
    "cnpj": "50737538000151",
    "nf": "57775",
@@ -6225,6 +6225,12 @@
      "quando": "2026-12-07T20:53:21-03:00",
      "por": "robo",
      "obs": "boleto do XML não importado: já há conta manual \"NF 57775 — TOP FRIOS FOOD LTDA\""
+    },
+    {
+     "ev": "aprovada",
+     "quando": "2026-12-16T19:57:13-03:00",
+     "por": "Claude a pedido do Daniel",
+     "obs": "boleto já na agenda como conta manual nf-1002423994-20261211 (R$ 3.559,88, vence 11/12); conferido com o GCOM (14/12)"
     }
    ],
    "resumo": false,
@@ -6329,7 +6335,7 @@
    "sem_xml": false
   },
   "53261250737538000151550010000579751002428466": {
-   "status": "pendente",
+   "status": "aprovada",
    "forn": "TOP FRIOS FOOD LTDA",
    "cnpj": "50737538000151",
    "nf": "57975",
@@ -6348,6 +6354,12 @@
      "quando": "2026-12-08T19:03:45-03:00",
      "por": "robo",
      "obs": "1 boleto(s): dup-53261250737538000151550010000579751002428466-001"
+    },
+    {
+     "ev": "aprovada",
+     "quando": "2026-12-16T19:57:13-03:00",
+     "por": "Claude a pedido do Daniel",
+     "obs": "1 boleto(s) agendados — conferido com o XML e o débito no GCOM (14/12)"
     }
    ],
    "resumo": false,
@@ -6358,7 +6370,7 @@
    "soma_dup_ok": true
   },
   "53261250737538000151550010000579761002432541": {
-   "status": "pendente",
+   "status": "aprovada",
    "forn": "TOP FRIOS FOOD LTDA",
    "cnpj": "50737538000151",
    "nf": "57976",
@@ -6377,6 +6389,12 @@
      "quando": "2026-12-08T19:03:45-03:00",
      "por": "robo",
      "obs": "1 boleto(s): dup-53261250737538000151550010000579761002432541-001"
+    },
+    {
+     "ev": "aprovada",
+     "quando": "2026-12-16T19:57:13-03:00",
+     "por": "Claude a pedido do Daniel",
+     "obs": "1 boleto(s) agendados — conferido com o XML e o débito no GCOM (14/12)"
     }
    ],
    "resumo": false,
@@ -6416,7 +6434,7 @@
    "soma_dup_ok": true
   },
   "53261275315333034356550010001564821754335525": {
-   "status": "pendente",
+   "status": "aprovada",
    "forn": "ATACADAO S.A.",
    "cnpj": "75315333034356",
    "nf": "156482",
@@ -6429,6 +6447,12 @@
      "quando": "2026-12-09T14:07:48-03:00",
      "por": "robo",
      "obs": "XML completo"
+    },
+    {
+     "ev": "aprovada",
+     "quando": "2026-12-16T19:57:13-03:00",
+     "por": "Claude a pedido do Daniel",
+     "obs": "ciência — XML lido, sem boleto (pago no cartão de crédito, tPag 03)"
     }
    ],
    "resumo": false,
@@ -6439,7 +6463,7 @@
    "soma_dup_ok": true
   },
   "53261250737538000151550010000581921002437270": {
-   "status": "pendente",
+   "status": "aprovada",
    "forn": "TOP FRIOS FOOD LTDA",
    "cnpj": "50737538000151",
    "nf": "58192",
@@ -6458,6 +6482,12 @@
      "quando": "2026-12-09T19:06:23-03:00",
      "por": "robo",
      "obs": "1 boleto(s): dup-53261250737538000151550010000581921002437270-001"
+    },
+    {
+     "ev": "aprovada",
+     "quando": "2026-12-16T19:57:13-03:00",
+     "por": "Claude a pedido do Daniel",
+     "obs": "1 boleto(s) agendados — conferido com o XML e o débito no GCOM (14/12)"
     }
    ],
    "resumo": false,
@@ -6555,7 +6585,7 @@
    "soma_dup_ok": true
   },
   "53261275315333001423550010014065231751281708": {
-   "status": "pendente",
+   "status": "aprovada",
    "forn": "ATACADAO S.A.",
    "cnpj": "75315333001423",
    "nf": "1406523",
@@ -6568,6 +6598,12 @@
      "quando": "2026-12-15T09:07:27-03:00",
      "por": "robo",
      "obs": "XML completo"
+    },
+    {
+     "ev": "aprovada",
+     "quando": "2026-12-16T19:57:13-03:00",
+     "por": "Claude a pedido do Daniel",
+     "obs": "ciência — XML lido, sem boleto (pago no cartão de crédito, tPag 03)"
     }
    ],
    "resumo": false,
@@ -6578,7 +6614,7 @@
    "soma_dup_ok": true
   },
   "53261250737538000151550010000586531002449448": {
-   "status": "pendente",
+   "status": "aprovada",
    "forn": "TOP FRIOS FOOD LTDA",
    "cnpj": "50737538000151",
    "nf": "58653",
@@ -6597,6 +6633,12 @@
      "quando": "2026-12-15T19:07:21-03:00",
      "por": "robo",
      "obs": "1 boleto(s): dup-53261250737538000151550010000586531002449448-001"
+    },
+    {
+     "ev": "aprovada",
+     "quando": "2026-12-16T19:57:13-03:00",
+     "por": "Claude a pedido do Daniel",
+     "obs": "1 boleto(s) agendados — conferido com o XML (nota de 15/12)"
     }
    ],
    "resumo": false,

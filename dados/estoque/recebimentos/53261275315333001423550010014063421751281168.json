@@ -1,0 +1,95 @@
+{
+ "versao": 1,
+ "chave": "53261275315333001423550010014063421751281168",
+ "num": "1406342",
+ "forn": "Atacadao",
+ "emissao": "2026-12-13",
+ "dia": "2026-12-16",
+ "quando": "2026-12-16T19:57:13-03:00",
+ "quem": "Daniel",
+ "origem": "lote",
+ "obs": "Entrada confirmada pelo Claude a pedido do Daniel (16/12/2026: \"da entrada em tudo q esta pendente\"), sem conferência item a item.",
+ "itens": {
+  "1": {
+   "st": "ok",
+   "qcom": 2.0,
+   "ucom": "UND9",
+   "chegou": 2.0,
+   "slug": null,
+   "fator": null,
+   "un": null
+  },
+  "2": {
+   "st": "ok",
+   "qcom": 1.0,
+   "ucom": "UND9",
+   "chegou": 1.0,
+   "slug": null,
+   "fator": null,
+   "un": null
+  },
+  "3": {
+   "st": "ok",
+   "qcom": 2.0,
+   "ucom": "UND9",
+   "chegou": 2.0,
+   "slug": "x_esponja",
+   "fator": 1.0,
+   "un": "un"
+  },
+  "4": {
+   "st": "ok",
+   "qcom": 4.0,
+   "ucom": "UND9",
+   "chegou": 4.0,
+   "slug": "x_limpador",
+   "fator": 1.0,
+   "un": "un"
+  },
+  "5": {
+   "st": "ok",
+   "qcom": 8.0,
+   "ucom": "UND9",
+   "chegou": 8.0,
+   "slug": null,
+   "fator": null,
+   "un": null
+  },
+  "6": {
+   "st": "ok",
+   "qcom": 8.0,
+   "ucom": "UND9",
+   "chegou": 8.0,
+   "slug": null,
+   "fator": null,
+   "un": null
+  },
+  "7": {
+   "st": "ok",
+   "qcom": 6.0,
+   "ucom": "FDO1",
+   "chegou": 6.0,
+   "slug": "farinha_kg",
+   "fator": 25,
+   "un": "kg"
+  },
+  "8": {
+   "st": "ok",
+   "qcom": 2.0,
+   "ucom": "CXA1",
+   "chegou": 2.0,
+   "slug": "catupiry_kg",
+   "fator": null,
+   "un": "kg"
+  },
+  "9": {
+   "st": "ok",
+   "qcom": 1.0,
+   "ucom": "FDO1",
+   "chegou": 1.0,
+   "slug": "x_fuba",
+   "fator": 20,
+   "un": "kg"
+  }
+ }
+}

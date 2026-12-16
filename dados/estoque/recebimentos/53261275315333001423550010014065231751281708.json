@@ -1,0 +1,41 @@
+{
+ "versao": 1,
+ "chave": "53261275315333001423550010014065231751281708",
+ "num": "1406523",
+ "forn": "Atacadao",
+ "emissao": "2026-12-14",
+ "dia": "2026-12-16",
+ "quando": "2026-12-16T19:57:13-03:00",
+ "quem": "Daniel",
+ "origem": "lote",
+ "obs": "Entrada confirmada pelo Claude a pedido do Daniel (16/12/2026: \"da entrada em tudo q esta pendente\"), sem conferência item a item.",
+ "itens": {
+  "1": {
+   "st": "ok",
+   "qcom": 12.0,
+   "ucom": "FDO1",
+   "chegou": 12.0,
+   "slug": "farinha_kg",
+   "fator": 25,
+   "un": "kg"
+  },
+  "2": {
+   "st": "ok",
+   "qcom": 2.69,
+   "ucom": "KG9",
+   "chegou": 2.69,
+   "slug": null,
+   "fator": null,
+   "un": null
+  },
+  "3": {
+   "st": "ok",
+   "qcom": 2.0,
+   "ucom": "UND6",
+   "chegou": 2.0,
+   "slug": null,
+   "fator": null,
+   "un": null
+  }
+ }
+}

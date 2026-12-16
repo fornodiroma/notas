@@ -1,0 +1,77 @@
+{
+ "versao": 1,
+ "chave": "53261240564928000113550610000000781929149972",
+ "num": "78",
+ "forn": "Vm Essencia Distribuidora De Bebidas",
+ "emissao": "2026-12-14",
+ "dia": "2026-12-16",
+ "quando": "2026-12-16T19:57:13-03:00",
+ "quem": "Daniel",
+ "origem": "lote",
+ "obs": "Entrada confirmada pelo Claude a pedido do Daniel (16/12/2026: \"da entrada em tudo q esta pendente\"), sem conferência item a item.",
+ "itens": {
+  "1": {
+   "st": "ok",
+   "qcom": 3.0,
+   "ucom": "UN",
+   "chegou": 3.0,
+   "slug": "refri_coca_zero_2l_un",
+   "fator": 9.0,
+   "un": "un"
+  },
+  "2": {
+   "st": "ok",
+   "qcom": 9.0,
+   "ucom": "UN",
+   "chegou": 9.0,
+   "slug": "refri_coca_original_2l_un",
+   "fator": 9.0,
+   "un": "un"
+  },
+  "3": {
+   "st": "ok",
+   "qcom": 22.0,
+   "ucom": "UN",
+   "chegou": 22.0,
+   "slug": "refri_kuat_guarana_15l_un",
+   "fator": 12.0,
+   "un": "un"
+  },
+  "4": {
+   "st": "ok",
+   "qcom": 8.0,
+   "ucom": "CX",
+   "chegou": 8.0,
+   "slug": "lata_coca_un",
+   "fator": 12.0,
+   "un": "un"
+  },
+  "5": {
+   "st": "ok",
+   "qcom": 4.0,
+   "ucom": "UN",
+   "chegou": 4.0,
+   "slug": "lata_coca_zero_un",
+   "fator": 6.0,
+   "un": "un"
+  },
+  "6": {
+   "st": "ok",
+   "qcom": 1.0,
+   "ucom": "UN",
+   "chegou": 1.0,
+   "slug": null,
+   "fator": null,
+   "un": null
+  },
+  "7": {
+   "st": "ok",
+   "qcom": 1.0,
+   "ucom": "UN",
+   "chegou": 1.0,
+   "slug": "lata_guarana_zero_un",
+   "fator": 12.0,
+   "un": "un"
+  }
+ }
+}

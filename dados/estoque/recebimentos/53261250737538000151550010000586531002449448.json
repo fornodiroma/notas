@@ -1,0 +1,23 @@
+{
+ "versao": 1,
+ "chave": "53261250737538000151550010000586531002449448",
+ "num": "58653",
+ "forn": "Top Frios Food",
+ "emissao": "2026-12-15",
+ "dia": "2026-12-16",
+ "quando": "2026-12-16T19:57:13-03:00",
+ "quem": "Daniel",
+ "origem": "lote",
+ "obs": "Entrada confirmada pelo Claude a pedido do Daniel (16/12/2026: \"da entrada em tudo q esta pendente\"), sem conferência item a item.",
+ "itens": {
+  "1": {
+   "st": "ok",
+   "qcom": 2.0,
+   "ucom": "BD",
+   "chegou": 2.0,
+   "slug": "oleo_fritura_l",
+   "fator": 15.8,
+   "un": "L"
+  }
+ }
+}

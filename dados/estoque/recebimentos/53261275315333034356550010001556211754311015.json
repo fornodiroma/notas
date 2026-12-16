@@ -1,0 +1,59 @@
+{
+ "versao": 1,
+ "chave": "53261275315333034356550010001556211754311015",
+ "num": "155621",
+ "forn": "Atacadao",
+ "emissao": "2026-12-03",
+ "dia": "2026-12-16",
+ "quando": "2026-12-16T19:57:13-03:00",
+ "quem": "Daniel",
+ "origem": "lote",
+ "obs": "Entrada confirmada pelo Claude a pedido do Daniel (16/12/2026: \"da entrada em tudo q esta pendente\"), sem conferência item a item.",
+ "itens": {
+  "1": {
+   "st": "ok",
+   "qcom": 6.0,
+   "ucom": "PCT9",
+   "chegou": 6.0,
+   "slug": "fermento_un",
+   "fator": 1.0,
+   "un": "un"
+  },
+  "2": {
+   "st": "ok",
+   "qcom": 1.0,
+   "ucom": "UND9",
+   "chegou": 1.0,
+   "slug": "fermento_un",
+   "fator": 1.0,
+   "un": "un"
+  },
+  "3": {
+   "st": "ok",
+   "qcom": 30.0,
+   "ucom": "UND9",
+   "chegou": 30.0,
+   "slug": "farinha_kg",
+   "fator": 5.0,
+   "un": "kg"
+  },
+  "4": {
+   "st": "ok",
+   "qcom": 1.58,
+   "ucom": "KG9",
+   "chegou": 1.58,
+   "slug": "pimentao_kg",
+   "fator": 1.0,
+   "un": "kg"
+  },
+  "5": {
+   "st": "ok",
+   "qcom": 3.07,
+   "ucom": "KG9",
+   "chegou": 3.07,
+   "slug": "banana_kg",
+   "fator": 1.0,
+   "un": "kg"
+  }
+ }
+}

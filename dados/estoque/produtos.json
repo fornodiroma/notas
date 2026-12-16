@@ -345,8 +345,26 @@
    "quem": "Claude a pedido do Daniel",
    "quando": "2026-12-10T00:06:56-03:00",
    "origem": "entrada das notas Mesquita 3387 e VM Essência 21 (10/12/2026)"
+  },
+  "FARINHA TRIGO PASTEL TIA OFELIA|FDO1": {
+   "fator": 25,
+   "unidade": "kg",
+   "conferido": true,
+   "quem": "Claude a pedido do Daniel",
+   "quando": "2026-12-16T19:57:13-03:00",
+   "origem": "entrada das notas pendentes (16/12/2026)",
+   "obs": "fardo com 5 pacotes de 5 kg: a nota declara 5 UND9 por FDO1 e o UND9 já é 5 kg (R$ 94,50 = 5 × 18,90); igual à regra da Ofelia Pizza FDO1"
+  },
+  "FUBA GUARA|FDO1": {
+   "fator": 20,
+   "unidade": "kg",
+   "conferido": true,
+   "quem": "Claude a pedido do Daniel",
+   "quando": "2026-12-16T19:57:13-03:00",
+   "origem": "entrada das notas pendentes (16/12/2026)",
+   "obs": "fardo com 20 pacotes de 1 kg: a nota declara 20 UND9 por FDO1 (R$ 53,80 = 20 × 2,69, o preço do pacote de 1 kg)"
   }
  },
- "atualizado": "2026-12-10T00:06:56-03:00",
+ "atualizado": "2026-12-16T19:57:13-03:00",
  "quem": "Claude a pedido do Daniel"
 }
