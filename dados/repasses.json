@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T15:22:22-03:00",
+ "atualizado": "2026-12-16T21:23:45-03:00",
  "itens": [
   {
    "loja": "Casa da Pizza",
@@ -832,7 +832,7 @@
    "comp_fim": "2026-11-22",
    "tipo": "REGISTRO_RECEBIVEIS",
    "valor": 501.32,
-   "status": "SCHEDULED",
+   "status": "SUCCEED",
    "pgto": "2026-12-16",
    "doc": "52327260000170",
    "banco": "ITAÚ UNIBANCO S.A."
@@ -1448,7 +1448,7 @@
    "comp_fim": "2026-11-22",
    "tipo": "REGISTRO_RECEBIVEIS",
    "valor": 573.5,
-   "status": "SCHEDULED",
+   "status": "SUCCEED",
    "pgto": "2026-12-16",
    "doc": "52327260000170",
    "banco": "ITAÚ UNIBANCO S.A."
@@ -2075,7 +2075,7 @@
    "comp_fim": "2026-11-22",
    "tipo": "REGISTRO_RECEBIVEIS",
    "valor": 105.97,
-   "status": "SCHEDULED",
+   "status": "SUCCEED",
    "pgto": "2026-12-16",
    "doc": "52327260000170",
    "banco": "ITAÚ UNIBANCO S.A."
@@ -2548,7 +2548,7 @@
    "comp_fim": "2026-11-22",
    "tipo": "REGISTRO_RECEBIVEIS",
    "valor": 153.34,
-   "status": "SCHEDULED",
+   "status": "SUCCEED",
    "pgto": "2026-12-16",
    "doc": "52327260000170",
    "banco": "ITAÚ UNIBANCO S.A."
@@ -2789,12 +2789,12 @@
   "ini": "2026-12-14",
   "ate": "2026-12-16",
   "valores": {
-   "Forno Di Roma": 7590.81,
+   "Forno Di Roma": 7840.37,
    "Casa da Pizza": 1274.06,
    "Forno & Sabor": 898.18,
    "Mestre Burguer / Fastburger": 2509.55,
    "Speed Burguer": 545.43
   },
-  "atualizado": "2026-12-16T21:12:49-03:00"
+  "atualizado": "2026-12-16T21:23:52-03:00"
  }
 }
