@@ -1661,6 +1661,20 @@
    "sem_nota": true,
    "lanc": "sn-1797531583052",
    "lanc_forn": "Distribuidora Varejista Melo (pão)"
+  },
+  {
+   "id": "dup-53261260926788000193550020000013171070580715-001",
+   "desc": "NF 1317 — Etitec Refrigeracao E Etiquetas Lt",
+   "forn": "Etitec Refrigeracao E Etiquetas Lt",
+   "valor": 504.0,
+   "venc": "2027-01-11",
+   "comp": "2026-12-17",
+   "cat": "EQUIPAMENTOS",
+   "pago": false,
+   "nf": "1317",
+   "conf": false,
+   "chave": "53261260926788000193550020000013171070580715",
+   "vnf": 504.0
   }
  ],
  "notas": {
@@ -6704,6 +6718,81 @@
    "tpag": "14",
    "tem_dup": true,
    "n_dup": 1,
+   "soma_dup_ok": true
+  },
+  "53261260926788000193550020000013171070580715": {
+   "status": "pendente",
+   "forn": "ETITEC REFRIGERACAO E ETIQUETAS LTDA",
+   "cnpj": "60926788000193",
+   "nf": "1317",
+   "emissao": "2026-12-17",
+   "vnf": 504.0,
+   "criada_em": "2026-12-17T19:04:55-03:00",
+   "hist": [
+    {
+     "ev": "importada",
+     "quando": "2026-12-17T19:04:55-03:00",
+     "por": "robo",
+     "obs": "XML completo"
+    },
+    {
+     "ev": "conta_gerada",
+     "quando": "2026-12-17T19:04:55-03:00",
+     "por": "robo",
+     "obs": "1 boleto(s): dup-53261260926788000193550020000013171070580715-001"
+    }
+   ],
+   "resumo": false,
+   "sem_xml": false,
+   "tpag": "15",
+   "tem_dup": true,
+   "n_dup": 1,
+   "soma_dup_ok": true
+  },
+  "53261261285340000109551010000000221950194682": {
+   "status": "pendente",
+   "forn": "ARMAZEM MESQUITA LTDA",
+   "cnpj": "61285340000109",
+   "nf": "22",
+   "emissao": "2026-12-17",
+   "vnf": 1361.17,
+   "criada_em": "2026-12-17T19:04:55-03:00",
+   "hist": [
+    {
+     "ev": "importada",
+     "quando": "2026-12-17T19:04:55-03:00",
+     "por": "robo",
+     "obs": "XML completo"
+    }
+   ],
+   "resumo": false,
+   "sem_xml": false,
+   "tpag": "03",
+   "tem_dup": false,
+   "n_dup": 0,
+   "soma_dup_ok": true
+  },
+  "53261275315333001423550010014071201751283523": {
+   "status": "pendente",
+   "forn": "ATACADAO S.A.",
+   "cnpj": "75315333001423",
+   "nf": "1407120",
+   "emissao": "2026-12-17",
+   "vnf": 2754.3,
+   "criada_em": "2026-12-17T19:04:55-03:00",
+   "hist": [
+    {
+     "ev": "importada",
+     "quando": "2026-12-17T19:04:55-03:00",
+     "por": "robo",
+     "obs": "XML completo"
+    }
+   ],
+   "resumo": false,
+   "sem_xml": false,
+   "tpag": "03",
+   "tem_dup": false,
+   "n_dup": 0,
    "soma_dup_ok": true
   }
  },
