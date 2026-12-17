@@ -1646,6 +1646,21 @@
    "conf": false,
    "chave": "53261250737538000151550010000588891002443940",
    "vnf": 10015.3
+  },
+  {
+   "id": "sn-1797531583052",
+   "desc": "Sem nota — Pão brioche 1.200 un",
+   "forn": "Distribuidora Varejista Melo (pão)",
+   "valor": 1356.0,
+   "venc": "2026-12-23",
+   "comp": "2026-12-17",
+   "cat": "FORNECEDOR",
+   "pago": false,
+   "conf": true,
+   "emp": "FDR",
+   "sem_nota": true,
+   "lanc": "sn-1797531583052",
+   "lanc_forn": "Distribuidora Varejista Melo (pão)"
   }
  ],
  "notas": {
@@ -6704,6 +6719,7 @@
   "sn-1796668060198",
   "sn-1796668463270",
   "sn-1797027288895",
-  "sn-1797431746601"
+  "sn-1797431746601",
+  "sn-1797531583052"
  ]
 }
