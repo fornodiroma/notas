@@ -556,5 +556,31 @@
   "fornecedor": "Distribuidora Varejista Melo (pão)",
   "vencimento": "2026-12-23",
   "quando": "2026-12-17T15:19:43-03:00"
+ },
+ {
+  "id": "mk-1797551765524",
+  "data": "2026-12-17",
+  "tipo": "saida",
+  "valor": 5912.25,
+  "categoria": "MERCADORIA (mercado/hortifruti sem nota)",
+  "descricao": "Mercado — Atacadão (nota em nome do Mercadão do Zezão)",
+  "local": "Atacadão (nota em nome do Mercadão do Zezão)",
+  "pagamento": "cartao-caixa",
+  "origem": "agente",
+  "quem": "Dono (app Forno D'Ouro, agente Compras e notas)",
+  "itens": [
+   {
+    "slug": "mussarela_kg",
+    "nome": "Mussarela",
+    "emb": "",
+    "fator": 1.0,
+    "n": 211.91,
+    "qtd": 211.91,
+    "unidade": "kg",
+    "brl": 5912.25
+   }
+  ],
+  "obs": "DANFE 001.407.196 de 17/12/2026, emitida em nome do Mercadão do Zezão (CNPJ 52.442.801/0001-00), não da Forno Di Roma. 9 volumes de mussarela Deale F4, 211,91 kg a R$ 27,90/kg. Cartão de crédito à vista R$ 5.912,25.",
+  "quando": "2026-12-17T20:56:05-03:00"
  }
 ]
