@@ -529,5 +529,32 @@
   ],
   "obs": "Compra sem nota, paga no cartão de crédito. R$ 1.606,00 a R$ 33,90/kg.",
   "quando": "2026-12-16T21:39:30-03:00"
+ },
+ {
+  "id": "sn-1797531583052",
+  "data": "2026-12-17",
+  "tipo": "saida",
+  "valor": 1356.0,
+  "categoria": "MERCADORIA (mercado/hortifruti sem nota)",
+  "descricao": "Sem nota — Distribuidora Varejista Melo (pão)",
+  "local": "Distribuidora Varejista Melo (pão)",
+  "pagamento": "a-prazo",
+  "origem": "agente",
+  "quem": "Dono (app Forno D'Ouro, agente Compras e notas)",
+  "itens": [
+   {
+    "slug": "pao_brioche_un",
+    "nome": "Pão brioche",
+    "emb": "",
+    "fator": 1.0,
+    "n": 1200.0,
+    "qtd": 1200.0,
+    "unidade": "un",
+    "brl": 1356.0
+   }
+  ],
+  "fornecedor": "Distribuidora Varejista Melo (pão)",
+  "vencimento": "2026-12-23",
+  "quando": "2026-12-17T15:19:43-03:00"
  }
 ]
