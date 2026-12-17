@@ -503,5 +503,31 @@
   "fornecedor": "Distribuidora Varejista Melo (pão)",
   "vencimento": "2026-12-16",
   "obs": "20 caixas de 60 pães = 1200 pães a R$ 1,13, deixadas na quinta 10/12; pagamento na quarta 16/12 junto com os 1200 de segunda 07/12 (sn-1796668463270): Pix único de R$ 2.712,00 (dono no chat, 16/12)"
+ },
+ {
+  "id": "mk-1797467970799",
+  "data": "2026-12-16",
+  "tipo": "saida",
+  "valor": 1606.0,
+  "categoria": "MERCADORIA (mercado/hortifruti sem nota)",
+  "descricao": "Mercado — Assaí Atacadista",
+  "local": "Assaí Atacadista",
+  "pagamento": "cartao-caixa",
+  "origem": "agente",
+  "quem": "Dono (app Forno D'Ouro, agente Compras e notas)",
+  "itens": [
+   {
+    "slug": "mussarela_kg",
+    "nome": "Mussarela",
+    "emb": "",
+    "fator": 1.0,
+    "n": 47.37,
+    "qtd": 47.37,
+    "unidade": "kg",
+    "brl": 1606.0
+   }
+  ],
+  "obs": "Compra sem nota, paga no cartão de crédito. R$ 1.606,00 a R$ 33,90/kg.",
+  "quando": "2026-12-16T21:39:30-03:00"
  }
 ]
