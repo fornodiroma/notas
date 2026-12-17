@@ -32,7 +32,8 @@
   "bacon_fatiado_kg": 8.35,
   "cheddar_fatiado_kg": 7.378,
   "blend_burger_kg": 37.9,
-  "batata_palito_kg": 6.2
+  "batata_palito_kg": 6.2,
+  "refri_coca_zero_2l_un": 18
  },
  "detalhe": {
   "mussarela_kg": {
@@ -209,6 +210,13 @@
    "zero": false,
    "solto": 6.2,
    "linhas": []
+  },
+  "refri_coca_zero_2l_un": {
+   "local": "Bebidas",
+   "total": 18,
+   "zero": false,
+   "solto": 18,
+   "linhas": []
   }
  },
  "notas": {
@@ -226,6 +234,13 @@
    "quem": "Leo",
    "quando": "2026-12-17T14:54:00-03:00",
    "n": 5,
+   "origem": "whatsapp",
+   "rodada": 1
+  },
+  {
+   "quem": "Leo",
+   "quando": "2026-12-17T14:49:00-03:00",
+   "n": 1,
    "origem": "whatsapp",
    "rodada": 1
   }
@@ -430,6 +445,14 @@
     "quem": "Leo",
     "quando": "2026-12-17T14:54:00-03:00"
    }
+  ],
+  "refri_coca_zero_2l_un": [
+   {
+    "r": 1,
+    "q": 18,
+    "quem": "Leo",
+    "quando": "2026-12-17T14:49:00-03:00"
+   }
   ]
  },
  "ajuste_horario": {
@@ -607,6 +630,13 @@
    "vendido_antes_pela_ficha": 1.2,
    "fechamento_16_12": 6.2,
    "hora": "14:54"
+  },
+  "refri_coca_zero_2l_un": {
+   "leo": "Coca-Cola Zero – 2 fardos (fardo de 9, confirmado pelo dono 17/12)",
+   "contado_14h49": 18,
+   "vendido_antes_pela_ficha": 0.0,
+   "fechamento_16_12": 18.0,
+   "hora": "14:49"
   }
  }
 }
