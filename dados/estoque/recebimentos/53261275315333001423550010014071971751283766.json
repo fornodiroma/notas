@@ -1,0 +1,32 @@
+{
+ "versao": 1,
+ "chave": "53261275315333001423550010014071971751283766",
+ "num": "1407197",
+ "forn": "Atacadao",
+ "emissao": "2026-12-17",
+ "dia": "2026-12-17",
+ "quando": "2026-12-17T23:03:35-03:00",
+ "quem": "Daniel",
+ "origem": "lote",
+ "obs": "Entrada confirmada pelo Claude a pedido do Daniel (17/12/2026 ~23h: \"pode da entrada nelas\"), sem conferência item a item. Chegou DEPOIS da contagem do Leo (fechamento de 16/12, contado 17/12 14:49): entra em 17/12, por cima da contagem.",
+ "itens": {
+  "1": {
+   "st": "ok",
+   "qcom": 12.0,
+   "ucom": "FDO1",
+   "chegou": 12.0,
+   "slug": "farinha_kg",
+   "fator": 25.0,
+   "un": "kg"
+  },
+  "2": {
+   "st": "ok",
+   "qcom": 20.0,
+   "ucom": "UND9",
+   "chegou": 20.0,
+   "slug": null,
+   "fator": null,
+   "un": null
+  }
+ }
+}

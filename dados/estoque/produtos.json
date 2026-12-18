@@ -380,8 +380,24 @@
    "quando": "2026-12-17T21:14:23-03:00",
    "origem": "entrada NF 58889 Top Frios (17/12/2026)",
    "obs": "caixa com 24 frascos de 500 ml (24X500ML no nome; R$ 79,85 = 24 × R$ 3,33); mesma unidade (frasco) do limpador do Atacadão"
+  },
+  "REF.COCA-COLA PET|BDJ1": {
+   "slug": "",
+   "conferido": false,
+   "quem": "Claude a pedido do Daniel",
+   "quando": "2026-12-17T23:03:35-03:00",
+   "origem": "entrada da fila de 17/12/2026 (Atacadão 1407120)",
+   "obs": "Coca-Cola 600 ml em bandeja de 15 (R$ 5,79 a garrafa, mesmo preço da Zero 600 ml da mesma nota; a 2 L do Atacadão é 'REF.COCA COLA PET', sem hífen, a ~R$ 10). Não há item de 600 ml no estoque: fora."
+  },
+  "REF.COCA-COLA ZERO PET|UND9": {
+   "slug": "",
+   "conferido": false,
+   "quem": "Claude a pedido do Daniel",
+   "quando": "2026-12-17T23:03:35-03:00",
+   "origem": "entrada da fila de 17/12/2026 (Atacadão 1407120)",
+   "obs": "EAN 7894900701609 = Coca-Cola Sem Açúcar 600 ml (a Zero 2 L é 7894900701517 e vem como GFA9/PCT1). Não há item de 600 ml no estoque: fora. Se um dia a Zero 2 L vier em UND9, esta regra a tira: rever."
   }
  },
- "atualizado": "2026-12-17T21:14:23-03:00",
+ "atualizado": "2026-12-17T23:03:35-03:00",
  "quem": "Claude a pedido do Daniel"
 }

@@ -1,0 +1,50 @@
+{
+ "versao": 1,
+ "chave": "53261261285340000109551010000000221950194682",
+ "num": "22",
+ "forn": "Armazem Mesquita",
+ "emissao": "2026-12-17",
+ "dia": "2026-12-17",
+ "quando": "2026-12-17T23:03:35-03:00",
+ "quem": "Daniel",
+ "origem": "lote",
+ "obs": "Entrada confirmada pelo Claude a pedido do Daniel (17/12/2026 ~23h: \"pode da entrada nelas\"), sem conferência item a item. Chegou DEPOIS da contagem do Leo (fechamento de 16/12, contado 17/12 14:49): entra em 17/12, por cima da contagem.",
+ "itens": {
+  "1": {
+   "st": "ok",
+   "qcom": 8.0,
+   "ucom": "UN",
+   "chegou": 8.0,
+   "slug": "refri_coca_original_2l_un",
+   "fator": 9.0,
+   "un": "un"
+  },
+  "2": {
+   "st": "ok",
+   "qcom": 2.0,
+   "ucom": "UN",
+   "chegou": 2.0,
+   "slug": "refri_coca_zero_2l_un",
+   "fator": 9.0,
+   "un": "un"
+  },
+  "3": {
+   "st": "ok",
+   "qcom": 12.0,
+   "ucom": "UN",
+   "chegou": 12.0,
+   "slug": "lata_coca_zero_un",
+   "fator": 6.0,
+   "un": "un"
+  },
+  "4": {
+   "st": "ok",
+   "qcom": 8.0,
+   "ucom": "CX",
+   "chegou": 8.0,
+   "slug": "lata_coca_un",
+   "fator": 12.0,
+   "un": "un"
+  }
+ }
+}

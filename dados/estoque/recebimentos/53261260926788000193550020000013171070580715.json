@@ -1,0 +1,23 @@
+{
+ "versao": 1,
+ "chave": "53261260926788000193550020000013171070580715",
+ "num": "1317",
+ "forn": "Etitec Refrigeracao e Etiquetas",
+ "emissao": "2026-12-17",
+ "dia": "2026-12-17",
+ "quando": "2026-12-17T23:03:35-03:00",
+ "quem": "Daniel",
+ "origem": "lote",
+ "obs": "Entrada confirmada pelo Claude a pedido do Daniel (17/12/2026 ~23h: \"pode da entrada nelas\"), sem conferência item a item. Chegou DEPOIS da contagem do Leo (fechamento de 16/12, contado 17/12 14:49): entra em 17/12, por cima da contagem.",
+ "itens": {
+  "1": {
+   "st": "ok",
+   "qcom": 4.0,
+   "ucom": "CX",
+   "chegou": 4.0,
+   "slug": null,
+   "fator": null,
+   "un": null
+  }
+ }
+}

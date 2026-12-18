@@ -3,7 +3,7 @@
  "dia": "2026-12-16",
  "quando": "2026-12-17T14:54:00-03:00",
  "quem": "Leo",
- "obs": "Contagem do Leo (Leonardo Hebrom) mandada no WhatsApp do Daniel em 17/12 às 14:49 (pizza) e 14:54 (burger), lançada pelo Claude a pedido do dono. Contada à tarde com a loja já vendendo (desde 11:45): vale como fechamento de 16/12 e cada número = o contado + o que as vendas de 17/12 feitas ANTES do horário da lista gastaram pela ficha técnica (16 vendas até 14:49; 17 até 14:54). Assim o estoque de agora = contado − o que saiu pela ficha depois do horário. Detalhe por item em 'ajuste_horario'. Mussarela: 3 barras lidas como 4 kg cada. Nota Top Frios 58889 (emitida 17/12) = mercadoria retirada pelo Isaque na segunda 14/12 e JÁ CONTADA aqui: resposta 'antes' (o dono corrigiu em 17/12 ~21:30; estava 'depois'). A nota entra no dia 16 e esta contagem vale por cima.",
+ "obs": "Contagem do Leo (Leonardo Hebrom) mandada no WhatsApp do Daniel em 17/12 às 14:49 (pizza) e 14:54 (burger), lançada pelo Claude a pedido do dono. Contada à tarde com a loja já vendendo (desde 11:45): vale como fechamento de 16/12 e cada número = o contado + o que as vendas de 17/12 feitas ANTES do horário da lista gastaram pela ficha técnica (16 vendas até 14:49; 17 até 14:54). Assim o estoque de agora = contado − o que saiu pela ficha depois do horário. Detalhe por item em 'ajuste_horario'. Mussarela: 3 barras lidas como 4 kg cada. Nota Top Frios 58889 (emitida 17/12) = mercadoria retirada pelo Isaque na segunda 14/12 e JÁ CONTADA aqui: resposta 'antes' (o dono corrigiu em 17/12 ~21:30; estava 'depois'). A nota entra no dia 16 e esta contagem vale por cima. Nota Armazém Mesquita 22 (17/12 14:21) = chegou depois da contagem (resposta do dono, 17/12 ~23h).",
  "tipo": "parcial",
  "parcial": true,
  "origem": "whatsapp",
@@ -220,7 +220,8 @@
   }
  },
  "notas": {
-  "53261250737538000151550010000588891002443940": "antes"
+  "53261250737538000151550010000588891002443940": "antes",
+  "53261261285340000109551010000000221950194682": "depois"
  },
  "contadores": [
   {
