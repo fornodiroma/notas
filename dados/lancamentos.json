@@ -645,5 +645,31 @@
   "fornecedor": "Distribuidora Varejista Melo (pão)",
   "vencimento": "2026-12-23",
   "quando": "2026-12-18T14:31:37-03:00"
+ },
+ {
+  "id": "mk-1797622029203",
+  "data": "2026-12-18",
+  "tipo": "saida",
+  "valor": 45.0,
+  "categoria": "MERCADORIA (mercado/hortifruti sem nota)",
+  "descricao": "Mercado",
+  "local": "",
+  "pagamento": "cartao-caixa",
+  "origem": "agente",
+  "quem": "Isaque (Telegram)",
+  "itens": [
+   {
+    "slug": "banana_kg",
+    "nome": "Banana",
+    "emb": "",
+    "fator": 1.0,
+    "n": 8.3,
+    "qtd": 8.3,
+    "unidade": "kg",
+    "brl": 45.0
+   }
+  ],
+  "obs": "Banana comprada pelo Isaque no crédito; local não informado",
+  "quando": "2026-12-18T16:27:09-03:00"
  }
 ]
