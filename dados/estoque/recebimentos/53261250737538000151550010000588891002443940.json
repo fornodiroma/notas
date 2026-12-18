@@ -8,7 +8,7 @@
  "quando": "2026-12-17T21:14:23-03:00",
  "quem": "Daniel",
  "origem": "lote",
- "obs": "Entrada confirmada pelo Claude a pedido do Daniel (17/12/2026, \"ok\"), sem conferência item a item. Batata palha (linha 1) fica fora do estoque: não é a batata palito congelada. Chegou depois da contagem do Leo de 17/12 14:54 (contagem de 16/12, resposta 'depois').",
+ "obs": "Entrada confirmada pelo Claude a pedido do Daniel (17/12/2026, \"ok\"), sem conferência item a item. Batata palha (linha 1) fica fora do estoque: não é a batata palito congelada. Mercadoria retirada pelo Isaque na segunda 14/12 e já contada pelo Leo em 17/12 14:54 (contagem de 16/12, resposta 'antes', dono 17/12 ~21:30): a nota entra no dia 16 e a contagem vale por cima, sem somar de novo.",
  "itens": {
   "1": {
    "st": "ok",
