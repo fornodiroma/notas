@@ -1675,6 +1675,90 @@
    "conf": false,
    "chave": "53261260926788000193550020000013171070580715",
    "vnf": 504.0
+  },
+  {
+   "id": "dup-53261260926788000193550020000013381072701480-001",
+   "desc": "Boleto 1/6 — NF 1338 — Etitec Refrigeracao E Etiquetas Lt",
+   "forn": "Etitec Refrigeracao E Etiquetas Lt",
+   "valor": 1450.0,
+   "venc": "2027-01-14",
+   "comp": "2026-12-18",
+   "cat": "EQUIPAMENTOS",
+   "pago": false,
+   "nf": "1338",
+   "conf": false,
+   "chave": "53261260926788000193550020000013381072701480",
+   "vnf": 8700.0
+  },
+  {
+   "id": "dup-53261260926788000193550020000013381072701480-002",
+   "desc": "Boleto 2/6 — NF 1338 — Etitec Refrigeracao E Etiquetas Lt",
+   "forn": "Etitec Refrigeracao E Etiquetas Lt",
+   "valor": 1450.0,
+   "venc": "2027-02-11",
+   "comp": "2026-12-18",
+   "cat": "EQUIPAMENTOS",
+   "pago": false,
+   "nf": "1338",
+   "conf": false,
+   "chave": "53261260926788000193550020000013381072701480",
+   "vnf": 8700.0
+  },
+  {
+   "id": "dup-53261260926788000193550020000013381072701480-003",
+   "desc": "Boleto 3/6 — NF 1338 — Etitec Refrigeracao E Etiquetas Lt",
+   "forn": "Etitec Refrigeracao E Etiquetas Lt",
+   "valor": 1450.0,
+   "venc": "2027-03-11",
+   "comp": "2026-12-18",
+   "cat": "EQUIPAMENTOS",
+   "pago": false,
+   "nf": "1338",
+   "conf": false,
+   "chave": "53261260926788000193550020000013381072701480",
+   "vnf": 8700.0
+  },
+  {
+   "id": "dup-53261260926788000193550020000013381072701480-004",
+   "desc": "Boleto 4/6 — NF 1338 — Etitec Refrigeracao E Etiquetas Lt",
+   "forn": "Etitec Refrigeracao E Etiquetas Lt",
+   "valor": 1450.0,
+   "venc": "2027-04-08",
+   "comp": "2026-12-18",
+   "cat": "EQUIPAMENTOS",
+   "pago": false,
+   "nf": "1338",
+   "conf": false,
+   "chave": "53261260926788000193550020000013381072701480",
+   "vnf": 8700.0
+  },
+  {
+   "id": "dup-53261260926788000193550020000013381072701480-005",
+   "desc": "Boleto 5/6 — NF 1338 — Etitec Refrigeracao E Etiquetas Lt",
+   "forn": "Etitec Refrigeracao E Etiquetas Lt",
+   "valor": 1450.0,
+   "venc": "2027-05-06",
+   "comp": "2026-12-18",
+   "cat": "EQUIPAMENTOS",
+   "pago": false,
+   "nf": "1338",
+   "conf": false,
+   "chave": "53261260926788000193550020000013381072701480",
+   "vnf": 8700.0
+  },
+  {
+   "id": "dup-53261260926788000193550020000013381072701480-006",
+   "desc": "Boleto 6/6 — NF 1338 — Etitec Refrigeracao E Etiquetas Lt",
+   "forn": "Etitec Refrigeracao E Etiquetas Lt",
+   "valor": 1450.0,
+   "venc": "2027-06-03",
+   "comp": "2026-12-18",
+   "cat": "EQUIPAMENTOS",
+   "pago": false,
+   "nf": "1338",
+   "conf": false,
+   "chave": "53261260926788000193550020000013381072701480",
+   "vnf": 8700.0
   }
  ],
  "notas": {
@@ -6816,6 +6900,35 @@
    "tpag": "03",
    "tem_dup": false,
    "n_dup": 0,
+   "soma_dup_ok": true
+  },
+  "53261260926788000193550020000013381072701480": {
+   "status": "pendente",
+   "forn": "ETITEC REFRIGERACAO E ETIQUETAS LTDA",
+   "cnpj": "60926788000193",
+   "nf": "1338",
+   "emissao": "2026-12-18",
+   "vnf": 8700.0,
+   "criada_em": "2026-12-18T09:03:49-03:00",
+   "hist": [
+    {
+     "ev": "importada",
+     "quando": "2026-12-18T09:03:49-03:00",
+     "por": "robo",
+     "obs": "XML completo"
+    },
+    {
+     "ev": "conta_gerada",
+     "quando": "2026-12-18T09:03:49-03:00",
+     "por": "robo",
+     "obs": "6 boleto(s): dup-53261260926788000193550020000013381072701480-001, dup-53261260926788000193550020000013381072701480-002, dup-53261260926788000193550020000013381072701480-003, dup-53261260926788000193550020000013381072701480-004, dup-53261260926788000193550020000013381072701480-005, dup-53261260926788000193550020000013381072701480-006"
+    }
+   ],
+   "resumo": false,
+   "sem_xml": false,
+   "tpag": "15",
+   "tem_dup": true,
+   "n_dup": 6,
    "soma_dup_ok": true
   }
  },
