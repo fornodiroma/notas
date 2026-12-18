@@ -582,5 +582,41 @@
   ],
   "obs": "DANFE 001.407.196 de 17/12/2026, emitida em nome do Mercadão do Zezão (CNPJ 52.442.801/0001-00), não da Forno Di Roma. 9 volumes de mussarela Deale F4, 211,91 kg a R$ 27,90/kg. Cartão de crédito à vista R$ 5.912,25.",
   "quando": "2026-12-17T20:56:05-03:00"
+ },
+ {
+  "id": "mk-1797613658562",
+  "data": "2026-12-07",
+  "tipo": "saida",
+  "valor": 580.0,
+  "categoria": "MERCADORIA (mercado/hortifruti sem nota)",
+  "descricao": "Mercado — Eduardo",
+  "local": "Eduardo",
+  "pagamento": "pix-stone",
+  "origem": "agente",
+  "quem": "Isaque (Telegram)",
+  "itens": [
+   {
+    "slug": "tomate_kg",
+    "nome": "Tomate",
+    "emb": "",
+    "fator": 1.0,
+    "n": 40.0,
+    "qtd": 40.0,
+    "unidade": "kg",
+    "brl": 400.0
+   },
+   {
+    "slug": "cebola_kg",
+    "nome": "Cebola",
+    "emb": "",
+    "fator": 1.0,
+    "n": 20.0,
+    "qtd": 20.0,
+    "unidade": "kg",
+    "brl": 180.0
+   }
+  ],
+  "obs": "Hortifrúti semana 1: 2 cx tomate 20 kg + 1 cx cebola 20 kg. Data aproximada (entre 07 e 16/12).",
+  "quando": "2026-12-18T14:07:38-03:00"
  }
 ]
