@@ -1,0 +1,924 @@
+{
+ "versao": 4,
+ "dia": "2026-12-17",
+ "quando": "2026-12-18T12:49:00-03:00",
+ "quem": "Leo",
+ "obs": "Contagem do Leo mandada no WhatsApp do Daniel em 18/12 às 12:49 (listas 1 e 2 da recontagem), lançada pelo Claude a pedido do dono. Contada com a loja vendendo: vale como fechamento de 17/12 e cada número = o contado + o que as vendas de 18/12 feitas ANTES das 12:49 gastaram pela ficha. Detalhe por item em 'ajuste_horario'. INCLUI a mercadoria que o Isaque retirou na Top Frios em 17/12 depois das 14:49 e que chegou sem nota: quando essa nota cair no sistema, ela é 'antes' desta contagem (não somar de novo). 'Guaraná Antarctica 1,5 L (300)' lido como Kuat 1,5 L: 24 fardos de 12 da nota do Atacadão de 17/12 (288) + 12 contados em 17/12 = 300. Fora do cadastro: Coca 600 ml 75, Coca Zero 600 ml 23, Guaraná 200 ml 15, Fanta Laranja 200 ml 72. Calabresa NÃO lançada (32 pacotes não fecham com 36 kg; falta confirmar). Entrega que já estava na loja às 12:49 de 18/12 e for lançada depois (ex.: carne da Qualicarnes) tem de levar dia 17/12 ou antes, senão soma duas vezes. Marmita: arroz '5 fardos 28kg', filé de frango 30 kg, strogonoff pronto 4 kg, embalagem 78, com divisória 3 caixas.",
+ "tipo": "parcial",
+ "parcial": true,
+ "origem": "whatsapp",
+ "itens": {
+  "pao_brioche_un": 1279,
+  "refri_coca_original_2l_un": 116,
+  "refri_coca_zero_2l_un": 52,
+  "lata_coca_un": 175,
+  "lata_coca_zero_un": 70,
+  "refri_kuat_guarana_15l_un": 301,
+  "lata_guarana_zero_un": 30,
+  "lata_guarana_un": 50,
+  "refri_coca_200ml_un": 3,
+  "refri_coca_zero_200ml_un": 0,
+  "x_caixa_pizza": 750,
+  "x_caixa_broto": 57,
+  "x_sacola_g": 435,
+  "x_sacola_p": 415,
+  "pimentao_kg": 1.38,
+  "alface_kg": 0,
+  "banana_kg": 1.65,
+  "sal_kg": 36.032,
+  "oleo_fritura_l": 31.67,
+  "mussarela_kg": 224.3,
+  "blend_burger_kg": 68.3,
+  "frango_kg": 1.4,
+  "bacon_fatiado_kg": 16.27,
+  "bacon_kg": 29.065,
+  "cheddar_fatiado_kg": 21.182,
+  "presunto_kg": 23.15,
+  "catupiry_kg": 34.575,
+  "batata_palito_kg": 10.44,
+  "ovo_un": 98,
+  "farinha_kg": 376.071,
+  "molho_kg": 63.22,
+  "milho_kg": 20.44,
+  "oleo_l": 23.507,
+  "acucar_kg": 40.107,
+  "fermento_un": 6.019,
+  "oregano_kg": 1.5,
+  "chocolate_kg": 7.07,
+  "x_avela": 3.015,
+  "tomate_kg": 20.08
+ },
+ "detalhe": {
+  "pao_brioche_un": {
+   "local": "Estoque seco",
+   "total": 1279,
+   "zero": false,
+   "solto": 1279,
+   "linhas": []
+  },
+  "refri_coca_original_2l_un": {
+   "local": "Bebidas",
+   "total": 116,
+   "zero": false,
+   "solto": 116,
+   "linhas": []
+  },
+  "refri_coca_zero_2l_un": {
+   "local": "Bebidas",
+   "total": 52,
+   "zero": false,
+   "solto": 52,
+   "linhas": []
+  },
+  "lata_coca_un": {
+   "local": "Bebidas",
+   "total": 175,
+   "zero": false,
+   "solto": 175,
+   "linhas": []
+  },
+  "lata_coca_zero_un": {
+   "local": "Bebidas",
+   "total": 70,
+   "zero": false,
+   "solto": 70,
+   "linhas": []
+  },
+  "refri_kuat_guarana_15l_un": {
+   "local": "Bebidas",
+   "total": 301,
+   "zero": false,
+   "solto": 301,
+   "linhas": []
+  },
+  "lata_guarana_zero_un": {
+   "local": "Bebidas",
+   "total": 30,
+   "zero": false,
+   "solto": 30,
+   "linhas": []
+  },
+  "lata_guarana_un": {
+   "local": "Bebidas",
+   "total": 50,
+   "zero": false,
+   "solto": 50,
+   "linhas": []
+  },
+  "refri_coca_200ml_un": {
+   "local": "Bebidas",
+   "total": 3,
+   "zero": false,
+   "solto": 3,
+   "linhas": []
+  },
+  "refri_coca_zero_200ml_un": {
+   "local": "Bebidas",
+   "total": 0,
+   "zero": false,
+   "solto": 0,
+   "linhas": []
+  },
+  "x_caixa_pizza": {
+   "local": "Embalagens",
+   "total": 750,
+   "zero": false,
+   "solto": 750,
+   "linhas": []
+  },
+  "x_caixa_broto": {
+   "local": "Embalagens",
+   "total": 57,
+   "zero": false,
+   "solto": 57,
+   "linhas": []
+  },
+  "x_sacola_g": {
+   "local": "Embalagens",
+   "total": 435,
+   "zero": false,
+   "solto": 435,
+   "linhas": []
+  },
+  "x_sacola_p": {
+   "local": "Embalagens",
+   "total": 415,
+   "zero": false,
+   "solto": 415,
+   "linhas": []
+  },
+  "pimentao_kg": {
+   "local": "Hortifrúti",
+   "total": 1.38,
+   "zero": false,
+   "solto": 1.38,
+   "linhas": []
+  },
+  "alface_kg": {
+   "local": "Hortifrúti",
+   "total": 0,
+   "zero": false,
+   "solto": 0,
+   "linhas": []
+  },
+  "banana_kg": {
+   "local": "Hortifrúti",
+   "total": 1.65,
+   "zero": false,
+   "solto": 1.65,
+   "linhas": []
+  },
+  "sal_kg": {
+   "local": "Estoque seco",
+   "total": 36.032,
+   "zero": false,
+   "solto": 36.032,
+   "linhas": []
+  },
+  "oleo_fritura_l": {
+   "local": "Estoque seco",
+   "total": 31.67,
+   "zero": false,
+   "solto": 31.67,
+   "linhas": []
+  },
+  "mussarela_kg": {
+   "local": "Câmara fria",
+   "total": 224.3,
+   "zero": false,
+   "solto": 224.3,
+   "linhas": []
+  },
+  "blend_burger_kg": {
+   "local": "Câmara fria",
+   "total": 68.3,
+   "zero": false,
+   "solto": 68.3,
+   "linhas": []
+  },
+  "frango_kg": {
+   "local": "Câmara fria",
+   "total": 1.4,
+   "zero": false,
+   "solto": 1.4,
+   "linhas": []
+  },
+  "bacon_fatiado_kg": {
+   "local": "Câmara fria",
+   "total": 16.27,
+   "zero": false,
+   "solto": 16.27,
+   "linhas": []
+  },
+  "bacon_kg": {
+   "local": "Câmara fria",
+   "total": 29.065,
+   "zero": false,
+   "solto": 29.065,
+   "linhas": []
+  },
+  "cheddar_fatiado_kg": {
+   "local": "Câmara fria",
+   "total": 21.182,
+   "zero": false,
+   "solto": 21.182,
+   "linhas": []
+  },
+  "presunto_kg": {
+   "local": "Câmara fria",
+   "total": 23.15,
+   "zero": false,
+   "solto": 23.15,
+   "linhas": []
+  },
+  "catupiry_kg": {
+   "local": "Câmara fria",
+   "total": 34.575,
+   "zero": false,
+   "solto": 34.575,
+   "linhas": []
+  },
+  "batata_palito_kg": {
+   "local": "Câmara fria",
+   "total": 10.44,
+   "zero": false,
+   "solto": 10.44,
+   "linhas": []
+  },
+  "ovo_un": {
+   "local": "Câmara fria",
+   "total": 98,
+   "zero": false,
+   "solto": 98,
+   "linhas": []
+  },
+  "farinha_kg": {
+   "local": "Estoque seco",
+   "total": 376.071,
+   "zero": false,
+   "solto": 376.071,
+   "linhas": []
+  },
+  "molho_kg": {
+   "local": "Estoque seco",
+   "total": 63.22,
+   "zero": false,
+   "solto": 63.22,
+   "linhas": []
+  },
+  "milho_kg": {
+   "local": "Estoque seco",
+   "total": 20.44,
+   "zero": false,
+   "solto": 20.44,
+   "linhas": []
+  },
+  "oleo_l": {
+   "local": "Estoque seco",
+   "total": 23.507,
+   "zero": false,
+   "solto": 23.507,
+   "linhas": []
+  },
+  "acucar_kg": {
+   "local": "Estoque seco",
+   "total": 40.107,
+   "zero": false,
+   "solto": 40.107,
+   "linhas": []
+  },
+  "fermento_un": {
+   "local": "Estoque seco",
+   "total": 6.019,
+   "zero": false,
+   "solto": 6.019,
+   "linhas": []
+  },
+  "oregano_kg": {
+   "local": "Estoque seco",
+   "total": 1.5,
+   "zero": false,
+   "solto": 1.5,
+   "linhas": []
+  },
+  "chocolate_kg": {
+   "local": "Estoque seco",
+   "total": 7.07,
+   "zero": false,
+   "solto": 7.07,
+   "linhas": []
+  },
+  "x_avela": {
+   "local": "Estoque seco",
+   "total": 3.015,
+   "zero": false,
+   "solto": 3.015,
+   "linhas": []
+  },
+  "tomate_kg": {
+   "local": "Hortifrúti",
+   "total": 20.08,
+   "zero": false,
+   "solto": 20.08,
+   "linhas": []
+  }
+ },
+ "contadores": [
+  {
+   "quem": "Leo",
+   "quando": "2026-12-18T12:49:00-03:00",
+   "n": 39,
+   "origem": "whatsapp",
+   "rodada": 1
+  }
+ ],
+ "rodadas": {
+  "pao_brioche_un": [
+   {
+    "r": 1,
+    "q": 1279,
+    "quem": "Leo",
+    "quando": "2026-12-18T12:49:00-03:00"
+   }
+  ],
+  "refri_coca_original_2l_un": [
+   {
+    "r": 1,
+    "q": 116,
+    "quem": "Leo",
+    "quando": "2026-12-18T12:49:00-03:00"
+   }
+  ],
+  "refri_coca_zero_2l_un": [
+   {
+    "r": 1,
+    "q": 52,
+    "quem": "Leo",
+    "quando": "2026-12-18T12:49:00-03:00"
+   }
+  ],
+  "lata_coca_un": [
+   {
+    "r": 1,
+    "q": 175,
+    "quem": "Leo",
+    "quando": "2026-12-18T12:49:00-03:00"
+   }
+  ],
+  "lata_coca_zero_un": [
+   {
+    "r": 1,
+    "q": 70,
+    "quem": "Leo",
+    "quando": "2026-12-18T12:49:00-03:00"
+   }
+  ],
+  "refri_kuat_guarana_15l_un": [
+   {
+    "r": 1,
+    "q": 301,
+    "quem": "Leo",
+    "quando": "2026-12-18T12:49:00-03:00"
+   }
+  ],
+  "lata_guarana_zero_un": [
+   {
+    "r": 1,
+    "q": 30,
+    "quem": "Leo",
+    "quando": "2026-12-18T12:49:00-03:00"
+   }
+  ],
+  "lata_guarana_un": [
+   {
+    "r": 1,
+    "q": 50,
+    "quem": "Leo",
+    "quando": "2026-12-18T12:49:00-03:00"
+   }
+  ],
+  "refri_coca_200ml_un": [
+   {
+    "r": 1,
+    "q": 3,
+    "quem": "Leo",
+    "quando": "2026-12-18T12:49:00-03:00"
+   }
+  ],
+  "refri_coca_zero_200ml_un": [
+   {
+    "r": 1,
+    "q": 0,
+    "quem": "Leo",
+    "quando": "2026-12-18T12:49:00-03:00"
+   }
+  ],
+  "x_caixa_pizza": [
+   {
+    "r": 1,
+    "q": 750,
+    "quem": "Leo",
+    "quando": "2026-12-18T12:49:00-03:00"
+   }
+  ],
+  "x_caixa_broto": [
+   {
+    "r": 1,
+    "q": 57,
+    "quem": "Leo",
+    "quando": "2026-12-18T12:49:00-03:00"
+   }
+  ],
+  "x_sacola_g": [
+   {
+    "r": 1,
+    "q": 435,
+    "quem": "Leo",
+    "quando": "2026-12-18T12:49:00-03:00"
+   }
+  ],
+  "x_sacola_p": [
+   {
+    "r": 1,
+    "q": 415,
+    "quem": "Leo",
+    "quando": "2026-12-18T12:49:00-03:00"
+   }
+  ],
+  "pimentao_kg": [
+   {
+    "r": 1,
+    "q": 1.38,
+    "quem": "Leo",
+    "quando": "2026-12-18T12:49:00-03:00"
+   }
+  ],
+  "alface_kg": [
+   {
+    "r": 1,
+    "q": 0,
+    "quem": "Leo",
+    "quando": "2026-12-18T12:49:00-03:00"
+   }
+  ],
+  "banana_kg": [
+   {
+    "r": 1,
+    "q": 1.65,
+    "quem": "Leo",
+    "quando": "2026-12-18T12:49:00-03:00"
+   }
+  ],
+  "sal_kg": [
+   {
+    "r": 1,
+    "q": 36.032,
+    "quem": "Leo",
+    "quando": "2026-12-18T12:49:00-03:00"
+   }
+  ],
+  "oleo_fritura_l": [
+   {
+    "r": 1,
+    "q": 31.67,
+    "quem": "Leo",
+    "quando": "2026-12-18T12:49:00-03:00"
+   }
+  ],
+  "mussarela_kg": [
+   {
+    "r": 1,
+    "q": 224.3,
+    "quem": "Leo",
+    "quando": "2026-12-18T12:49:00-03:00"
+   }
+  ],
+  "blend_burger_kg": [
+   {
+    "r": 1,
+    "q": 68.3,
+    "quem": "Leo",
+    "quando": "2026-12-18T12:49:00-03:00"
+   }
+  ],
+  "frango_kg": [
+   {
+    "r": 1,
+    "q": 1.4,
+    "quem": "Leo",
+    "quando": "2026-12-18T12:49:00-03:00"
+   }
+  ],
+  "bacon_fatiado_kg": [
+   {
+    "r": 1,
+    "q": 16.27,
+    "quem": "Leo",
+    "quando": "2026-12-18T12:49:00-03:00"
+   }
+  ],
+  "bacon_kg": [
+   {
+    "r": 1,
+    "q": 29.065,
+    "quem": "Leo",
+    "quando": "2026-12-18T12:49:00-03:00"
+   }
+  ],
+  "cheddar_fatiado_kg": [
+   {
+    "r": 1,
+    "q": 21.182,
+    "quem": "Leo",
+    "quando": "2026-12-18T12:49:00-03:00"
+   }
+  ],
+  "presunto_kg": [
+   {
+    "r": 1,
+    "q": 23.15,
+    "quem": "Leo",
+    "quando": "2026-12-18T12:49:00-03:00"
+   }
+  ],
+  "catupiry_kg": [
+   {
+    "r": 1,
+    "q": 34.575,
+    "quem": "Leo",
+    "quando": "2026-12-18T12:49:00-03:00"
+   }
+  ],
+  "batata_palito_kg": [
+   {
+    "r": 1,
+    "q": 10.44,
+    "quem": "Leo",
+    "quando": "2026-12-18T12:49:00-03:00"
+   }
+  ],
+  "ovo_un": [
+   {
+    "r": 1,
+    "q": 98,
+    "quem": "Leo",
+    "quando": "2026-12-18T12:49:00-03:00"
+   }
+  ],
+  "farinha_kg": [
+   {
+    "r": 1,
+    "q": 376.071,
+    "quem": "Leo",
+    "quando": "2026-12-18T12:49:00-03:00"
+   }
+  ],
+  "molho_kg": [
+   {
+    "r": 1,
+    "q": 63.22,
+    "quem": "Leo",
+    "quando": "2026-12-18T12:49:00-03:00"
+   }
+  ],
+  "milho_kg": [
+   {
+    "r": 1,
+    "q": 20.44,
+    "quem": "Leo",
+    "quando": "2026-12-18T12:49:00-03:00"
+   }
+  ],
+  "oleo_l": [
+   {
+    "r": 1,
+    "q": 23.507,
+    "quem": "Leo",
+    "quando": "2026-12-18T12:49:00-03:00"
+   }
+  ],
+  "acucar_kg": [
+   {
+    "r": 1,
+    "q": 40.107,
+    "quem": "Leo",
+    "quando": "2026-12-18T12:49:00-03:00"
+   }
+  ],
+  "fermento_un": [
+   {
+    "r": 1,
+    "q": 6.019,
+    "quem": "Leo",
+    "quando": "2026-12-18T12:49:00-03:00"
+   }
+  ],
+  "oregano_kg": [
+   {
+    "r": 1,
+    "q": 1.5,
+    "quem": "Leo",
+    "quando": "2026-12-18T12:49:00-03:00"
+   }
+  ],
+  "chocolate_kg": [
+   {
+    "r": 1,
+    "q": 7.07,
+    "quem": "Leo",
+    "quando": "2026-12-18T12:49:00-03:00"
+   }
+  ],
+  "x_avela": [
+   {
+    "r": 1,
+    "q": 3.015,
+    "quem": "Leo",
+    "quando": "2026-12-18T12:49:00-03:00"
+   }
+  ],
+  "tomate_kg": [
+   {
+    "r": 1,
+    "q": 20.08,
+    "quem": "Leo",
+    "quando": "2026-12-18T12:49:00-03:00"
+   }
+  ]
+ },
+ "ajuste_horario": {
+  "pao_brioche_un": {
+   "leo": "Pão brioche (1.266 pão)",
+   "contado_12h49": 1266,
+   "vendido_antes_pela_ficha": 13.0,
+   "fechamento_17_12": 1279.0,
+   "hora": "12:49"
+  },
+  "refri_coca_original_2l_un": {
+   "leo": "Coca-Cola 2L (115 und)",
+   "contado_12h49": 115,
+   "vendido_antes_pela_ficha": 1.0,
+   "fechamento_17_12": 116.0,
+   "hora": "12:49"
+  },
+  "refri_coca_zero_2l_un": {
+   "leo": "Coca-Cola Zero 2L (52 und)",
+   "contado_12h49": 52,
+   "vendido_antes_pela_ficha": 0.0,
+   "fechamento_17_12": 52.0,
+   "hora": "12:49"
+  },
+  "lata_coca_un": {
+   "leo": "Coca-Cola Lata (175 und)",
+   "contado_12h49": 175,
+   "vendido_antes_pela_ficha": 0.0,
+   "fechamento_17_12": 175.0,
+   "hora": "12:49"
+  },
+  "lata_coca_zero_un": {
+   "leo": "Coca-Cola Zero Lata (70 und)",
+   "contado_12h49": 70,
+   "vendido_antes_pela_ficha": 0.0,
+   "fechamento_17_12": 70.0,
+   "hora": "12:49"
+  },
+  "refri_kuat_guarana_15l_un": {
+   "leo": "Guaraná Antarctica 1,5 L (300 und): lido como KUAT 1,5 L, ver obs",
+   "contado_12h49": 300,
+   "vendido_antes_pela_ficha": 1.0,
+   "fechamento_17_12": 301.0,
+   "hora": "12:49"
+  },
+  "lata_guarana_zero_un": {
+   "leo": "Guaraná Zero lata (30 und)",
+   "contado_12h49": 30,
+   "vendido_antes_pela_ficha": 0.0,
+   "fechamento_17_12": 30.0,
+   "hora": "12:49"
+  },
+  "lata_guarana_un": {
+   "leo": "Guaraná Lata (50 und)",
+   "contado_12h49": 50,
+   "vendido_antes_pela_ficha": 0.0,
+   "fechamento_17_12": 50.0,
+   "hora": "12:49"
+  },
+  "refri_coca_200ml_un": {
+   "leo": "Coca-Cola 200 ml (0 und)",
+   "contado_12h49": 0,
+   "vendido_antes_pela_ficha": 3.0,
+   "fechamento_17_12": 3.0,
+   "hora": "12:49"
+  },
+  "refri_coca_zero_200ml_un": {
+   "leo": "Coca-Cola Zero 200 ml (0 und)",
+   "contado_12h49": 0,
+   "vendido_antes_pela_ficha": 0.0,
+   "fechamento_17_12": 0.0,
+   "hora": "12:49"
+  },
+  "x_caixa_pizza": {
+   "leo": "Caixa de pizza grande (30 fardos)",
+   "contado_12h49": 750,
+   "vendido_antes_pela_ficha": 0.0,
+   "fechamento_17_12": 750.0,
+   "hora": "12:49"
+  },
+  "x_caixa_broto": {
+   "leo": "Caixa de pizza broto (2 fardos, 7 und solta)",
+   "contado_12h49": 57,
+   "vendido_antes_pela_ficha": 0.0,
+   "fechamento_17_12": 57.0,
+   "hora": "12:49"
+  },
+  "x_sacola_g": {
+   "leo": "Sacola kraft grande (4 pct, 35 und solta)",
+   "contado_12h49": 435,
+   "vendido_antes_pela_ficha": 0.0,
+   "fechamento_17_12": 435.0,
+   "hora": "12:49"
+  },
+  "x_sacola_p": {
+   "leo": "Sacola kraft pequena (4 pct, 15 und solta)",
+   "contado_12h49": 415,
+   "vendido_antes_pela_ficha": 0.0,
+   "fechamento_17_12": 415.0,
+   "hora": "12:49"
+  },
+  "pimentao_kg": {
+   "leo": "Pimentão (1,35 kg)",
+   "contado_12h49": 1.35,
+   "vendido_antes_pela_ficha": 0.03,
+   "fechamento_17_12": 1.38,
+   "hora": "12:49"
+  },
+  "alface_kg": {
+   "leo": "Alface (0)",
+   "contado_12h49": 0,
+   "vendido_antes_pela_ficha": 0.0,
+   "fechamento_17_12": 0.0,
+   "hora": "12:49"
+  },
+  "banana_kg": {
+   "leo": "Banana (1,65 kg)",
+   "contado_12h49": 1.65,
+   "vendido_antes_pela_ficha": 0.0,
+   "fechamento_17_12": 1.65,
+   "hora": "12:49"
+  },
+  "sal_kg": {
+   "leo": "Sal (36 und, 36 kg)",
+   "contado_12h49": 36,
+   "vendido_antes_pela_ficha": 0.032,
+   "fechamento_17_12": 36.032,
+   "hora": "12:49"
+  },
+  "oleo_fritura_l": {
+   "leo": "Óleo de fritura (2 baldes fechados, 31,6 L)",
+   "contado_12h49": 31.6,
+   "vendido_antes_pela_ficha": 0.07,
+   "fechamento_17_12": 31.67,
+   "hora": "12:49"
+  },
+  "mussarela_kg": {
+   "leo": "Mussarela (222 kg em 54 barras + 1,80 kg ralado)",
+   "contado_12h49": 223.8,
+   "vendido_antes_pela_ficha": 0.5,
+   "fechamento_17_12": 224.3,
+   "hora": "12:49"
+  },
+  "blend_burger_kg": {
+   "leo": "Blend do burger (669 und)",
+   "contado_12h49": 66.9,
+   "vendido_antes_pela_ficha": 1.4,
+   "fechamento_17_12": 68.3,
+   "hora": "12:49"
+  },
+  "frango_kg": {
+   "leo": "Frango desfiado (1 pct 1 kg, aberto 300 g)",
+   "contado_12h49": 1.3,
+   "vendido_antes_pela_ficha": 0.1,
+   "fechamento_17_12": 1.4,
+   "hora": "12:49"
+  },
+  "bacon_fatiado_kg": {
+   "leo": "Bacon fatiado do burger (8 pct, 16 kg)",
+   "contado_12h49": 16,
+   "vendido_antes_pela_ficha": 0.27,
+   "fechamento_17_12": 16.27,
+   "hora": "12:49"
+  },
+  "bacon_kg": {
+   "leo": "Bacon em cubo (29 und, 29 kg)",
+   "contado_12h49": 29,
+   "vendido_antes_pela_ficha": 0.065,
+   "fechamento_17_12": 29.065,
+   "hora": "12:49"
+  },
+  "cheddar_fatiado_kg": {
+   "leo": "Cheddar fatiado do burger (9,5 peças, total 21 kg)",
+   "contado_12h49": 21,
+   "vendido_antes_pela_ficha": 0.182,
+   "fechamento_17_12": 21.182,
+   "hora": "12:49"
+  },
+  "presunto_kg": {
+   "leo": "Presunto (4 barras 14 kg + fatiado 9 kg)",
+   "contado_12h49": 23,
+   "vendido_antes_pela_ficha": 0.15,
+   "fechamento_17_12": 23.15,
+   "hora": "12:49"
+  },
+  "catupiry_kg": {
+   "leo": "Catupiry (23 bisnagas, 34,5 kg)",
+   "contado_12h49": 34.5,
+   "vendido_antes_pela_ficha": 0.075,
+   "fechamento_17_12": 34.575,
+   "hora": "12:49"
+  },
+  "batata_palito_kg": {
+   "leo": "Batata palito (12 pct de 800 g, total 9,600 kg)",
+   "contado_12h49": 9.6,
+   "vendido_antes_pela_ficha": 0.84,
+   "fechamento_17_12": 10.44,
+   "hora": "12:49"
+  },
+  "ovo_un": {
+   "leo": "Ovos (97 und)",
+   "contado_12h49": 97,
+   "vendido_antes_pela_ficha": 1.0,
+   "fechamento_17_12": 98.0,
+   "hora": "12:49"
+  },
+  "farinha_kg": {
+   "leo": "Farinha (15 fardos, 75 pct de 5 kg, total 375 kg)",
+   "contado_12h49": 375,
+   "vendido_antes_pela_ficha": 1.071,
+   "fechamento_17_12": 376.071,
+   "hora": "12:49"
+  },
+  "molho_kg": {
+   "leo": "Molho de tomate (37 pct de 1,7 kg)",
+   "contado_12h49": 62.9,
+   "vendido_antes_pela_ficha": 0.32,
+   "fechamento_17_12": 63.22,
+   "hora": "12:49"
+  },
+  "milho_kg": {
+   "leo": "Milho (12 latas)",
+   "contado_12h49": 20.4,
+   "vendido_antes_pela_ficha": 0.04,
+   "fechamento_17_12": 20.44,
+   "hora": "12:49"
+  },
+  "oleo_l": {
+   "leo": "Óleo de soja (26 und)",
+   "contado_12h49": 23.4,
+   "vendido_antes_pela_ficha": 0.107,
+   "fechamento_17_12": 23.507,
+   "hora": "12:49"
+  },
+  "acucar_kg": {
+   "leo": "Açúcar (8 pct de 5 kg)",
+   "contado_12h49": 40,
+   "vendido_antes_pela_ficha": 0.107,
+   "fechamento_17_12": 40.107,
+   "hora": "12:49"
+  },
+  "fermento_un": {
+   "leo": "Fermento (6 pct)",
+   "contado_12h49": 6,
+   "vendido_antes_pela_ficha": 0.019,
+   "fechamento_17_12": 6.019,
+   "hora": "12:49"
+  },
+  "oregano_kg": {
+   "leo": "Orégano (3 pct)",
+   "contado_12h49": 1.5,
+   "vendido_antes_pela_ficha": 0.0,
+   "fechamento_17_12": 1.5,
+   "hora": "12:49"
+  },
+  "chocolate_kg": {
+   "leo": "Chocolate branco (7 bisnagas)",
+   "contado_12h49": 7.07,
+   "vendido_antes_pela_ficha": 0.0,
+   "fechamento_17_12": 7.07,
+   "hora": "12:49"
+  },
+  "x_avela": {
+   "leo": "Chocolate avelã (3 bisnagas)",
+   "contado_12h49": 3.015,
+   "vendido_antes_pela_ficha": 0.0,
+   "fechamento_17_12": 3.015,
+   "hora": "12:49"
+  },
+  "tomate_kg": {
+   "leo": "Tomate (20 kg)",
+   "contado_12h49": 20,
+   "vendido_antes_pela_ficha": 0.08,
+   "fechamento_17_12": 20.08,
+   "hora": "12:49"
+  }
+ }
+}
