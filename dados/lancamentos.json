@@ -618,5 +618,32 @@
   ],
   "obs": "Hortifrúti semana 1: 2 cx tomate 20 kg + 1 cx cebola 20 kg. Data aproximada (entre 07 e 16/12).",
   "quando": "2026-12-18T14:07:38-03:00"
+ },
+ {
+  "id": "sn-1797615097004",
+  "data": "2026-12-18",
+  "tipo": "saida",
+  "valor": 678.0,
+  "categoria": "MERCADORIA (mercado/hortifruti sem nota)",
+  "descricao": "Sem nota — Distribuidora Varejista Melo (pão)",
+  "local": "Distribuidora Varejista Melo (pão)",
+  "pagamento": "a-prazo",
+  "origem": "agente",
+  "quem": "Isaque (Telegram)",
+  "itens": [
+   {
+    "slug": "pao_brioche_un",
+    "nome": "Pão brioche",
+    "emb": "",
+    "fator": 1.0,
+    "n": 600.0,
+    "qtd": 600.0,
+    "unidade": "un",
+    "brl": 678.0
+   }
+  ],
+  "fornecedor": "Distribuidora Varejista Melo (pão)",
+  "vencimento": "2026-12-23",
+  "quando": "2026-12-18T14:31:37-03:00"
  }
 ]
