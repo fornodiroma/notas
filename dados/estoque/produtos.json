@@ -363,8 +363,25 @@
    "quando": "2026-12-16T19:57:13-03:00",
    "origem": "entrada das notas pendentes (16/12/2026)",
    "obs": "fardo com 20 pacotes de 1 kg: a nota declara 20 UND9 por FDO1 (R$ 53,80 = 20 × 2,69, o preço do pacote de 1 kg)"
+  },
+  "BATATA PALHA CROCANTE KARI KARI 12X800GR|UN": {
+   "slug": "",
+   "conferido": false,
+   "quem": "Claude a pedido do Daniel",
+   "quando": "2026-12-17T21:14:23-03:00",
+   "origem": "entrada NF 58889 Top Frios (17/12/2026)",
+   "obs": "batata palha (pacote de 800 g), não é a batata palito congelada da fritadeira: fica fora do estoque até ter item próprio (a regra automática pegava pelo '12X800')"
+  },
+  "LIMPADOR MULTIUSO UAU ORIGINAL 24X500ML|CX": {
+   "fator": 24,
+   "unidade": "un",
+   "conferido": true,
+   "quem": "Claude a pedido do Daniel",
+   "quando": "2026-12-17T21:14:23-03:00",
+   "origem": "entrada NF 58889 Top Frios (17/12/2026)",
+   "obs": "caixa com 24 frascos de 500 ml (24X500ML no nome; R$ 79,85 = 24 × R$ 3,33); mesma unidade (frasco) do limpador do Atacadão"
   }
  },
- "atualizado": "2026-12-16T19:57:13-03:00",
+ "atualizado": "2026-12-17T21:14:23-03:00",
  "quem": "Claude a pedido do Daniel"
 }

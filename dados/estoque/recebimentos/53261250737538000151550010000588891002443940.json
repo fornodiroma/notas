@@ -1,0 +1,284 @@
+{
+ "versao": 1,
+ "chave": "53261250737538000151550010000588891002443940",
+ "num": "58889",
+ "forn": "Top Frios Food",
+ "emissao": "2026-12-17",
+ "dia": "2026-12-17",
+ "quando": "2026-12-17T21:14:23-03:00",
+ "quem": "Daniel",
+ "origem": "lote",
+ "obs": "Entrada confirmada pelo Claude a pedido do Daniel (17/12/2026, \"ok\"), sem conferência item a item. Batata palha (linha 1) fica fora do estoque: não é a batata palito congelada. Chegou depois da contagem do Leo de 17/12 14:54 (contagem de 16/12, resposta 'depois').",
+ "itens": {
+  "1": {
+   "st": "ok",
+   "qcom": 12.0,
+   "ucom": "UN",
+   "chegou": 12.0,
+   "slug": null,
+   "fator": null,
+   "un": null
+  },
+  "2": {
+   "st": "ok",
+   "qcom": 1.0,
+   "ucom": "FD",
+   "chegou": 1.0,
+   "slug": "acucar_kg",
+   "fator": 30.0,
+   "un": "kg"
+  },
+  "3": {
+   "st": "ok",
+   "qcom": 20.2,
+   "ucom": "KG",
+   "chegou": 20.2,
+   "slug": "bacon_fatiado_kg",
+   "fator": 1.0,
+   "un": "kg"
+  },
+  "4": {
+   "st": "ok",
+   "qcom": 15.0,
+   "ucom": "KG",
+   "chegou": 15.0,
+   "slug": "bacon_kg",
+   "fator": 1.0,
+   "un": "kg"
+  },
+  "5": {
+   "st": "ok",
+   "qcom": 28.0,
+   "ucom": "KG",
+   "chegou": 28.0,
+   "slug": "presunto_kg",
+   "fator": 1.0,
+   "un": "kg"
+  },
+  "6": {
+   "st": "ok",
+   "qcom": 3.0,
+   "ucom": "CX",
+   "chegou": 3.0,
+   "slug": null,
+   "fator": null,
+   "un": null
+  },
+  "7": {
+   "st": "ok",
+   "qcom": 1.0,
+   "ucom": "FD",
+   "chegou": 1.0,
+   "slug": null,
+   "fator": null,
+   "un": null
+  },
+  "8": {
+   "st": "ok",
+   "qcom": 5.0,
+   "ucom": "UN",
+   "chegou": 5.0,
+   "slug": null,
+   "fator": null,
+   "un": null
+  },
+  "9": {
+   "st": "ok",
+   "qcom": 1.0,
+   "ucom": "CX",
+   "chegou": 1.0,
+   "slug": null,
+   "fator": null,
+   "un": null
+  },
+  "10": {
+   "st": "ok",
+   "qcom": 22.66,
+   "ucom": "KG",
+   "chegou": 22.66,
+   "slug": null,
+   "fator": null,
+   "un": null
+  },
+  "11": {
+   "st": "ok",
+   "qcom": 2.0,
+   "ucom": "FD",
+   "chegou": 2.0,
+   "slug": null,
+   "fator": null,
+   "un": null
+  },
+  "12": {
+   "st": "ok",
+   "qcom": 10.0,
+   "ucom": "KG",
+   "chegou": 10.0,
+   "slug": "calabresa_kg",
+   "fator": 1.0,
+   "un": "kg"
+  },
+  "13": {
+   "st": "ok",
+   "qcom": 24.0,
+   "ucom": "UN",
+   "chegou": 24.0,
+   "slug": "molho_kg",
+   "fator": 1.7,
+   "un": "kg"
+  },
+  "14": {
+   "st": "ok",
+   "qcom": 1.0,
+   "ucom": "CX",
+   "chegou": 1.0,
+   "slug": "x_detergente",
+   "fator": 12.0,
+   "un": "L"
+  },
+  "15": {
+   "st": "ok",
+   "qcom": 5.0,
+   "ucom": "CX",
+   "chegou": 5.0,
+   "slug": null,
+   "fator": null,
+   "un": null
+  },
+  "16": {
+   "st": "ok",
+   "qcom": 1.0,
+   "ucom": "CX",
+   "chegou": 1.0,
+   "slug": "x_limpador",
+   "fator": 24.0,
+   "un": "un"
+  },
+  "17": {
+   "st": "ok",
+   "qcom": 20.0,
+   "ucom": "UN",
+   "chegou": 20.0,
+   "slug": null,
+   "fator": null,
+   "un": null
+  },
+  "18": {
+   "st": "ok",
+   "qcom": 4.85,
+   "ucom": "KG",
+   "chegou": 4.85,
+   "slug": "bacon_kg",
+   "fator": 1.0,
+   "un": "kg"
+  },
+  "19": {
+   "st": "ok",
+   "qcom": 1.0,
+   "ucom": "FD",
+   "chegou": 1.0,
+   "slug": null,
+   "fator": null,
+   "un": null
+  },
+  "20": {
+   "st": "ok",
+   "qcom": 24.0,
+   "ucom": "UN",
+   "chegou": 24.0,
+   "slug": "maionese_kg",
+   "fator": 1.0,
+   "un": "kg"
+  },
+  "21": {
+   "st": "ok",
+   "qcom": 8.0,
+   "ucom": "UN",
+   "chegou": 8.0,
+   "slug": "cheddar_fatiado_kg",
+   "fator": 2.27,
+   "un": "kg"
+  },
+  "22": {
+   "st": "ok",
+   "qcom": 90.25,
+   "ucom": "KG",
+   "chegou": 90.25,
+   "slug": "calabresa_kg",
+   "fator": 1.0,
+   "un": "kg"
+  },
+  "23": {
+   "st": "ok",
+   "qcom": 16.0,
+   "ucom": "PC",
+   "chegou": 16.0,
+   "slug": "frango_kg",
+   "fator": 2.0,
+   "un": "kg"
+  },
+  "24": {
+   "st": "ok",
+   "qcom": 4.0,
+   "ucom": "UN",
+   "chegou": 4.0,
+   "slug": "oregano_kg",
+   "fator": 0.5,
+   "un": "kg"
+  },
+  "25": {
+   "st": "ok",
+   "qcom": 40.0,
+   "ucom": "UN",
+   "chegou": 40.0,
+   "slug": "catupiry_kg",
+   "fator": 1.5,
+   "un": "kg"
+  },
+  "26": {
+   "st": "ok",
+   "qcom": 2.0,
+   "ucom": "CX",
+   "chegou": 2.0,
+   "slug": "oleo_l",
+   "fator": 18.0,
+   "un": "L"
+  },
+  "27": {
+   "st": "ok",
+   "qcom": 4.0,
+   "ucom": "PC",
+   "chegou": 4.0,
+   "slug": "x_sacola_p",
+   "fator": 100.0,
+   "un": "un"
+  },
+  "28": {
+   "st": "ok",
+   "qcom": 4.0,
+   "ucom": "PC",
+   "chegou": 4.0,
+   "slug": "x_sacola_g",
+   "fator": 100.0,
+   "un": "un"
+  },
+  "29": {
+   "st": "ok",
+   "qcom": 2.0,
+   "ucom": "CX",
+   "chegou": 2.0,
+   "slug": "batata_palito_kg",
+   "fator": 14.0,
+   "un": "kg"
+  },
+  "30": {
+   "st": "ok",
+   "qcom": 8.0,
+   "ucom": "UN",
+   "chegou": 8.0,
+   "slug": "milho_kg",
+   "fator": 1.7,
+   "un": "kg"
+  }
+ }
+}
