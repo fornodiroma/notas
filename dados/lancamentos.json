@@ -671,5 +671,31 @@
   ],
   "obs": "Banana comprada pelo Isaque no crédito; local não informado",
   "quando": "2026-12-18T16:27:09-03:00"
+ },
+ {
+  "id": "mk-1797655346595",
+  "data": "2026-12-18",
+  "tipo": "saida",
+  "valor": 314.5,
+  "categoria": "MERCADORIA (mercado/hortifruti sem nota)",
+  "descricao": "Mercado — Dona Maria",
+  "local": "Dona Maria",
+  "pagamento": "cartao-caixa",
+  "origem": "agente",
+  "quem": "Dono (app Forno D'Ouro, agente Compras e notas)",
+  "itens": [
+   {
+    "slug": "frango_kg",
+    "nome": "Frango desfiado",
+    "emb": "Unidade de 2 kg",
+    "fator": 2.0,
+    "n": 5.0,
+    "qtd": 10.0,
+    "unidade": "kg",
+    "brl": 314.5
+   }
+  ],
+  "obs": "Frango desfiado Copacol, 5 pacotes de 2 kg = 10 kg. Compra sem nota, cartão do caixa.",
+  "quando": "2026-12-19T01:42:26-03:00"
  }
 ]
